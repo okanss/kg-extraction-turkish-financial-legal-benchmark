@@ -12,7 +12,7 @@ from PDF text extraction (for example "=" for "i") are part of the input and wer
 
 ## `knowledge_graphs/`
 
-13 JSON files. additional_*.json are the six additional executions (Appendix A, Table A1; scored in
+13 JSON files. additional_*.json are the six additional executions (Appendix A, Table 4; scored in
 Section 5.4). historical_*.json are the archived graphs behind Table 1; their input correspondence
 could not be verified. All are candidate model outputs, not validated reference graphs.
 
