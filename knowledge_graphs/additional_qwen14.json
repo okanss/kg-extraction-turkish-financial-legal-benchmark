@@ -1,0 +1,412 @@
+{
+  "metadata": {
+    "model": "qwen2.5:14b",
+    "run": "additional_2026_12_07",
+    "input_sha1": "8cdd29323f425eaa24327b63602101c43cbc324d",
+    "validation": "Candidate graph; not a human-verified reference KG",
+    "public_sharing_authorized": true,
+    "started_at_utc": "2026-12-07T08:20:59.793418+00:00",
+    "decoding": {
+      "temperature": 0.8,
+      "max_tokens": 8192
+    },
+    "response_models": [
+      "qwen2.5:14b"
+    ],
+    "ollama_digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6"
+  },
+  "triples": [
+    {
+      "subject": "guideline",
+      "predicate": "includes",
+      "object": "law",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 1.0,
+      "chunk": 1
+    },
+    {
+      "subject": "law",
+      "predicate": "has",
+      "object": "regulation",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Descriptive",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "law",
+      "predicate": "related to",
+      "object": "regulation",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.75,
+      "chunk": 2
+    },
+    {
+      "subject": "regulation",
+      "predicate": "based on",
+      "object": "law",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "law",
+      "predicate": "related to",
+      "object": "notice",
+      "subject_type": "Concept",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.7,
+      "chunk": 1
+    },
+    {
+      "subject": "notice",
+      "predicate": "based on",
+      "object": "law",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "regulation",
+      "predicate": "is type of",
+      "object": "notice",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 1.0,
+      "chunk": 1
+    },
+    {
+      "subject": "notice",
+      "predicate": "is managed by",
+      "object": "regulation",
+      "subject_type": "Concept",
+      "object_type": "Document",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.85,
+      "chunk": 2
+    },
+    {
+      "subject": "regulation",
+      "predicate": "is",
+      "object": "document",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.95,
+      "chunk": 2
+    },
+    {
+      "subject": "banka ve krediler",
+      "predicate": "is managed by",
+      "object": "regulation",
+      "subject_type": "Concept",
+      "object_type": "Document",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.9,
+      "chunk": 2
+    },
+    {
+      "subject": "kredi kartları taksit sınırları ve yasakları",
+      "predicate": "is managed by",
+      "object": "regulation",
+      "subject_type": "Concept",
+      "object_type": "Document",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.9,
+      "chunk": 2
+    },
+    {
+      "subject": "ödeme hizmetleri",
+      "predicate": "is managed by",
+      "object": "regulation",
+      "subject_type": "Concept",
+      "object_type": "Document",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.9,
+      "chunk": 2
+    },
+    {
+      "subject": "sektörel i̇yilik uygulamaları",
+      "predicate": "is managed by",
+      "object": "guideline",
+      "subject_type": "Concept",
+      "object_type": "Document",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.9,
+      "chunk": 2
+    },
+    {
+      "subject": "tcmb talimatları",
+      "predicate": "is",
+      "object": "guideline",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.95,
+      "chunk": 2
+    },
+    {
+      "subject": "notice",
+      "predicate": "is",
+      "object": "guideline",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.95,
+      "chunk": 2
+    },
+    {
+      "subject": "notice",
+      "predicate": "related to",
+      "object": "guideline",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.65,
+      "chunk": 3
+    },
+    {
+      "subject": "law",
+      "predicate": "has",
+      "object": "url",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Descriptive",
+      "confidence": 0.95,
+      "chunk": 3
+    },
+    {
+      "subject": "url",
+      "predicate": "contains",
+      "object": "law",
+      "subject_type": "Concept",
+      "object_type": "Document",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.95,
+      "chunk": 3
+    },
+    {
+      "subject": "law",
+      "predicate": "related to",
+      "object": "tcmb talimatları",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.8,
+      "chunk": 3
+    },
+    {
+      "subject": "tcmb talimatları",
+      "predicate": "contains",
+      "object": "regulation",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.8500000000000001,
+      "chunk": 3
+    },
+    {
+      "subject": "banka ve krediler",
+      "predicate": "regulates",
+      "object": "kredi kartları taksit sınırları ve yasakları",
+      "inferred": true
+    },
+    {
+      "subject": "kredi kartları taksit sınırları ve yasakları",
+      "predicate": "regulated by",
+      "object": "banka ve krediler",
+      "inferred": true
+    },
+    {
+      "subject": "guideline",
+      "predicate": "includes via law",
+      "object": "tcmb talimatları",
+      "inferred": true
+    },
+    {
+      "subject": "guideline",
+      "predicate": "includes via law",
+      "object": "notice",
+      "inferred": true
+    },
+    {
+      "subject": "guideline",
+      "predicate": "includes via law",
+      "object": "url",
+      "inferred": true
+    },
+    {
+      "subject": "guideline",
+      "predicate": "includes via law",
+      "object": "regulation",
+      "inferred": true
+    },
+    {
+      "subject": "law",
+      "predicate": "related to via",
+      "object": "guideline",
+      "inferred": true
+    },
+    {
+      "subject": "law",
+      "predicate": "indirectly related to",
+      "object": "guideline",
+      "inferred": true
+    },
+    {
+      "subject": "law",
+      "predicate": "related to via",
+      "object": "document",
+      "inferred": true
+    },
+    {
+      "subject": "regulation",
+      "predicate": "based on via",
+      "object": "tcmb talimatları",
+      "inferred": true
+    },
+    {
+      "subject": "regulation",
+      "predicate": "based on via",
+      "object": "url",
+      "inferred": true
+    },
+    {
+      "subject": "regulation",
+      "predicate": "is type",
+      "object": "guideline",
+      "inferred": true
+    },
+    {
+      "subject": "notice",
+      "predicate": "based on via",
+      "object": "tcmb talimatları",
+      "inferred": true
+    },
+    {
+      "subject": "notice",
+      "predicate": "based on via",
+      "object": "url",
+      "inferred": true
+    },
+    {
+      "subject": "notice",
+      "predicate": "is managed",
+      "object": "document",
+      "inferred": true
+    },
+    {
+      "subject": "banka ve krediler",
+      "predicate": "is managed",
+      "object": "law",
+      "inferred": true
+    },
+    {
+      "subject": "banka ve krediler",
+      "predicate": "is managed",
+      "object": "notice",
+      "inferred": true
+    },
+    {
+      "subject": "banka ve krediler",
+      "predicate": "is managed",
+      "object": "document",
+      "inferred": true
+    },
+    {
+      "subject": "kredi kartları taksit sınırları ve yasakları",
+      "predicate": "is managed",
+      "object": "law",
+      "inferred": true
+    },
+    {
+      "subject": "kredi kartları taksit sınırları ve yasakları",
+      "predicate": "is managed",
+      "object": "notice",
+      "inferred": true
+    },
+    {
+      "subject": "kredi kartları taksit sınırları ve yasakları",
+      "predicate": "is managed",
+      "object": "document",
+      "inferred": true
+    },
+    {
+      "subject": "ödeme hizmetleri",
+      "predicate": "is managed",
+      "object": "law",
+      "inferred": true
+    },
+    {
+      "subject": "ödeme hizmetleri",
+      "predicate": "is managed",
+      "object": "notice",
+      "inferred": true
+    },
+    {
+      "subject": "ödeme hizmetleri",
+      "predicate": "is managed",
+      "object": "document",
+      "inferred": true
+    },
+    {
+      "subject": "sektörel i̇yilik uygulamaları",
+      "predicate": "is managed",
+      "object": "law",
+      "inferred": true
+    },
+    {
+      "subject": "tcmb talimatları",
+      "predicate": "is via guideline",
+      "object": "law",
+      "inferred": true
+    },
+    {
+      "subject": "tcmb talimatları",
+      "predicate": "contains via regulation",
+      "object": "law",
+      "inferred": true
+    },
+    {
+      "subject": "tcmb talimatları",
+      "predicate": "contains via regulation",
+      "object": "notice",
+      "inferred": true
+    },
+    {
+      "subject": "tcmb talimatları",
+      "predicate": "contains via regulation",
+      "object": "document",
+      "inferred": true
+    },
+    {
+      "subject": "url",
+      "predicate": "contains via law",
+      "object": "tcmb talimatları",
+      "inferred": true
+    },
+    {
+      "subject": "url",
+      "predicate": "contains via law",
+      "object": "notice",
+      "inferred": true
+    },
+    {
+      "subject": "url",
+      "predicate": "contains via law",
+      "object": "regulation",
+      "inferred": true
+    }
+  ]
+}

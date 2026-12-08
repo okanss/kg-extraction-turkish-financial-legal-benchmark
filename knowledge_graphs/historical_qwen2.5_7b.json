@@ -1,0 +1,231 @@
+{
+  "metadata": {
+    "model": "qwen2.5_7b",
+    "run_type": "historical",
+    "archive_revision": "4fdd73a",
+    "validation": "Candidate graph; not a human-verified reference KG",
+    "public_sharing_authorized": true
+  },
+  "triples": [
+    {
+      "subject": "kanun",
+      "predicate": "references",
+      "object": "mevzuat",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.7999999999999999,
+      "chunk": 1
+    },
+    {
+      "subject": "yönetmelik",
+      "predicate": "references",
+      "object": "mevzuat",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.7999999999999999,
+      "chunk": 1
+    },
+    {
+      "subject": "91 sayılı gider vergiler genel teblig",
+      "predicate": "references",
+      "object": "mevzuat",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.7999999999999999,
+      "chunk": 1
+    },
+    {
+      "subject": "yönetmelik",
+      "predicate": "section of",
+      "object": "kanun",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.8500000000000001,
+      "chunk": 2
+    },
+    {
+      "subject": "yönetmelik",
+      "predicate": "section of",
+      "object": "kred= kartları taks=t sınırları ve yasakları",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.8500000000000001,
+      "chunk": 2
+    },
+    {
+      "subject": "45",
+      "predicate": "section of",
+      "object": "kanun",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.8,
+      "chunk": 2
+    },
+    {
+      "subject": "25",
+      "predicate": "section of",
+      "object": "39927 sayılı yönetmel=k - ödeme h=zmet=",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.8,
+      "chunk": 2
+    },
+    {
+      "subject": "2.",
+      "predicate": "section of",
+      "object": "kanun",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.8,
+      "chunk": 2
+    },
+    {
+      "subject": "kanun",
+      "predicate": "section of",
+      "object": ".pdf",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.8,
+      "chunk": 2
+    },
+    {
+      "subject": "kanun",
+      "predicate": "is",
+      "object": "yönetmelik",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 1.0,
+      "chunk": 3
+    },
+    {
+      "subject": "tali̇matlari",
+      "predicate": "related to",
+      "object": "kanun",
+      "subject_type": "Concept",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.8,
+      "chunk": 3
+    },
+    {
+      "subject": "fast tr karekod i̇şyeri",
+      "predicate": "handled in",
+      "object": "tali̇matlari",
+      "subject_type": "Organization",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.8500000000000001,
+      "chunk": 3
+    },
+    {
+      "subject": "yönetmelik",
+      "predicate": "related to",
+      "object": "tali̇matlari",
+      "subject_type": "Event",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.8,
+      "chunk": 3
+    },
+    {
+      "subject": "tali̇matlari",
+      "predicate": "contains",
+      "object": "39927 sayılı yönetmel=k - ödeme h=zmet=",
+      "inferred": true
+    },
+    {
+      "subject": "kanun",
+      "predicate": "references",
+      "object": "39927 sayılı yönetmel=k - ödeme h=zmet=",
+      "inferred": true
+    },
+    {
+      "subject": "kanun",
+      "predicate": "is via yönetmelik",
+      "object": "kred= kartları taks=t sınırları ve yasakları",
+      "inferred": true
+    },
+    {
+      "subject": "kanun",
+      "predicate": "is via yönetmelik",
+      "object": "tali̇matlari",
+      "inferred": true
+    },
+    {
+      "subject": "yönetmelik",
+      "predicate": "indirectly section of",
+      "object": ".pdf",
+      "inferred": true
+    },
+    {
+      "subject": "45",
+      "predicate": "indirectly section of",
+      "object": ".pdf",
+      "inferred": true
+    },
+    {
+      "subject": "45",
+      "predicate": "section of via",
+      "object": "mevzuat",
+      "inferred": true
+    },
+    {
+      "subject": "45",
+      "predicate": "section of via",
+      "object": "yönetmelik",
+      "inferred": true
+    },
+    {
+      "subject": "2.",
+      "predicate": "indirectly section of",
+      "object": ".pdf",
+      "inferred": true
+    },
+    {
+      "subject": "2.",
+      "predicate": "section of via",
+      "object": "mevzuat",
+      "inferred": true
+    },
+    {
+      "subject": "2.",
+      "predicate": "section of via",
+      "object": "yönetmelik",
+      "inferred": true
+    },
+    {
+      "subject": "tali̇matlari",
+      "predicate": "related to via",
+      "object": ".pdf",
+      "inferred": true
+    },
+    {
+      "subject": "tali̇matlari",
+      "predicate": "related to via",
+      "object": "mevzuat",
+      "inferred": true
+    },
+    {
+      "subject": "tali̇matlari",
+      "predicate": "related to via",
+      "object": "yönetmelik",
+      "inferred": true
+    },
+    {
+      "subject": "fast tr karekod i̇şyeri",
+      "predicate": "handled in via",
+      "object": "kanun",
+      "inferred": true
+    }
+  ]
+}

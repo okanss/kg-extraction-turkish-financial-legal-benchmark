@@ -1,0 +1,1061 @@
+{"id": "962b441ec34d48f9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G078", "reason": "Subject and object match G078 entities, direction accepted."}
+{"id": "b9fe9aa5269198c0", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference URL for 6502 sayılı kanun."}
+{"id": "7ab378f191ccaa30", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "2faf742f535da53b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic association with 'mevzuat' not in reference."}
+{"id": "96569a605fe7feb1", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between law and document not in reference."}
+{"id": "5cefb684f3418393", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL matches G031, but relation and object do not."}
+{"id": "e5c93b986c003f5e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "0ffecff431356d2b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G054", "reason": "Subject and URL match G054 entities, direction accepted."}
+{"id": "1627425c60390503", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G006", "reason": "Matches G006: same subject, relation, and object."}
+{"id": "bd52881d8c5f1283", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation 'is type of' does not match any reference."}
+{"id": "7435a5bd6f223e33", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "d7add276d431788e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "c47547b1937b2875", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "52f9eef1aa77d634", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "64eafc2f2a3f6065", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "d1924f31777259d9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "26a9fc1282f6bf28", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference fact."}
+{"id": "89f4e44a8a0dc254", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference fact."}
+{"id": "6bbb11f1743c6342", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "2271500a613fe3a9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "b05c2e87c31cac43", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No listing or contains relation between these entities."}
+{"id": "58b1c8dc8e61887c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "EPK/ÖK Law is not a reference entity."}
+{"id": "1a3ab56376bbc610", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entity 'tcmb talimatları' not in reference."}
+{"id": "389d2fe095923723", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match 7262 sayılı Kanun's URL."}
+{"id": "8e193fbd4a95a76b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No listing or contains relation between these entities."}
+{"id": "f0c6e076cf774cf4", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities 'kanun' and '.pdf' not in reference."}
+{"id": "43123403bdfa3be7", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No listing or contains relation between these entities."}
+{"id": "01777657395fae31", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Regulated by' is not a listing relation."}
+{"id": "906c45cdb882e960", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No listing or contains relation between these entities."}
+{"id": "bb39288bab6bf7a7", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No listing or contains relation between these entities."}
+{"id": "9069875a485e3798", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference."}
+{"id": "4fff9ea6c24cf792", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or association between these entities."}
+{"id": "acdc212bd2f8eeaa", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or association between these entities."}
+{"id": "e3add852b18166e4", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or association between these entities."}
+{"id": "ac2ef6f751fee5bc", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference for 'kripto'."}
+{"id": "1473630dd27a4f26", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "04c859a21d71bd8e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Indirect inclusion is not a direct listing."}
+{"id": "f0926fcb700345cd", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference."}
+{"id": "18391959524fec9b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or association between these entities."}
+{"id": "d53281ee78e969ac", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or association between these entities."}
+{"id": "735f0a893c78ec4a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject is ambiguous, 'Mevzuat' is not a specific type."}
+{"id": "f3bf0c334c4ed2ac", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject 'KVKK Rehberi' is not a law, object mismatch."}
+{"id": "9c399533d9cfce97", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G073", "reason": "Matches 6502 sayılı Kanun type Kanun."}
+{"id": "2ca726c1881c23d8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Object mismatch, 'Veri Paylaşım Servisleri Tebliği' is not a law."}
+{"id": "7e478ee258126e86", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic, not in reference."}
+{"id": "f9fcc51d4c6becc0", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws, not in reference."}
+{"id": "b41dc4d548422f6f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL mismatch, subject and object do not match reference."}
+{"id": "f329de55034f98d7", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Indirect inclusion is not a direct listing."}
+{"id": "806d4cc5ff37ae97", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL mismatch, subject and object do not match reference."}
+{"id": "106f69f7ddc8400c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Object 'regulation' is generic, not in reference."}
+{"id": "adf50428d7d286ce", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "6faf1a071a41bdfe", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference fact."}
+{"id": "104eda7a3b238d90", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference fact."}
+{"id": "31c42eeb7600d7dd", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities not in reference."}
+{"id": "0d3d88f78666a64e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference fact."}
+{"id": "dd82d540c759278f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference fact."}
+{"id": "09c4bee7585f6095", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference fact."}
+{"id": "4c79f3a241f16fd2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G017", "reason": "Matches G017 with different phrasing."}
+{"id": "cc6696acc4a65cb4", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference fact."}
+{"id": "cefb011008347fdd", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities not in reference."}
+{"id": "1101a98b57518555", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G040", "reason": "URL matches Terörün finansmanının önlenmesi yönetmeliği."}
+{"id": "e724ebcad1a1bb71", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "20a4d1bc6f6b87c3", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic 'yönetmelik' does not match specific document."}
+{"id": "3d1b40dcfc73aa04", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "38745318739a308b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between document and section not in reference."}
+{"id": "21d450cb3b2fb4e2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "96f3cc8d6b60ae64", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two documents not in reference."}
+{"id": "6af0b39fc152e81b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "88be14678f2d6ab1", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic 'mevzuat' does not match specific document."}
+{"id": "b29ffce00a6ba4d9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation claim is not a listing fact."}
+{"id": "d270b3d569812dad", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact for 'complements' relation between these laws."}
+{"id": "542122f4adb6f601", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Governs' is not a listing relation."}
+{"id": "b3f1f7059dea4224", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "0e517cbf9e001499", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "68fa4dfd9a4aa2c2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "7deb0c649c2cad10", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "817590314398eab2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Related to' between these laws is not a listing."}
+{"id": "8f73bc2590e3a529", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "c6fbdd6af4cfa617", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Related to' is not a listing relation."}
+{"id": "0320613fe53c4334", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "ab73cb8900813563", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match Hizmetler Yönetmeliği's reference URL."}
+{"id": "546d38b6a2f18b68", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "52ce6afbe57c81c5", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match 5549 sayılı Kanun's reference URL."}
+{"id": "971e2e9d9632c908", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match MASAK 5 No.lu Tebliğ's reference URL."}
+{"id": "8222d4e72654e642", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G073", "reason": "Matches 6502 sayılı Kanun's type as Kanun."}
+{"id": "13ba70f21deed179", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference URL for 7262 sayılı Kanun."}
+{"id": "c6259a2fe9be8551", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation between two documents is not a listing fact."}
+{"id": "4b27636ba806e8cb", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match 5464 sayılı Kanun's reference URL."}
+{"id": "8009537b9a6d44e0", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match 5490 sayılı Kanun's reference URL."}
+{"id": "42fa73ef1ed6ad3f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G042", "reason": "Matches 7262 sayılı Kanun's type as Kanun."}
+{"id": "e9e6c273dab0bac2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "98380108f6c353ba", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic association with 'tebliğ', not specific."}
+{"id": "41ff972d3aa72385", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Guideline' is not a valid type in reference."}
+{"id": "d6214c8c2ab0e47e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G018", "reason": "Matches type of 91 sayılı Gider Vergileri Genel Tebliği."}
+{"id": "588aa1aa344f98bf", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic association with '.pdf', not specific."}
+{"id": "b8a3198b14b949c9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation, not in reference."}
+{"id": "5d3bb8f46689538e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Guides' is not a listing fact."}
+{"id": "1fe981e4aed46d5d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Supersedes is not a listing fact."}
+{"id": "360606fe0082b268", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Pertains to is not a listing fact."}
+{"id": "4fab398d7d182797", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic association with 'mevzuat', not specific."}
+{"id": "47e360cdacc47f70", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G066", "reason": "URL matches Yönetmelik - Ödeme hizmeti madde 25."}
+{"id": "267a7dfb157153ca", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Both are Kanun, but no direct type match in reference."}
+{"id": "ef3ce2ddde1c0e24", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation 'is via' not in reference."}
+{"id": "e7b4b4a01043b480", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference URL."}
+{"id": "0e969f3f5686d610", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct relation in reference."}
+{"id": "3cbc68b9fe9aeec2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct relation in reference."}
+{"id": "41b34f562fac6f26", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct relation in reference."}
+{"id": "1d85b17fbbe3ddea", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G046", "reason": "URL matches Kitle imha silahları yönetmeliği."}
+{"id": "79ef9b3e4029a74f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct relation in reference."}
+{"id": "2ddd53194f6c905a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct relation in reference."}
+{"id": "d59e28fe63899e6f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "60a3be544c82de55", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact for this association."}
+{"id": "9df38ee4adf5f502", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No specific listing or URL fact matches."}
+{"id": "d10abd2ca50348aa", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No specific listing or URL fact matches."}
+{"id": "cc6d56ef962c2027", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No specific listing or URL fact matches."}
+{"id": "a7f2c58beff87a23", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match 5464's reference."}
+{"id": "c345e56ccd011542", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No specific listing or URL fact matches."}
+{"id": "0cc189a0d1392c14", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No specific listing or URL fact matches."}
+{"id": "ec190195f415f470", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match reference for Veri Paylaşım Servisleri Tebliği."}
+{"id": "446a98e8d1474ebf", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No specific listing or URL fact matches."}
+{"id": "206befa2af92a6a2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities 'yönetmelik' and 'kanun' do not match specific reference entities."}
+{"id": "3017423106216788", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G024", "reason": "Matches Tedbirler Yönetmeliği has_type Yönetmelik."}
+{"id": "78ad6bba116644af", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference URL for TCMB Talimatları."}
+{"id": "82e47117afdfe843", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities 'ödeme hizmetleri' and 'document' do not match specific reference entities."}
+{"id": "6e4ca7c33710818e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities 'Turkish Laws' and 'Financial Institutions' do not match specific reference entities."}
+{"id": "8b6f545da4af3e13", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities 'yönetmelik' and '.pdf' do not match specific reference entities."}
+{"id": "cdf964a268e7a466", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match reference URL for MASAK Genel Tebliği No.7."}
+{"id": "0cd857db43d8acd3", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities 'banka ve krediler' and 'law' do not match specific reference entities."}
+{"id": "93a01cf6d7938013", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities 'Central Bank' and 'yönetmelik' do not match specific reference entities."}
+{"id": "20bd7b426d63f1ee", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities 'Decision of the Fifth Chamber' and 'teblig veri paylaşım servisler teblig' do not match specific reference entities."}
+{"id": "9b9d68c762fe5bed", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact connects these entities."}
+{"id": "a02c325cc69e99ac", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact connects these entities."}
+{"id": "0bd1ec6e8accf3aa", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact connects these entities."}
+{"id": "6e248ced7bc4cddb", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact connects these entities."}
+{"id": "42cfbfec824f071b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact connects these entities."}
+{"id": "d19d51384abafbb0", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact connects these entities."}
+{"id": "3fa948cd07a97c76", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact connects these entities."}
+{"id": "c8244b972ecc60d6", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact connects these entities."}
+{"id": "2448b93f4d1ec1a6", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G062", "reason": "URL matches reference fact for 6563 sayılı Kanun."}
+{"id": "073b5d8d75cc2125", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact connects these entities."}
+{"id": "15db74da290ae70b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "ceaff4a5c91182c8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "5fd222d6b9cecd1d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "bc3ffd63fee63448", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "744edc66b665ce99", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "44e4ca0fbf90b597", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "74cdbe9331585070", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "d405651bdebf10ac", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "9cabc59ef53356df", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match the reference URL for 6493 sayılı Kanun."}
+{"id": "699628c85514f316", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "a3cdc72c3036d9d1", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic 'related to' with 'yönetmelik' is not specific."}
+{"id": "c885d6e40962c198", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Governs' is not a listing relation."}
+{"id": "f3ff9dd96fca6c9c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic 'related to' with 'Regulation' is not specific."}
+{"id": "f6092e7833e2ff52", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic 'related to' with 'mevzuat' is not specific."}
+{"id": "8d2acf7e75e34d58", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'2.' and 'mevzuat' are not specific entities."}
+{"id": "02a28ffacb2a620d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic 'related to' with 'Regulations/Law' is not specific."}
+{"id": "e753e78964377926", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Managed by' is not a listing relation."}
+{"id": "09d443c6578d150b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic 'related to' with 'Websites' is not specific."}
+{"id": "cff9816e8c65cc7a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "b5d303d169227df6", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Associated with' is not a listing relation."}
+{"id": "5e4744f086bbe50e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities 'fast tr' and 'ödemeler' are not in reference."}
+{"id": "45ff51685c36355b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'EPK/ÖK Law' and 'yönetmelik' are not specific entities in reference."}
+{"id": "cb72ab9fdcb21f9c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'ök/epk' and 'Law' are not specific entities in reference."}
+{"id": "e9d40a9649bf61bc", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'kanun' and 'mha slahlar' are not specific entities in reference."}
+{"id": "8c62e9863b03a348", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'tcmb' and 'is Central Bank' are not in reference."}
+{"id": "08c4f4413716af29", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match 6502 sayılı Kanun's URL."}
+{"id": "ddee00971d8039a9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'5464 sayılı kanun' and 'mevzuat' are not directly related in reference."}
+{"id": "f0584a7cbbf14769", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference for 'madde 45'."}
+{"id": "b4d6d451beda43c4", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Tax Code' and 'Government' are not in reference."}
+{"id": "c7b80865ca6a99a7", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No indirect relation between '91 sayılı gider vergiler genel teblig' and '6502 sayılı kanun'."}
+{"id": "1edf5fe7cb4650e3", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G017", "reason": "Candidate 1 matches listing relation."}
+{"id": "283bb5118094d11a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or association in reference."}
+{"id": "78923e6b6997437c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities not in reference."}
+{"id": "3167afbdde7bcde1", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing relation."}
+{"id": "4dda640af9d11bc0", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or association in reference."}
+{"id": "89a854675929a5dd", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or association in reference."}
+{"id": "f2a65914b213e789", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or association in reference."}
+{"id": "610eb10cad879998", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or association in reference."}
+{"id": "fb2f7544f2c976e9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities not in reference."}
+{"id": "9aa9a2996de5b327", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or association in reference."}
+{"id": "4f7a23d972fffbd1", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference."}
+{"id": "cd083bf5bea67392", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic relation, no specific entities."}
+{"id": "b23c5f21a2948562", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object entities do not match any reference."}
+{"id": "18ad59cf69314371", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic reference, no specific entities."}
+{"id": "e841b29dcdb03fa7", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match the subject entity."}
+{"id": "6169c9c78c5ae0cf", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject entity is not specific enough."}
+{"id": "5d732f1f0337c9f3", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match the subject entity."}
+{"id": "73980c3e7c07de96", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object entities do not match any reference."}
+{"id": "9af62d0098097b3e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match the subject entity."}
+{"id": "746916e7b0adb4f9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation not in reference."}
+{"id": "ab6cab89624ffcd8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "f6f1b9498ebd50b9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference fact for a tebliğ."}
+{"id": "5ecf3980d0959ff7", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "44ae1072c68b1a2c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic association with 'kanun' is not specific enough."}
+{"id": "64f827e090554afe", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "a745714ddbfca537", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "e27ff1be822b3f91", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "47fe7f6a69a08a74", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Predicate and object do not match any reference fact."}
+{"id": "664115db9b3edde5", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation not in reference."}
+{"id": "1acf4c78532ead06", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference fact for 6563 sayılı kanun."}
+{"id": "79afc2d60abf424f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "fde2c9800cb85bb5", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws."}
+{"id": "9119abc06ba2ae76", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match MASAK 5 No.lu Tebliğ."}
+{"id": "d12facc9da1d1f7a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "22335edc0e67303b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Guidance is not a listing fact."}
+{"id": "42832dc820765702", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Issued by is not a listing fact."}
+{"id": "9b160d1cc7a7b4e4", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL matches 5464 sayılı Kanun."}
+{"id": "47f7a79228e946bd", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Affects is not a listing fact."}
+{"id": "39f409243e1998a8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws."}
+{"id": "58b767ad7d3bba0f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic association with 'mevzuat'."}
+{"id": "86263e847ab47855", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'talimatlar' and 'fast tr' are ambiguous entities."}
+{"id": "6afeb757d196cdb1", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation from law to document."}
+{"id": "8dca412c8fa576a9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G012", "reason": "Matches type of 'Kripto kullanılmaması yönetmeliği'."}
+{"id": "7eea3135ca265bb7", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL is not specific, doesn't match exact URL."}
+{"id": "d894ab81c1a885ae", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G043", "reason": "URL matches exactly for '7262 sayılı kanun'."}
+{"id": "89dab3558e1c8a9d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Ödeme talimatları ve tedbirler' is not a reference entity."}
+{"id": "7250ff918d0b8466", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation between two laws is not listed."}
+{"id": "a5eb3e9d3b52c644", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic 'yönetmelik' and URL don't match specific reference."}
+{"id": "51f995c6a8c1e2c7", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'TCMB' and 'Central Bank' are not in reference."}
+{"id": "ebf9c67c653ec7e9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation between two laws is not listed."}
+{"id": "123c36f7270a8d0b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Legal-force claim, not a listing fact."}
+{"id": "dbe58edda764e567", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL mismatch for MevzuatNo 18420."}
+{"id": "16f8f2e98e742d78", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Mevzuat' is too generic."}
+{"id": "123fe8de35962e7c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Mezanut' is not a valid entity."}
+{"id": "711003eeabccdd52", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Turkey' and 'Central Bank' are generic entities."}
+{"id": "0ac3d4bc3e69fbc1", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are merged and incorrect."}
+{"id": "0f37a4446fceda8c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are merged and incorrect."}
+{"id": "c2500ab58d4a25dc", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G053", "reason": "'Related to' matches listing fact."}
+{"id": "7226669281d7a24f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws."}
+{"id": "bd890fdb0e6b4307", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws."}
+{"id": "1ce4a1b8992661b2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G078", "reason": "Subject matches document, object matches section."}
+{"id": "bff31b38faac85b2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL matches, but object 'Government' is not specific."}
+{"id": "fbacc00172f2c562", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference for this document."}
+{"id": "d361e09032c2fed8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Addresses is not a listing relation."}
+{"id": "61e2b2a2c8230408", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation between two laws is not listed."}
+{"id": "615eb3bbc5ab1952", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities 'Law' and 'System' are not specific."}
+{"id": "85dbfc5fc8c6a326", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation between two documents is not listed."}
+{"id": "ee74ef8c9fe13d25", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulated by is not a listing relation."}
+{"id": "c414f28bf98964dc", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G054", "reason": "Subject and URL match reference fact."}
+{"id": "b1164e48f3c226e1", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation between two laws is not listed."}
+{"id": "b5b7de68cb64c9c9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G054", "reason": "Subject matches 'Kredi Kartları Taksit Sınırları ve Yasakları', URL matches."}
+{"id": "4f3ea3dd7e495bc6", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject 'tebliğ' is too generic, no specific match."}
+{"id": "63bc18b4feeac0cb", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation, no direct match in reference."}
+{"id": "16b7b201d29def16", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL matches 'Kripto kullanılmaması yönetmeliği', but 'kanun' is too generic."}
+{"id": "c238cb6bc0da8435", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'mevzuat' is too generic, no specific match."}
+{"id": "c6b2957a517ceeb6", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'supports' is not a listing or type relation."}
+{"id": "62811969120d9dee", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Mevzuat Website' and 'Credit Card Transaction Regulations' are not specific entities."}
+{"id": "05da9e770fd466bf", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "2dd613fdf6df0e0a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject 'tebliğ' is too generic, no specific match."}
+{"id": "6dc489562092233f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation 'same as' is not in reference."}
+{"id": "b62411fa3a137a5c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic and do not match any reference."}
+{"id": "b3afe53cf40795c6", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic and do not match any reference."}
+{"id": "65e4e8318d1ab072", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "9ce1d1eeacfc10a6", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact connects these two entities."}
+{"id": "c3caf170f5fd3313", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference."}
+{"id": "f69f26b64eddf033", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "408cae2112cdfe00", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact connects these two entities."}
+{"id": "937f891d8c05392d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL and document do not match any reference."}
+{"id": "fb8621b44fae52e3", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic and do not match any reference."}
+{"id": "a07695dcc3f3747a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic and do not match any reference."}
+{"id": "fc599f07086b6886", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL and article number do not match any reference."}
+{"id": "9e9798498772ef34", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference for 7262 sayılı kanun."}
+{"id": "830fccff7937ea7e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities 'talimatlari' and 'kanun' do not match specific references."}
+{"id": "131acaea71438a28", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic 'mevzuat' does not match any specific reference."}
+{"id": "e2f675ccf0c4d02b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match the reference for 'finansmanının önlenmesi yönetmeliği'."}
+{"id": "3c65ec7103b5439f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any specific reference."}
+{"id": "e8e28f5fc21a103b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any specific reference."}
+{"id": "5633872540a41df0", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "5516b178b9a8805b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any specific reference."}
+{"id": "bb10068977806313", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation between two documents is not in the reference."}
+{"id": "82fa6b2069c64f13", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "6a59588a89aa5584", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "d46244222e80241e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation not in reference."}
+{"id": "09510674838c5aaa", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation not in reference."}
+{"id": "33b3621d9abee15f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference fact."}
+{"id": "c1aecd08e9c5ab93", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation claim not a listing fact."}
+{"id": "e20e18fae466a090", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "fff2fb86e0e96f41", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation not in reference."}
+{"id": "90fcc311ce09f2d9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation not in reference."}
+{"id": "19f8694b42c7d4ce", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "7a0a270a57ce70fa", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object are too generic and damaged."}
+{"id": "53de46941922531d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL is for 6415 sayılı Kanun, not a tebliğ."}
+{"id": "8170f85754ca408d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match TR Karekod Yönetmeliği's URL."}
+{"id": "81c60f382a632650", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Complies with' is not a listing relation."}
+{"id": "1f643f9258f5999a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match MASAK 5 No.lu Tebliğ's URL."}
+{"id": "28416cefd5bc573b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws is not in reference."}
+{"id": "6b475ea354437068", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are not in the reference list."}
+{"id": "fb72e3fc11362bf1", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are not in the reference list."}
+{"id": "45830e4d8da29150", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws is not in reference."}
+{"id": "62d77073be22bc0c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws is not in reference."}
+{"id": "579297d539f459f4", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "6c48d6cdd207f32c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "1c7ee5c7f69fcf04", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation not in reference."}
+{"id": "61718a0ff31ef726", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G011", "reason": "Entities match a listing fact under 6493 sayılı Kanun."}
+{"id": "ed18f8cbccecb992", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities and URL do not match any reference fact."}
+{"id": "ba34bf4a9bdce3e1", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities and URL do not match any reference fact."}
+{"id": "ba400a2e04682229", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "fdbadb647fea880c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "0c0b5c915f55ff80", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "b41466856c67d6b8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "1e010a218a8e28d1", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic and do not match any reference."}
+{"id": "9e2137e4a52e88e9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "c91ee236696a29be", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Predicate 'published by' not in reference."}
+{"id": "ecb1d34c3e055d7e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference URL for MASAK 5 No.lu Tebliğ."}
+{"id": "9a755a8054a0f928", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic and do not match any reference."}
+{"id": "543585493330dcc5", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Predicate 'contains via madde' not in reference."}
+{"id": "3acbfb9276145d46", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "c98e7b3136766f1b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two URLs not in reference."}
+{"id": "aafe32260ac570ad", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic and do not match any reference."}
+{"id": "2aed317e5e2e3a3e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between document and law not in reference."}
+{"id": "d4bdaa1e7b54aa98", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "2858b6a6834b470b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities 'Turkey' and 'Government'."}
+{"id": "9a610eed64483d8e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic 'Mevzuat' and 'yönetmelik'."}
+{"id": "8c459f3df2f3e056", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'masak' is generic, not a specific entity."}
+{"id": "be1142595235674a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact for 'contains via madde'."}
+{"id": "2f5c8ba7a0c42dc6", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference URL."}
+{"id": "eaa25008c65ec1ee", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No transitive or indirect relation between laws."}
+{"id": "1d889f0757b03cdc", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference URL."}
+{"id": "1c2a3f43ebf2ec97", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic 'Mevzuat Website'."}
+{"id": "950b0285f92ed69d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic 'Turkey' and 'kred kartları'."}
+{"id": "c97170453693bd33", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G016", "reason": "URL matches Veri Paylaşım Servisleri Tebliği URL."}
+{"id": "a8295d21ce42b496", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'mevzuat kaynakları' is ambiguous, not a specific entity."}
+{"id": "d5a74d9888007f58", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "3f80fac712974f37", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "6e0e330cb71147f4", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities 'kanun' and 'mevzuat' are not specific."}
+{"id": "f0cf7ad63be4bb6b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G078", "reason": "Matches III- TÖDEB İLKE KARARLARI lists Fatura_Odenmesi."}
+{"id": "805994918eba8139", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities 'ödeme hizmetleri' and 'law' are not specific."}
+{"id": "b1871937a5c440ef", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match TR Karekod Yönetmeliği URL."}
+{"id": "de61450a3ca5bdb1", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'indirectly includes' is not a listing fact."}
+{"id": "3777c50c27c6a032", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "44675a395d6a7395", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'issued by' is not a listing fact."}
+{"id": "412a7f360b5ff9c3", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "1b41e6381b011676", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "cc4fa167fd6b1299", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "5e88b90f0d4988c5", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match 6415 sayılı Kanun's URL."}
+{"id": "86ea1d31aaf4bc87", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities and URL do not match any reference fact."}
+{"id": "bf189261197ae9bc", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G035", "reason": "'Related to' is accepted for listing."}
+{"id": "8c015a67288fc846", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'regulated by' is not a listing fact."}
+{"id": "563453dbd9308514", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "30d855ce5a8aaa37", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "888a086ecc9113d5", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No exact URL match for 6502 sayılı Kanun."}
+{"id": "c5f9c6ae7b172a35", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No exact match for TCMB Talimatları URL."}
+{"id": "53fca4abc939dcae", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL mismatch for 5490 sayılı Kanun."}
+{"id": "6a11a6a80abd176a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No exact match for 91 sayılı Gider Vergileri Genel Tebliği."}
+{"id": "b7b53bc9dbd5cfb8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "087a5769adbe4236", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No exact match for 7262 sayılı Kanun type."}
+{"id": "2ccad1a07f9e8004", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No exact match for MASAK 5 No.lu Tebliğ and Kitle imha silahları yönetmeliği."}
+{"id": "b5274e8077eb8c63", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No exact match for TCMB Talimatları and FAST TR Karekod."}
+{"id": "79d97cb0a466c82e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No exact match for Yönetmelik - Ödeme hizmeti and Kredi Kartları Taksit Sınırları ve Yasakları."}
+{"id": "1153e5a793c45e1b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G068", "reason": "Exact match for 6698 sayılı Kanun type."}
+{"id": "1cee6907e94a2804", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'2.' and 'kanun' are generic entities."}
+{"id": "bb04739cbea37453", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Decision of Tödeb' and 'Turkish Code of Obligations' are not in reference."}
+{"id": "bcc4dd198cd77c02", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'MevzuatNo=6698' is not a valid entity."}
+{"id": "51658ca26a5f5449", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G078", "reason": "'tödeb' and 'fatura ödenmesi işlemleri' match G078 entities."}
+{"id": "270d06fe1accb58d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'regulation' and 'document' are generic entities."}
+{"id": "c3c476f18862a903", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match 'Kredi Kartları Taksit Sınırları ve Yasakları'."}
+{"id": "43d4cf560d428ad2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'is managed' is not a listing relation."}
+{"id": "e6cee10c303e2ae6", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'includes' is not a listing relation."}
+{"id": "b69366528c816d0e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "e0593e0b33113f6f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'banka ve krediler' is not a valid entity."}
+{"id": "e5092a1fd437afa0", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object are generic entities."}
+{"id": "7d942636fc86ba21", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object are generic entities."}
+{"id": "6dffd67b6be92aa2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object are generic entities."}
+{"id": "f737b3e4f3fe21a5", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object are generic entities."}
+{"id": "eb0838fb73a7dd99", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G001", "reason": "Matches G001 with OCR damage."}
+{"id": "646e7f888529a1fb", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object are generic entities."}
+{"id": "ef6cee189e9fa6fd", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object are generic entities."}
+{"id": "00dc4d6a8bab50c3", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Different URL for the subject."}
+{"id": "f4a213ab89cc4430", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject is generic, URL doesn't match."}
+{"id": "0d43d6be15966e2c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two documents."}
+{"id": "901ffd9b35e3fb5d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact for co-referenced laws."}
+{"id": "83f55c06de40a6e4", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact for generic relatedness."}
+{"id": "942ce5923b5bc807", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact for related laws."}
+{"id": "8a248cd7d31770a3", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G069", "reason": "URL matches 6698 sayılı Kanun."}
+{"id": "608ae114508391e3", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G046", "reason": "URL matches Kitle imha silahları yönetmeliği."}
+{"id": "c7247b7f05d92bda", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact for related documents."}
+{"id": "927d22735049991b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact for 5549 listing Veri Paylaşım Servisleri Tebliği."}
+{"id": "c129e14ec4b342fc", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact for section of via Mevzuat."}
+{"id": "986da6d8ccb22eac", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact for related laws."}
+{"id": "5952bc82286fc500", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact for Mevzuat Website hosting."}
+{"id": "c968067fa9f85ae7", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object do not match any reference entities."}
+{"id": "fe0dc4774f9a0fe7", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Notice' and 'TCMB Talimatları' are not specific entities in reference."}
+{"id": "8457f1d9472a44b7", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Mentions' is not a listing relation."}
+{"id": "08504e5965a5cdbf", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Law' and 'notice' are not specific entities in reference."}
+{"id": "386db1715d053f4e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Related to via' is not a listing relation."}
+{"id": "52404fb32dabc570", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "6dc22cc6f5072db1", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'ÖK/EPK' and 'Other' are not specific entities in reference."}
+{"id": "cecd84c76dba0145", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "0e624e576149fc04", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match the subject entity."}
+{"id": "1348617858ed963a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Associated with' is not a listing relation."}
+{"id": "3aa213e44b804268", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities 'ilke_karar' and 'Regulations/Law' do not match specific reference entities."}
+{"id": "e86a1ae0a72688b3", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL and law number do not match any reference fact."}
+{"id": "c6fa6446e83a8247", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic type 'mevzuat' does not match specific document type."}
+{"id": "d3c1a7d322849cd2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match the reference URL for 5490 sayılı kanun."}
+{"id": "3e6058b844751f7e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Regulates' is not a listing fact."}
+{"id": "8fe2cb2f5db1f5e6", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match the reference URL for 7262 sayılı kanun."}
+{"id": "cf6730c8c03150c6", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any specific reference entities."}
+{"id": "dcbe12ab6c0e6871", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match the reference URL for 91 sayılı Gider Vergileri Genel Tebliği."}
+{"id": "fb288320f0a54288", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any specific reference entities."}
+{"id": "cc807b7430684891", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic 'Documents' does not match specific reference entities."}
+{"id": "bc87d03d63df40bf", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "8a3f63715d099b04", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Indirect relation not in reference."}
+{"id": "d8acf8c64aeeae2b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic subject 'kanun' does not match any reference."}
+{"id": "0460323a1fd66291", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic subject 'kanun' does not match any reference."}
+{"id": "5e9bc24bc9acff57", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation not in reference."}
+{"id": "94fb26f4aed22ec3", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation claim is not a listing fact."}
+{"id": "95e939d9dbd2edff", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL subject does not match any reference."}
+{"id": "765e56d0c1bcdd25", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject 'mevzuatno=6563' does not match any reference."}
+{"id": "79d225816350f265", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities and relation do not match any reference."}
+{"id": "5897e663254b39bf", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "2400ec31580d543a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact relates two laws directly."}
+{"id": "211a7452be35fad9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact relates two laws directly."}
+{"id": "81c78a25e220c707", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are ambiguous and not in reference."}
+{"id": "48e1edfee1459b98", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact relates a URL to a MevzuatNo."}
+{"id": "99d76e8c60f934de", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact relates a document to a law via URL."}
+{"id": "79c93802e14f29a9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact relates a document to Mevzuat."}
+{"id": "62aeeba105497d1a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are ambiguous and not in reference."}
+{"id": "629935ccdf706848", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact relates two laws directly."}
+{"id": "3777603eec1f3b34", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic and not in reference."}
+{"id": "95841a22ce0657f5", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact relates two laws directly."}
+{"id": "11cd598268a9af73", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G015", "reason": "Matches document type of Veri Paylaşım Servisleri Tebliği."}
+{"id": "e948612594842077", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "TÖDEB is not a system in the reference."}
+{"id": "fd002b97fc76e776", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Associated with is not a listing relation."}
+{"id": "98efd42234ecc6ac", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL is incorrect for type relation."}
+{"id": "255e2be63feaa9b6", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulates is not a listing relation."}
+{"id": "d4cfe839fa03319a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulates is not a listing relation."}
+{"id": "b506f7fab7562997", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G020", "reason": "Related to is accepted as lists relation."}
+{"id": "3af4d54843032ef0", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Related to is not a listing relation."}
+{"id": "a2d85f8090bab965", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any TCMB relation."}
+{"id": "9f7483afac880267", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Indirect relation not in reference."}
+{"id": "028f0336a4fa9b45", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference."}
+{"id": "623854a28e6ea81c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic 'mevzuat' is not a specific entity."}
+{"id": "badf25ae18ad7d56", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation between two laws is not listed."}
+{"id": "52daff762c6281dd", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation between two similar entities is not listed."}
+{"id": "f2ee46e6a0382dd9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'is managed' is not a listing relation."}
+{"id": "9b44153b63249eda", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'regulates' is not a listing relation."}
+{"id": "444a03d790e31a94", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference."}
+{"id": "0341d6744f29ac27", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference."}
+{"id": "66e5610eb2485ae9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation between law and 'Government' is not listed."}
+{"id": "879e9540649ab3d6", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G034", "reason": "URL matches G034 for MASAK Genel Tebliği No.19."}
+{"id": "1bf068f13a247934", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or URL match for these regulations."}
+{"id": "f92f66d1dd5d22f2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match MASAK Genel Tebliği No.7's URL."}
+{"id": "9ca321cdbf560037", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match TR Karekod Yönetmeliği's URL."}
+{"id": "3221499e5447a389", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any specific document."}
+{"id": "43f86ade1817d1db", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G030", "reason": "Matches MASAK Genel Tebliği No.7's type as Tebliğ."}
+{"id": "2006fca0722d5f65", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or URL match for these entities."}
+{"id": "7022c1c05420ff1c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match Hizmetler Yönetmeliği's URL."}
+{"id": "e220ea24737a6220", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or URL match for these entities."}
+{"id": "e985c480b2861de9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or URL match for these entities."}
+{"id": "a56d08aca0c59669", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match Banka ve Kredi Kartları Yönetmeliği's URL."}
+{"id": "116b44b4b82b9ef0", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "c930ca419dc9fd2e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic and do not match any reference fact."}
+{"id": "11898496a2a6a8ce", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "a1e29cba5c769f33", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic association with 'mevzuat' not in reference."}
+{"id": "e1be24b48c5792ca", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Regulates' is not a listing fact."}
+{"id": "ce1f0f52241f5a15", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "5a392e19750af74c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "478d5e25ce70ea5e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL matches G071 but relation is incorrect."}
+{"id": "9136505a59c9cc30", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "c2036071d9702477", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Affects' is not a listing fact."}
+{"id": "b4945519d822b052", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "317699e60e3cafdd", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match Tedbirler Yönetmeliği's URL."}
+{"id": "4854a7669276c8fa", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference."}
+{"id": "70ac4c75397baa9c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G007", "reason": "URL matches Hizmetler Yönetmeliği's URL."}
+{"id": "4d5f413a5c404f0f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G003", "reason": "Matches 6493 sayılı Kanun's type."}
+{"id": "9c9d5426ad039c4b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "7642af228754ac27", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws."}
+{"id": "7f12546b08c13a2b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws."}
+{"id": "5d8a1853a0e35e2b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "MASAK 5 No.lu Tebliğ is listed under 5549 sayılı Kanun."}
+{"id": "f378a5aec4482bfa", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws."}
+{"id": "acf3c4943afbb7bd", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference."}
+{"id": "b17310a0268cd2c8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic association, not a listing."}
+{"id": "3933e1dd9cf72d1b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic association, not a listing."}
+{"id": "200a9d9c66ebd0c2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference."}
+{"id": "080f8346ab054501", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Object is not a URL."}
+{"id": "bb714622fa3c2e67", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation not in reference."}
+{"id": "4075abaedb1f80c8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference."}
+{"id": "3d3451e20e90e31f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference."}
+{"id": "5abd708555f1f43f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference."}
+{"id": "e1bf157ad5b05f6c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic association, not a listing."}
+{"id": "6af1858503ba852b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No listing or association between MASAK Genel Tebliği No.7 and 5490 sayılı Kanun."}
+{"id": "0adde20d147d75f5", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No listing or association between 7262 sayılı Kanun and Ödeme hizmeti."}
+{"id": "caffb0449abc2538", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No listing or association between 6563 Sayılı Kanun and 7262 Sayılı Kanun."}
+{"id": "3cbd17e98c4716c0", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities 'Law' and 'Guidelines' do not match specific entities."}
+{"id": "7af2f03dcefc938c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No listing or association between FAST and TR Karekod."}
+{"id": "9d840f6fd780aae8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL and article number do not match any reference."}
+{"id": "a06a85c7a16cb4cd", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Predicate 'is' does not specify a document type."}
+{"id": "b011b99c840273ef", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No listing or association between Tedbirler Yönetmeliği and Sektörel İyi Uygulamalar Rehberi."}
+{"id": "d1cb2de199102c13", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL and Central Bank do not match any reference."}
+{"id": "070b5502668cc977", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G076", "reason": "FAST TR Karekod İşyeri Ödemeleri is listed under II- TCMB TALİMATLARI."}
+{"id": "b57da7d7769d50d4", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Legal-force claim, not a listing fact."}
+{"id": "3565a3dc609fd1a1", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "EPK/ÖK Law is not a reference entity."}
+{"id": "8d5d16d7d5a9c30e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Legal-force claim, not a listing fact."}
+{"id": "4a1d89289eab281c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "20e301c3d42ee761", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Mevzuat Website is not a reference entity."}
+{"id": "1d86711d16ee58ad", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match MASAK Genel Tebliği No.7."}
+{"id": "c19c05d52199607e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G045", "reason": "Matches type of Kitle imha silahları yönetmeliği."}
+{"id": "bd1c248511fa8ec1", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation between law and title is not in reference."}
+{"id": "d998bc0a1b5c0b01", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match Terörün finansmanının önlenmesi yönetmeliği."}
+{"id": "8e28e106a53b43c4", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match 6493 sayılı Kanun."}
+{"id": "a5fd0bbd1e9bc63c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match 6502 sayılı Kanun's URL."}
+{"id": "6d1d674eac985e96", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "2c0041fc9feca1e7", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL related to generic entity, not a specific document."}
+{"id": "9937885b7a354a49", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject OCR damage, but relation is not a listing."}
+{"id": "36836a5322eb780c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation between two laws not in reference."}
+{"id": "806d0ccfde596b1c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation claim, not a listing or article reference."}
+{"id": "869bc6a2fc8dff28", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject OCR damage, object is generic."}
+{"id": "6131457c464c7334", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Contains relation not in reference for these entities."}
+{"id": "0853c0297df74300", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Connects relation not in reference for these entities."}
+{"id": "a7c3d6bcbdc74c87", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object are generic or damaged."}
+{"id": "ca2b8756a4eb19ec", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or URL match for 'yönetmelik h'."}
+{"id": "dc9a997ab7af1625", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Talimatlar' and 'rehberler' are generic entities."}
+{"id": "d3de815a8ecb5bbf", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No specific article 5 reference in the data."}
+{"id": "e8d89ab4a1e358c9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Is managed by' is not a listing or URL relation."}
+{"id": "53df316674f0ff52", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference URL."}
+{"id": "85aaa108ac0d528a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Related to' is not a listing or URL relation."}
+{"id": "88bf242e88d4d4d2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No transitive or direct relation between these laws."}
+{"id": "3190df152727284f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No transitive or direct relation between these laws."}
+{"id": "71f797d6181f8bdd", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Krypto kullanılmaması yönetmelik' is not directly listed under 'kanun ile yönetmelik ve tebligler'."}
+{"id": "b0149fd085a83e08", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Regulations/Law' is a generic entity."}
+{"id": "d9e0925383fd6529", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "f308bb66f541a55d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "d242fb3a8ad2629d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "315eafe9f7cec273", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation not in reference."}
+{"id": "66fb72a1fe3cc918", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "d18c1d461efc0c6a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "4d9b519dca0a0c29", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G062", "reason": "URL matches reference fact for 6563 sayılı kanun."}
+{"id": "ccfa16c6387073de", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "e50716e5600ff7cc", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match reference fact for 91 sayılı gider vergileri genel tebliği."}
+{"id": "5c8ba84645f0cfd5", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Related to is not a listing fact."}
+{"id": "7589c1e241e39a7a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G078", "reason": "Subject and object match G078 entities, relation accepted."}
+{"id": "642dd9dfc326e3c5", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G053", "reason": "Both entities listed under 5464, relation accepted."}
+{"id": "95e54f009c9bf0fb", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject is a URL, not a law, object is generic."}
+{"id": "81295727655c1090", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Object is generic, not a specific listing."}
+{"id": "6c8a022c4c6299e4", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object do not match any reference."}
+{"id": "5e7b4bf1aaed853c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Object is generic, not a specific listing."}
+{"id": "34abc89cfdd7d69a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "ea810593c8ca0471", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities and relation do not match any reference."}
+{"id": "057a258f065e535c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match Tedbirler Yönetmeliği's URL."}
+{"id": "140c3560da65a2fb", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic subject 'kanun' does not match specific law."}
+{"id": "c3d1b35bbed568f4", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities 'mevzuat kaynakları' and 'kanun' do not match specific reference entities."}
+{"id": "272f05dd16832d2a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation from title to document is not in reference."}
+{"id": "05ee08b6403bf030", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Regulates' is not a listing fact."}
+{"id": "64243a3e0239c5f5", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities 'Fast Track' and 'Government' do not match any reference entities."}
+{"id": "4037d3d6cf2b160c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities 'kanun' and 'talimatlar' do not match specific reference entities."}
+{"id": "bc159b251b17a6cf", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities 'law' and 'regulation' do not match specific reference entities."}
+{"id": "f56c2f45cc999566", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Masak' is not a document type in the reference."}
+{"id": "d26b7bbc54b1412f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match the reference URL for 6493 sayılı Kanun."}
+{"id": "806ae565e7875d51", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Related to' is accepted for listing, but entities do not match reference."}
+{"id": "9e9c5d942cd26f27", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities 'talimatlar' and 'ödemeler' do not match specific reference entities."}
+{"id": "ed7a4d8d7991aca7", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject 'mevzuatno=5490' is not a valid entity."}
+{"id": "9b04f447e6fc683e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject 'yönetmelik h' is not a valid entity."}
+{"id": "5cced43e80c45996", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match Tedbirler Yönetmeliği's URL."}
+{"id": "df2cdaeb5029ca0c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation 'indirectly is part' is not a listing fact."}
+{"id": "67ac1d8a5ee717f8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Regulates' is not a listing fact."}
+{"id": "17809a229b5b72bf", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Related to' is too generic for 'mevzuat'."}
+{"id": "fc9769c96d33588d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object are not valid entities."}
+{"id": "b2a7d666491f9063", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation 'related to via' is not a listing fact."}
+{"id": "50abf0e5a2356a77", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match Kitle imha silahları yönetmeliği's URL."}
+{"id": "fcbdaadc84cc2637", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Yönetmelik' and 'Tax Regulations' are not valid entities."}
+{"id": "e14a5d4ec4c545fc", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "9bfe7e892eeadcaa", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are too generic and do not match any reference fact."}
+{"id": "2f6dbff6baea26df", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "08b4ce9828a28f0f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G005", "reason": "Generic association matches listing under 6493 sayılı Kanun."}
+{"id": "e66b9960bbd73b4c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "6ed47ed6af4e500c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "3cc75410189d9aab", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "c20df96691911df8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match the reference URL for MASAK Genel Tebliği No.7."}
+{"id": "875d85db48d6de19", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "4351612aa655b593", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match the reference URL for Hizmetler Yönetmeliği."}
+{"id": "8925e74397593455", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "daa995bc2e83ff18", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "37d452678fc56d0d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two documents not in reference."}
+{"id": "7d4b967e4169be65", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities not in reference."}
+{"id": "5a51155ac19a163b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation claim not a listing fact."}
+{"id": "de9acdeafbde1891", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities not in reference."}
+{"id": "c23141c1b0a34e6e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL mismatch for the regulation."}
+{"id": "72de2fbbbc761470", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL mismatch for the law."}
+{"id": "16a88dc9e0eb5a73", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities not in reference."}
+{"id": "ca5d775ac51b3fb6", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G056", "reason": "Correct type relation for 5490 sayılı kanun."}
+{"id": "fde11111f2f4570c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "b8c52252cc587316", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "352fe9ad7fd48591", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "8c6d091fc52fb863", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "bf45ddbf20c47afc", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "46156b01a81baebc", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "122929fcc69fb572", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "547a7b841a86e500", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "9b9a0f256102f84b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "683885ada148f2e1", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation and object do not match any reference fact."}
+{"id": "f5a8cec826f70e31", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G048", "reason": "Matches document type of 5464 sayılı Kanun."}
+{"id": "48703c66a2ac7b34", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference URL."}
+{"id": "35a563057652f6c2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation claim, not a listing fact."}
+{"id": "43a80627f06f3504", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference."}
+{"id": "1062f82b321ef2c2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation claim, not a listing fact."}
+{"id": "a68f28d8bb280ac7", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic association, not a listing fact."}
+{"id": "b04fde0552b4a71e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation claim, not a listing fact."}
+{"id": "9a1d5b0066532694", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation claim, not a listing fact."}
+{"id": "6015905d85f73cd1", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference."}
+{"id": "bc82e8829f05fc68", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G072", "reason": "Matches 6502 sayılı Kanun contained in section."}
+{"id": "e99e66cd49ca5764", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "061fcb28ded5914a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject is damaged and object URL does not match any reference."}
+{"id": "698fdcc87873aaf7", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "93b0f1d0cd5c191a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "1b801a78333531a5", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between a law and a generic term."}
+{"id": "58067a4076d1279b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Governed by is not a listing relation."}
+{"id": "9f7912aac18809bb", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are too generic and not in reference."}
+{"id": "c94a3ab108ca30a1", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference for 6563 sayılı Kanun."}
+{"id": "de636cf7513c269a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G046", "reason": "Correct URL for Terörün finansmanının önlenmesi yönetmeliği."}
+{"id": "5facb3201507d5e8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Predicate and object are incorrect for URL type relation."}
+{"id": "4dc4a29c24affc8a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic and not in reference."}
+{"id": "8053f5f64a5a7bff", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match reference for Sektörel İyi Uygulamalar Rehberi."}
+{"id": "f52f0e150464bfd1", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G010", "reason": "URL matches TR Karekod Yönetmeliği."}
+{"id": "e678d3de523208cb", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are not directly related in reference."}
+{"id": "c27a36dd8a2273ed", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match reference for Sektörel İyi Uygulamalar Rehberi."}
+{"id": "1c24b60bd591ad64", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "62be10bf37ee3054", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "f0d6c592ff610e37", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation 'influences' is not a listing fact."}
+{"id": "e473558283277f3a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G054", "reason": "URL matches Kredi Kartları Taksit Sınırları ve Yasakları."}
+{"id": "a8084dc8e9b4b066", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct relation between these two documents in reference."}
+{"id": "2032058ce8e176fc", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object are generic entities."}
+{"id": "e836145b9605c580", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G054", "reason": "Subject and URL match reference fact."}
+{"id": "5ad917739eb6bae0", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G065", "reason": "Subject and object match reference fact."}
+{"id": "ddfa9f9a8446c7cd", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G074", "reason": "Subject and URL match reference fact."}
+{"id": "98cf852c26a9a49f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object are generic entities."}
+{"id": "f223d0a85e25321e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object are generic entities."}
+{"id": "736cc9e93d0896eb", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object are generic entities."}
+{"id": "a974e75b5c324b9b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object are generic entities."}
+{"id": "5157d3a4edc16987", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G071", "reason": "Subject and URL match reference fact."}
+{"id": "4a0037ddb7d30d1f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object are generic entities."}
+{"id": "f776eed8b5046db0", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are not directly linked in reference."}
+{"id": "f4532013d1cff410", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Indirect part relation not in reference."}
+{"id": "f5c13b2fabadf648", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities and relation do not match reference."}
+{"id": "eac8adf2d0633452", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation between two laws not in reference."}
+{"id": "5c47b1bdb2109810", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation claim not in reference."}
+{"id": "1502cfe0c62df9b8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference for 6493 Kanun mentioning madde 25."}
+{"id": "419c464c90187ea2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities and relation do not match reference."}
+{"id": "e4bd6bedc5fe7312", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference for relation between these tebliğs."}
+{"id": "20b8768d3d8913b4", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation claim not in reference."}
+{"id": "c2b440f6b719196b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Published by relation not in reference."}
+{"id": "d73ad3a6122b57e2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference fact."}
+{"id": "00f40062337d27fe", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference fact."}
+{"id": "da54926ad9be85e2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G039", "reason": "Matches document type of 'Terörün finansmanının önlenmesi yönetmeliği'."}
+{"id": "97c277b073edf5d3", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic and do not match any reference fact."}
+{"id": "60a390b9f6117a44", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "438c51ab5c9e419f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation is not a listing fact."}
+{"id": "78e456c8048b97e5", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference fact for 5490 sayılı Kanun."}
+{"id": "0b5224b005cc7c87", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "bba811e946e20dae", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic and do not match any reference fact."}
+{"id": "a03e60cf114881ee", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Tebdirtler yönetmelik' does not match any reference document."}
+{"id": "d72943555b8d80e6", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "af60a3fa491f535c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities match G038, but 'includes' is not a listing relation."}
+{"id": "5b8283f76b713b48", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "d91f2a6fea5af774", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "ccb8c191b1cb771a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference fact for MASAK 5 No.lu Tebliğ."}
+{"id": "f37331cbad748d74", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "702c2d96c1caa5bc", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "9a3a489d9eb6272c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities match G065, but relation is inverse."}
+{"id": "d87003f71d8d5fb9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "e236e2eb88a8aefc", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "842b26baba3bf3db", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Legal-force claim, not a listing fact."}
+{"id": "b1169e99ae7dfb4d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities, not specific to reference."}
+{"id": "1d27ad8d4d073995", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws."}
+{"id": "e095c05c693c777d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entity 'yönetmelik', not specific."}
+{"id": "d7e50ecbdce97b9c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL given as type, incorrect relation."}
+{"id": "52135a509e20c37d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Legal-force claim, not a listing fact."}
+{"id": "8f64415e8dbc3825", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws."}
+{"id": "18523357faf7c85c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities, not specific to reference."}
+{"id": "e930ff0bba67136b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws."}
+{"id": "b8a57fd44e2cfa13", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Different URL, not matching reference."}
+{"id": "06095f2083b463bb", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "474615ab4f23a08b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference."}
+{"id": "fee6421142d03b3b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference."}
+{"id": "f2a1526589d94644", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation not in reference."}
+{"id": "8ac126c64b04baf7", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic link, not a specific URL."}
+{"id": "416d62cd551292c9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Guidance is not a listing fact."}
+{"id": "d2f605aac8e2cc95", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference."}
+{"id": "9e9487ddaccdf80b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference."}
+{"id": "87cfe75a4ffc257c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Influence is not a listing fact."}
+{"id": "13fb88072eb9456f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G071", "reason": "Entities and URL match G071."}
+{"id": "7bba72d76747ba4e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object do not match any specific reference entities."}
+{"id": "f92ac194e3c77b09", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object do not match any specific reference entities."}
+{"id": "ed2a4240eacbf847", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object do not match any specific reference entities."}
+{"id": "3960fe2fd984b804", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws is not in the reference."}
+{"id": "ebcb5e92cbf8ddf2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject is generic and does not match a specific reference entity."}
+{"id": "eba7607743a4a843", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws is not in the reference."}
+{"id": "9ac8beff5dcdf0f2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match the reference URL for Hizmetler Yönetmeliği."}
+{"id": "7b7728c139d36232", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between a regulation and a law is not in the reference."}
+{"id": "8ecc43fa6149229f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Indirect inclusion is not a direct listing in the reference."}
+{"id": "5489e3be04cd75dc", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject is generic and does not match a specific reference entity."}
+{"id": "ab5a80f57d5de1db", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation claim is not a listing fact."}
+{"id": "0c00705eda8ab7d2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G078", "reason": "Correct entities and relation for listing."}
+{"id": "a4d696ef330307a8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference."}
+{"id": "f35fff00a1923ebf", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Based on claim is not a listing fact."}
+{"id": "ecdfc1fa602dabe6", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Related to via is not a listing fact."}
+{"id": "652cb7dab273dc22", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference."}
+{"id": "727eec96c5de0816", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference."}
+{"id": "7915d36d264203dd", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference."}
+{"id": "a662dadb374468d2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation claim is not a listing fact."}
+{"id": "7ea9a19d1bd51316", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation not in reference."}
+{"id": "89ea3bb2dacad46d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact relates 5464 and 5490 sayılı kanun."}
+{"id": "c1d3ee06249da585", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Kültür ve Mühendislik Sağlıkları Yönetmelik is not in reference."}
+{"id": "5205b22e241d4192", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Kitle imha silahları yönetmeliği is listed under 7262 sayılı Kanun."}
+{"id": "7e42c264a850a17c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL 39927 is for Yönetmelik - Ödeme hizmeti madde 25."}
+{"id": "40c06ad4722f9df5", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object are too generic."}
+{"id": "f14e2ccb4bbfeca1", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL 38566 is for MASAK Genel Tebliği No.19."}
+{"id": "9a2c498a5996de2d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact for TCMB and İşyeri Ödemeleri."}
+{"id": "d73aa2ba01a19214", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "TR Karekod Yönetmeliği is listed under 6493 sayılı Kanun."}
+{"id": "fa4d2ccb25a6f3ef", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "MASAK Genel Tebliği No.5 is not in reference."}
+{"id": "64af672b46a58154", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object are too generic."}
+{"id": "d31eb829f77f3982", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "eae2cf6b2ee2c8cb", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G030", "reason": "Correct type for MASAK Genel Tebliği No.7."}
+{"id": "e7605bd91f5687aa", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Kitle imha silahları is not a specific entity."}
+{"id": "bc68075500bb9a8e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation between two laws is not listed."}
+{"id": "d76ec783b48f0d9e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match 7262 sayılı Kanun."}
+{"id": "8eb4563c88ec6d64", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Artificial intelligence is not in reference."}
+{"id": "06aa3df285b3708e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation between two laws is not listed."}
+{"id": "792aa8e6ff01f384", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation between two laws is not listed."}
+{"id": "76e70718c8884d48", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match Kitle imha silahları yönetmeliği."}
+{"id": "bd8e8c4702fa2881", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL is not a type."}
+{"id": "001e4e1d820e4ab2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G042", "reason": "Matches document type of 7262 sayılı Kanun."}
+{"id": "a594166f4adaa8d4", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "f90668b4c8c511b9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities and URL do not match any reference fact."}
+{"id": "461ad94f0c3d7ab4", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities and URL do not match any reference fact."}
+{"id": "0a74417df8245cfe", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities and URL do not match any reference fact."}
+{"id": "bc9dd67227b274be", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic association with 'kanun' is not specific enough."}
+{"id": "ec739fbc1104b2eb", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "c940283db6204a0c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "897d84942e62423b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "f0d161bdf157e443", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "c0b001a5309809e8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic and do not match any specific reference."}
+{"id": "11c5828ca52f0ab4", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "0fb257aa9875164d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws is not in reference."}
+{"id": "f085844b0320fd75", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities and non-listing relation."}
+{"id": "42c053fefef0742b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match the reference for 5464 sayılı kanun."}
+{"id": "8909f955240e33cb", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws is not in reference."}
+{"id": "f119e0f30beeb28d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities and non-listing relation."}
+{"id": "72816809fec61118", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL is not directly listed under the subject."}
+{"id": "6a6e853b7bcde62f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities and non-listing relation."}
+{"id": "7fb3eadefa29e935", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match the reference for the subject."}
+{"id": "a2fd5bbad7065144", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "f770ffed0f1ae984", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact for article 5 compliance."}
+{"id": "348ce59ba8fdf643", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL matches G069 but relation is incorrect."}
+{"id": "a405598c74b757a6", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities, no specific document match."}
+{"id": "bace5f726c386d4d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Prevention is not a listing fact."}
+{"id": "1f426d23fc39eb6e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No specific entities or relation match."}
+{"id": "2230a6782bd3a0e6", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "4fa2676bc18cb12b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "7262 Kanun does not contain madde 45."}
+{"id": "0945441458f4f565", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match 5464 Kanun."}
+{"id": "6a2c4500979101dc", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference for MASAK Genel Tebliği No.5."}
+{"id": "269375ed4f19cdbd", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact relates 6493 and 5549 sayılı kanun."}
+{"id": "eb819a7ec1ae8afa", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'tcmb' and 'epk' are not reference entities."}
+{"id": "ff5a5d02c44c5115", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "3494da58ef91b0ef", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'c.' and 'Regulations/Law' are not reference entities."}
+{"id": "40ac1c59835b393b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference URL for 6563 sayılı Kanun."}
+{"id": "3fa0300aa1194b54", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact relates 6493 and 6502 sayılı kanun."}
+{"id": "e196fc60d1d8f8e9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'law' and 'regulation' are not specific entities."}
+{"id": "e3515e3e9d10aa69", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference URL for Kitle imha silahları."}
+{"id": "892a4d941505537e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G017", "reason": "URL matches 91 sayılı Gider Vergileri Genel Tebliği."}
+{"id": "2e3189b8e85502fd", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'ilke_karar' and 'Regulations/Law' are not reference entities."}
+{"id": "f4fe4c8fd5898851", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "8c1ca3f8882459df", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match TR Karekod Yönetmeliği."}
+{"id": "8ba7f3464462587e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match 5464 sayılı Kanun."}
+{"id": "17c9d986e59fe6f6", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match Veri Paylaşım Servisleri Tebliği."}
+{"id": "5921522d1fdad2d4", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Indirect inclusion is not a listing fact."}
+{"id": "d706e5c9e91154b2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Association is not a listing fact."}
+{"id": "5307c7842117e7a1", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G016", "reason": "URL matches Veri Paylaşım Servisleri Tebliği."}
+{"id": "94aebfe33b17cdcf", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities are not in reference."}
+{"id": "5b6a7a58477e2fef", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G069", "reason": "URL matches 6698 sayılı Kanun."}
+{"id": "c527d170084f6de2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities are not in reference."}
+{"id": "8a41516308d3b10f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G041", "reason": "Subject and object match G041 with accepted spelling."}
+{"id": "d0f61a2435169342", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or association fact between these entities."}
+{"id": "4fb000e9c2e3e5e5", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or association fact between these URLs."}
+{"id": "f634480fcefd1034", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Incorrect type; 'masak' is not a document type."}
+{"id": "569254c1a154895a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities 'epk' and 'yönetmelik' are not specific enough."}
+{"id": "2abaf7d6e73ce791", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match the reference URL for this item."}
+{"id": "81cf778de0d68a94", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "a277e5e2fd55b863", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or association fact between these entities."}
+{"id": "e079d9745ee72e9c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or association fact between these entities."}
+{"id": "36dd750623dfc46a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or association fact between these entities."}
+{"id": "82f0e948556aadd8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object do not match any reference entities."}
+{"id": "60a1b611a1255969", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL matches Kripto kullanılmaması yönetmeliği, but relation is not URL-specific."}
+{"id": "3d7347ac2e58b0b8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or type relation between these documents."}
+{"id": "4b52a3ab4019f91f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match 91 sayılı Gider Vergileri Genel Tebliği."}
+{"id": "b98d4ed34f06eff6", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G030", "reason": "Matches MASAK Genel Tebliği No.7 type as Tebliğ."}
+{"id": "3367d9c8d6e08f15", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL matches Banka ve Kredi Kartları Yönetmeliği, but relation is not type-specific."}
+{"id": "e1cd3be5541d2a0f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct relation between these two laws in reference."}
+{"id": "a61ea09aee9b2937", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object do not match any reference entities."}
+{"id": "cab516b4431d7e42", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct relation between these entities in reference."}
+{"id": "5c656231d61b816c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject is generic, URL matches 5549 sayılı Kanun."}
+{"id": "bc3d50c01dcc0a7c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "b505022c801886cc", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No transitive or skipped-level relations."}
+{"id": "3be453122adf73f7", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "EPK is not a reference entity."}
+{"id": "ba7bd14553fc9d16", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference."}
+{"id": "007cb8435d919600", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Related to' is not a listing fact."}
+{"id": "b6098f3ba5900cf4", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Based on' is not a listing fact."}
+{"id": "56aaca243a953306", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Mevzuat' is not a specific type."}
+{"id": "7fe55cfc19bdb5ac", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Regulated by' is not a listing fact."}
+{"id": "3bebc03526a34d69", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are merged and not specific."}
+{"id": "8a7b6f16f733681b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference for this regulation and law."}
+{"id": "182331f1af0694d9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G017", "reason": "Subject and object match G017."}
+{"id": "d835065b05c9dfef", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference."}
+{"id": "4eea95362df36425", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Object is a URL, not a type."}
+{"id": "4236a7262e210fb4", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct link between these documents."}
+{"id": "c82a08cf067a031a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are too generic."}
+{"id": "c37eaa44e4d6e250", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Predicate 'guides' is not a listing fact."}
+{"id": "4090acd80b305e8a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are too generic or damaged."}
+{"id": "4194c5ec0df06e19", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference."}
+{"id": "89d2ba1c2eff63c8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are too generic or translated."}
+{"id": "7364e6073a795520", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are too generic."}
+{"id": "1dd8a8e26f247914", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic and not in reference."}
+{"id": "530a76c0ecf4110c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are not directly related in reference."}
+{"id": "be2a0a22c8506136", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL is incorrect for 6698 sayılı kanun."}
+{"id": "612d6c6f16d781a3", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic and not in reference."}
+{"id": "197c9306bef6400b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "567e8affda1b5545", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws."}
+{"id": "4d18fe318348013c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic and not in reference."}
+{"id": "043b7aad54003118", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are not directly related in reference."}
+{"id": "9120479ab219b6ae", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are not directly related in reference."}
+{"id": "354f0bff850fc216", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic and not in reference."}
+{"id": "fadba607114ca253", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject is damaged and generic, object is generic."}
+{"id": "2283e4f28faba848", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic and not in reference."}
+{"id": "6513850462a23182", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic and not in reference."}
+{"id": "a070ec8cc1f7fb78", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object are merged and not in reference."}
+{"id": "a71f77ffa9e23f37", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or association between these entities."}
+{"id": "c5d7a9bb61f45910", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match MASAK 5 No.lu Tebliğ's URL."}
+{"id": "6cb199d67d58cf33", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Affects is not a listing relation."}
+{"id": "d5f4208dc77ab1dd", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are damaged and not in reference."}
+{"id": "6067a506096c4cda", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference URL."}
+{"id": "94dc48b3daa309a7", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Article reference does not match any reference."}
+{"id": "9998a2c22ecc2bbc", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G052", "reason": "URL matches Banka ve Kredi Kartları Yönetmeliği."}
+{"id": "8e9a7a8edf70d9ec", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "bbca62237b581973", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws."}
+{"id": "d364bb231dfde1db", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "4de86cd0f6a128d8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws."}
+{"id": "f23d02ac7943e3b4", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic association with 'kanun'."}
+{"id": "ecf78f3ff1fef65e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Mezanut' is not a valid entity."}
+{"id": "2d0302e313675a13", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Fast Track' is not a valid entity."}
+{"id": "1a7f2d13b756cb60", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Incorrect article reference."}
+{"id": "08a8bc7fffe704b2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Turkish Laws' is not a valid entity."}
+{"id": "bb177320a9b6a6d8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL matches Banka ve Kredi Kartları Yönetmeliği, but object does not match article 25."}
+{"id": "f7d1aa588c3596eb", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL matches MASAK 5 No.lu Tebliğ, but object is too generic."}
+{"id": "9435b69994140ed0", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object are generic and do not match any reference."}
+{"id": "59d4ccae7c86519d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object are generic and do not match any reference."}
+{"id": "fe09b20e9ec357c5", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference document."}
+{"id": "93051d18b910ea35", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject matches Kitle imha silahları yönetmeliği, but object does not match."}
+{"id": "8d34dc441790fbd4", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match Banka ve Kredi Kartları Yönetmeliği."}
+{"id": "0fb0ce76f111dd3b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Indirect inclusion is not in reference."}
+{"id": "0146b174d812f087", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match Kripto kullanılmaması yönetmeliği."}
+{"id": "f44f7bdded58e4fa", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic association with 'kanun' is not specific enough."}
+{"id": "f367a79bb173ff75", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference."}
+{"id": "d1279d0248fc0afd", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact for this association."}
+{"id": "2767204db90a1ec7", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities not in reference."}
+{"id": "47995afeedd44080", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL matches G054, but relation is not listing."}
+{"id": "704dac117f987f19", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation claim is not a listing fact."}
+{"id": "c5db5bea404a8e80", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Implements is not a listing fact."}
+{"id": "2eaa2a4e03c7df7f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact for this association."}
+{"id": "adf0cdbdc5c1c67a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact for this association."}
+{"id": "d528ef23239a116c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact for law-to-law relation."}
+{"id": "64e3b375ea55c22b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities not in reference."}
+{"id": "1d524c42118041fd", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "fcdfdcec4e2e492d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "55796c3cc2bb32b3", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Incorrect object type for has_type relation."}
+{"id": "24719d3957e8816f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Influence is not a listing or type relation."}
+{"id": "1c2eac9059fee940", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entity 'tebliğ' not specific enough."}
+{"id": "97a25d53f114726f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic object 'Regulations/Law' not specific enough."}
+{"id": "e78ae621f31cb639", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Skipped-level relation from section to document."}
+{"id": "64946062372e5fe2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match 6502 sayılı kanun's URL."}
+{"id": "a915058cf5f2fe51", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic association with 'mevzuat' not specific enough."}
+{"id": "d64cb1be1cf05526", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities 'guideline' and 'notice' not specific enough."}
+{"id": "b6835fd7967a26a8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference fact."}
+{"id": "733689d9ca213d1e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or URL relation."}
+{"id": "6b4e1a3f3434bdc7", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic and not in reference."}
+{"id": "38c94e100bc9ad0a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or URL relation."}
+{"id": "bfd83b3601ee22a4", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are not in reference."}
+{"id": "513cd9617f88f85c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or URL relation."}
+{"id": "ea66a07b175b52a1", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Predicate does not match 'has_type'."}
+{"id": "708eb22b4d50e23d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference fact."}
+{"id": "25bdfa221802f39e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are not in reference."}
+{"id": "1a7ed274fddfd483", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or URL relation."}
+{"id": "047bca32aa2abeff", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are not specific enough to match any reference fact."}
+{"id": "25cc45fe86ffd5ab", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G008", "reason": "TR Karekod Yönetmeliği is listed under 6493 sayılı Kanun."}
+{"id": "df4529f22c0a7c2e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities 'kanun' and 'Mevzuat' do not match specific reference entities."}
+{"id": "c99eea04a4bb4568", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "6b7424bfed4a6baf", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "04fca497a2e8c2dd", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "b406c297e211c688", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G052", "reason": "URL matches Banka ve Kredi Kartları Yönetmeliği."}
+{"id": "d7efcfcd6612cea2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "41229b228abeed4f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "c34e700f8af32875", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G021", "reason": "5549 sayılı Kanun is a Kanun."}
+{"id": "d3c1b14535497822", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference for 6493 sayılı Kanun."}
+{"id": "037860690a7221e4", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Mezanut' and 'Law' are generic entities."}
+{"id": "13d7d57ed3828511", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match Kitle İmha Silahları Yönetmeliği."}
+{"id": "f867dfeccb6a545a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact connects these two documents."}
+{"id": "77f417e0c77bfef5", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference."}
+{"id": "c9285f2f29380c67", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference."}
+{"id": "118aaa34247664cb", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference."}
+{"id": "24b41388a849e420", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference."}
+{"id": "a00a706a7786bb77", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match Hizmetler Yönetmeliği."}
+{"id": "b028f788fd9dc8fb", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference."}
+{"id": "1f8b60f9c5358fc0", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Legal-force claim is not a listing fact."}
+{"id": "07edf9bbe7035133", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or association in reference."}
+{"id": "f109c6657867c191", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic or invented entities are not matched."}
+{"id": "3a6edfa74d31c079", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Legal-force claim is not a listing fact."}
+{"id": "d41f0e91956bd004", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G078", "reason": "Matches G078 by association with TÖDEB decisions."}
+{"id": "ab2f17376b0546fd", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL matches G034 but subject is generic."}
+{"id": "7c50ae001bb3e4d9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic or invented entities are not matched."}
+{"id": "7329f670bfdb2bfd", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Legal-force claim is not a listing fact."}
+{"id": "fdf78acf37963c35", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Indirect inclusion is not in reference."}
+{"id": "755080ff6bdc416a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Legal-force claim is not a listing fact."}
+{"id": "1d045da51ea9e63f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'issued by' is not a listing relation."}
+{"id": "0cf2dcc5828df7af", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Mezanut' and 'Financial Institutions' are not specific entities."}
+{"id": "162763ec7dc50abf", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'indirectly regulates' is not a listing relation."}
+{"id": "f72298e15b7620df", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws is not in reference."}
+{"id": "855906cc0b3f9690", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'yönetmelik' is a generic entity."}
+{"id": "c75f5138efb4cb5d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Mezanut' and 'Websites' are not specific entities."}
+{"id": "264fbb495fe454e7", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'yönetmelik' is a generic entity."}
+{"id": "7c7fded2de372e7e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Fast Track' is not a specific entity."}
+{"id": "7c036441fc5764d8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'published by' is not a listing relation."}
+{"id": "ac0ae755b40f74bc", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws is not in reference."}
+{"id": "75f3c4667785119c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference fact."}
+{"id": "937481305e70f86d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic 'yönetmelik' is not a specific entity."}
+{"id": "63ddfba426321583", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws is not in reference."}
+{"id": "c2f9fac05079ae6d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic 'regulation' and 'url' are not specific entities."}
+{"id": "9e33c63cbe46c2b9", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Influences' is not a listing relation."}
+{"id": "d062de3744ce27fc", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Consumer Protection Law' is not a specific reference entity."}
+{"id": "6f1627b82e2de68b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match the reference URL for 'Hizmetler Yönetmeliği'."}
+{"id": "2b0ddd830a9a65ef", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference fact for 'Tedbirler Yönetmeliği'."}
+{"id": "4b66796aba91f660", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Decision of Tödeb' is not a specific reference entity."}
+{"id": "6e05b1e709303633", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws is not in reference."}
+{"id": "979ee2865d089f48", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities 'masak tebliğ' and 'rehber' do not match specific reference entities."}
+{"id": "2751f94f1134132b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws is not in the reference."}
+{"id": "b7f8ec3e648c6015", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic object 'kanun' does not match a specific reference entity."}
+{"id": "97c160b923ddae2c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject 'Turkey' is a generic entity, not in the reference."}
+{"id": "ff0a7b54bc6ab2dc", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws is not in the reference."}
+{"id": "9f67eb89f2893a94", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities 'notice' and 'url' do not match specific reference entities."}
+{"id": "fa17bc439f53f8b5", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities 'Regulation' and 'yönetmelik' do not match specific reference entities."}
+{"id": "9030bdba1a1e292c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two documents is not in the reference."}
+{"id": "ed2d6c1bf71fc19d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject 'Turkish Code of Obligations' is not in the reference."}
+{"id": "cd8ffadd4ba33057", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws is not in the reference."}
+{"id": "684b585205985fba", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference for 5464 sayılı kanun."}
+{"id": "3d7fc9f63612ff44", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "d5a11e17a5de3eec", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'talimatlar' is too generic, not a specific entity."}
+{"id": "a8f10f742a94e74d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G048", "reason": "Matches 5464 sayılı Kanun type Kanun."}
+{"id": "ab7ee254db81db6d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference for Veri Paylaşım Servisleri Tebliği."}
+{"id": "9d7d873ca9d69e20", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation between two laws is not a listing fact."}
+{"id": "8e6d1bbe47d45a09", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G042", "reason": "Matches 7262 sayılı Kanun type Kanun."}
+{"id": "bc5157a0c85d02aa", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference for FAST TR Karekod."}
+{"id": "1ed431b8e1506c15", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation is not a listing fact."}
+{"id": "5909a0abd6baaf43", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Mezanut' is not a specific entity."}
+{"id": "2bd92490fdf962a7", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object do not match any reference."}
+{"id": "b48b76c38fd36d85", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object do not match any reference."}
+{"id": "ce71204b9149b618", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object do not match any reference."}
+{"id": "9d69f64386a8b592", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object do not match any reference."}
+{"id": "68a6606221716c73", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object do not match any reference."}
+{"id": "8445e9b646256dac", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match the subject's reference URL."}
+{"id": "7fa0318ce9ec4db1", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G054", "reason": "Matches the URL for Kredi Kartları Taksit Sınırları ve Yasakları."}
+{"id": "03e8db8b1fad7b94", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object do not match any reference."}
+{"id": "eb5167be90254f72", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Subject and object do not match any reference."}
+{"id": "f8f15e8e162142d7", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G062", "reason": "URL matches 6563 sayılı Kanun."}
+{"id": "8dda40b4bdf05e8e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G050", "reason": "Banka ve Kredi Kartları Yönetmeliği is listed under 5464 sayılı Kanun."}
+{"id": "9bf406ebd178d025", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "MASAK Genel Tebliğ is not a specific entity in the reference."}
+{"id": "ceb85b93a260698d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "TR Karekod Yönetmeliği related to Mevzuat is too generic."}
+{"id": "642032789c5c749f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Kripto kullanılmaması yönetmeliği is not addressed by MASAK Genel Tebliği No.7."}
+{"id": "f0dd5cba59dd0094", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL mismatch for MevzuatNo=6698 and MevzuatNo=5464."}
+{"id": "b7a58bb17bf1cb31", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Turkey and Central Bank are not specific entities in the reference."}
+{"id": "68b941f260165f68", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Article 5 part of Mevzuat is too generic."}
+{"id": "73e3fcee96e6d186", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Other and Law are not specific entities in the reference."}
+{"id": "c5e1df44b4d83adb", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation for the Prevention of Unfair Commercial Practices is not in the reference."}
+{"id": "71fe3b1afa3abff8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Kültür ve Mühendislik Sağlıkları Yönetmelik is not in the reference."}
+{"id": "521d4318e4d87d8d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or association between these entities."}
+{"id": "3f08b7c9e729c107", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'MASAK' is too generic, not a specific entity."}
+{"id": "d4732605c68ae777", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No direct listing or association between these entities."}
+{"id": "8285c0bc5f1d5a10", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation is not a listing fact."}
+{"id": "dab7ac03d459a5de", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match the reference URL for this document."}
+{"id": "8c8490b5ab7009ac", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Mevzuat' is too generic, not a specific entity."}
+{"id": "fc4e212e4277448d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are not specific or clear."}
+{"id": "0017b6e0cfe78548", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Mevzuat' is too generic, not a specific entity."}
+{"id": "0c914d7f2e3761a8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation not in reference."}
+{"id": "65bb7dfd78eb3e40", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Predicate and object do not match any reference fact."}
+{"id": "d89cd43f8828e566", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "9454f2f4176de7e8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "0fc03e0e27a9238f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "ba8f5d641c019e5a", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "72adbf76b93f4d84", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "8ad1b032ba24b7af", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "7348ccb5aa298a09", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "0e81f5e7943f589c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "b3566f26265536df", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match 6415 sayılı Kanun's URL."}
+{"id": "682a88d87817b867", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "87db82840bcb06b2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities 'mevzuat kaynakları' and 'yönetmelik'."}
+{"id": "559c70afbb76fedb", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G076", "reason": "Matches G076: 'FAST TR Karekod İşyeri Ödemeleri Hk.' listed under 'II- TCMB TALİMATLARI'."}
+{"id": "5f96df247abccdfc", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'EPK/ÖK Law' and 'Mass Notification System General Notification No.7' are not reference entities."}
+{"id": "8011ba847dd5b7b2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'EPK/ÖK Law' and 'Tax Regulations' are not reference entities."}
+{"id": "aa366b67cce01a09", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Tax Regulations' and 'Decision of the Fifth Chamber' are not reference entities."}
+{"id": "09c50ff402fa8e35", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'tcmb' and 'tr karekod' are not specific reference entities."}
+{"id": "43a5f6e5e2d47463", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'fatura_odenmes=_islemler' and 'odeme islemi' are not reference entities."}
+{"id": "eed3722028022e1c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Tax Regulations' and 'yönetmelik' are not reference entities."}
+{"id": "ee791c34ff275a44", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'Payment Instructions' and 'Decision of Tödeb' are not reference entities."}
+{"id": "e267ad2837616f75", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'finansmanının önlenmesi yönetmeliği' and 'hizmetler yönetmeliği' are not directly related in reference."}
+{"id": "790ad132257f22fd", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "609f785bb31a8267", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL matches G074 but relation and object do not."}
+{"id": "caf6815726b1c386", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are too generic to match any reference fact."}
+{"id": "ecfd1c93e6d3b954", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G026", "reason": "Matches G026 by entities and relation."}
+{"id": "e91db26c8a9c4518", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "b3764b40cb91dc7f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G002", "reason": "Matches G002 by entities and relation."}
+{"id": "e8fb2a8096f1bd50", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "d47385840975a4be", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Relation is not a listing or URL fact."}
+{"id": "86df2d1fdb4a19d0", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "c477ed5ece0f780e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are too generic to match any reference fact."}
+{"id": "81689939c8d2a631", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact relates two laws directly."}
+{"id": "eceb42a6d77aa79b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are unclear and do not match any reference."}
+{"id": "74aedbb9b51a4001", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact lists Mevzuat as part of MASAK Genel Tebliğ No.7."}
+{"id": "f7b4656762285d25", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL matches G059 but relation and object do not match."}
+{"id": "5f58499a828105d6", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation relation is not a listing fact."}
+{"id": "62863c184b3f108e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities and relation do not match any reference."}
+{"id": "7ea92359f522eb50", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic entities and relation do not match any reference."}
+{"id": "be5641404395d925", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G029", "reason": "Matches G029 with inverse phrasing."}
+{"id": "084ceb7c8edf89da", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Association is accepted as a listing fact, but entities do not match."}
+{"id": "dd5db7d0069da643", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities and relation do not match any reference."}
+{"id": "249c4fbd183543c2", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact relates two laws directly."}
+{"id": "86bccfaea324c4b7", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic or invented, not in reference."}
+{"id": "84e2f1353bf1f47e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL is for 5549 sayılı Kanun, not TÖDEB."}
+{"id": "d18178144a36fdb6", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic or invented, not in reference."}
+{"id": "3852cf43890aa77c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic or invented, not in reference."}
+{"id": "a0efd02f54332026", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic or invented, not in reference."}
+{"id": "1e9e2ff0887a10da", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "1012433599b1bb72", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are generic or invented, not in reference."}
+{"id": "60af30a6fbf07529", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "No reference fact relates two laws directly."}
+{"id": "7b361a5ae68b5441", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Influence is not a listing relation."}
+{"id": "1a14922bb6662edd", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Regulation claim is not a listing fact."}
+{"id": "db2b2ad1a3ad594b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "File format claim is not in reference."}
+{"id": "44b765a39dfb9e97", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic reference is not a listing fact."}
+{"id": "9e5066b9174c7bc8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic association with PDF is not in reference."}
+{"id": "cfa3a8c6b7653ba0", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Unrelated entities and predicate."}
+{"id": "f2243659761a8d13", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic association with Higher Council is not in reference."}
+{"id": "2620e36a01559c62", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Incorrect type association."}
+{"id": "fa7c600c78afb1de", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation not in reference."}
+{"id": "22b7dd1a8a478872", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G009", "reason": "Correct type association for TR Karekod Yönetmeliği."}
+{"id": "5762eeea638900c5", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Generic reference to EPK is not in reference."}
+{"id": "cb0b28885a335ec0", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference for this document."}
+{"id": "d821b931fd5afc4e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "a2aec88a5c06a5d6", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference for this document."}
+{"id": "4457f5985386670b", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "793f80dd4dfae00f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference for this document."}
+{"id": "5bade1636048d0ef", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "d0a4f463075a27af", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "7cb89e89dc846da3", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "4980ef7ddfbaafb8", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference for this document."}
+{"id": "3a50d4a97c8b2af0", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "b3aa02057ac9fc1f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "URL does not match any reference for 6415 sayılı kanun."}
+{"id": "94410c3ffb501f2d", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "'mevzuat' is too generic to match a specific reference."}
+{"id": "4c4a43f71fafae5e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Incorrect article and law association."}
+{"id": "09a0b580385e0762", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "bbe176ca1587aae3", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Transitive relation between two laws not in reference."}
+{"id": "c473219701b2ce05", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "200c667bfe87778e", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "8d408875afc14b5c", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities are too generic to match a specific reference."}
+{"id": "19bac441e4a305d7", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "10659f688ad84f19", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "5e0ce924f703aa8f", "matcher": "gpt-4o", "served_model": "gpt-4o-2024-08-06", "gold_id": "G035", "reason": "Subject and object match G035 with OCR damage."}

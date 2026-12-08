@@ -1,0 +1,128 @@
+{
+  "status": "automatic_post_hoc_breakdowns_NOT_human_validation",
+  "reference_facts": 78,
+  "reference_endpoints": 60,
+  "endpoint_matching": "deterministic normalised string equality; translated or paraphrased names do not match",
+  "graphs": [
+    {
+      "file": "additional_qwen7.json",
+      "extracted_triples": 23,
+      "inferred_triples": 6,
+      "extracted_only": {
+        "TP": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "F1": 0.0
+      },
+      "inferred_only_TP": 0,
+      "endpoints": {
+        "graph_endpoints": 19,
+        "graph_endpoints_matched": 10,
+        "reference_endpoints_matched": 10,
+        "precision": 0.5263157894736842,
+        "recall": 0.16666666666666666,
+        "F1": 0.25316455696202533
+      }
+    },
+    {
+      "file": "additional_qwen14.json",
+      "extracted_triples": 20,
+      "inferred_triples": 32,
+      "extracted_only": {
+        "TP": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "F1": 0.0
+      },
+      "inferred_only_TP": 0,
+      "endpoints": {
+        "graph_endpoints": 11,
+        "graph_endpoints_matched": 1,
+        "reference_endpoints_matched": 1,
+        "precision": 0.09090909090909091,
+        "recall": 0.016666666666666666,
+        "F1": 0.028169014084507043
+      }
+    },
+    {
+      "file": "additional_llama3.json",
+      "extracted_triples": 43,
+      "inferred_triples": 52,
+      "extracted_only": {
+        "TP": 1,
+        "precision": 0.023255813953488372,
+        "recall": 0.01282051282051282,
+        "F1": 0.01652892561983471
+      },
+      "inferred_only_TP": 1,
+      "endpoints": {
+        "graph_endpoints": 56,
+        "graph_endpoints_matched": 13,
+        "reference_endpoints_matched": 13,
+        "precision": 0.23214285714285715,
+        "recall": 0.21666666666666667,
+        "F1": 0.22413793103448276
+      }
+    },
+    {
+      "file": "additional_llama8.json",
+      "extracted_triples": 17,
+      "inferred_triples": 24,
+      "extracted_only": {
+        "TP": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "F1": 0.0
+      },
+      "inferred_only_TP": 0,
+      "endpoints": {
+        "graph_endpoints": 14,
+        "graph_endpoints_matched": 0,
+        "reference_endpoints_matched": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "F1": 0.0
+      }
+    },
+    {
+      "file": "additional_gpt4o.json",
+      "extracted_triples": 32,
+      "inferred_triples": 57,
+      "extracted_only": {
+        "TP": 4,
+        "precision": 0.125,
+        "recall": 0.05128205128205128,
+        "F1": 0.07272727272727274
+      },
+      "inferred_only_TP": 0,
+      "endpoints": {
+        "graph_endpoints": 35,
+        "graph_endpoints_matched": 26,
+        "reference_endpoints_matched": 26,
+        "precision": 0.7428571428571429,
+        "recall": 0.43333333333333335,
+        "F1": 0.5473684210526316
+      }
+    },
+    {
+      "file": "additional_gemini.json",
+      "extracted_triples": 60,
+      "inferred_triples": 96,
+      "extracted_only": {
+        "TP": 6,
+        "precision": 0.1,
+        "recall": 0.07692307692307693,
+        "F1": 0.08695652173913043
+      },
+      "inferred_only_TP": 4,
+      "endpoints": {
+        "graph_endpoints": 58,
+        "graph_endpoints_matched": 46,
+        "reference_endpoints_matched": 43,
+        "precision": 0.7931034482758621,
+        "recall": 0.7166666666666667,
+        "F1": 0.7529501332318234
+      }
+    }
+  ]
+}

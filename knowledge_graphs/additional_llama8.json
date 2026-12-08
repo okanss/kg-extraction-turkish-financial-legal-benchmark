@@ -1,0 +1,334 @@
+{
+  "metadata": {
+    "model": "hf.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF:Q4_K_M",
+    "run": "additional_2026_12_07",
+    "input_sha1": "8cdd29323f425eaa24327b63602101c43cbc324d",
+    "validation": "Candidate graph; not a human-verified reference KG",
+    "public_sharing_authorized": true,
+    "started_at_utc": "2026-12-07T08:13:28.011522+00:00",
+    "decoding": {
+      "temperature": 0.8,
+      "max_tokens": 8192
+    },
+    "response_models": [
+      "hf.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF:Q4_K_M"
+    ],
+    "ollama_digest": "c584bf675053bf17129be98a7c48fbff6cbc1d2d4a4f5e94356f0f84171ba11d"
+  },
+  "triples": [
+    {
+      "subject": "ök/epk",
+      "predicate": "related to",
+      "object": "Mezanut",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.7,
+      "chunk": 1
+    },
+    {
+      "subject": "Mezanut",
+      "predicate": "includes",
+      "object": "Turkish Laws",
+      "subject_type": "Concept",
+      "object_type": "Document",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.8500000000000001,
+      "chunk": 1
+    },
+    {
+      "subject": "Turkish Laws",
+      "predicate": "is",
+      "object": "Law",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 1.0,
+      "chunk": 3
+    },
+    {
+      "subject": "Mezanut",
+      "predicate": "includes",
+      "object": "Regulation",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.8500000000000001,
+      "chunk": 1
+    },
+    {
+      "subject": "Mezanut",
+      "predicate": "includes",
+      "object": "Other",
+      "subject_type": "Concept",
+      "object_type": "Document",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.8500000000000001,
+      "chunk": 1
+    },
+    {
+      "subject": "Mezanut",
+      "predicate": "includes",
+      "object": "Law",
+      "subject_type": "Concept",
+      "object_type": "Document",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.8500000000000001,
+      "chunk": 1
+    },
+    {
+      "subject": "Other",
+      "predicate": "is regulated by",
+      "object": "Law",
+      "subject_type": "Person",
+      "object_type": "Document",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.9,
+      "chunk": 2
+    },
+    {
+      "subject": "Law",
+      "predicate": "regulates",
+      "object": "Other",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 1.0,
+      "chunk": 2
+    },
+    {
+      "subject": "Law",
+      "predicate": "regulates",
+      "object": "Financial Institutions",
+      "subject_type": "Document",
+      "object_type": "Organization",
+      "relationship_category": "Associative",
+      "confidence": 1.0,
+      "chunk": 2
+    },
+    {
+      "subject": "Law",
+      "predicate": "regulates",
+      "object": "Payment Methods",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 1.0,
+      "chunk": 2
+    },
+    {
+      "subject": "Mezanut",
+      "predicate": "is",
+      "object": "Websites",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.95,
+      "chunk": 3
+    },
+    {
+      "subject": "Turkish Laws",
+      "predicate": "regulates",
+      "object": "Financial Institutions",
+      "subject_type": "Document",
+      "object_type": "Organization",
+      "relationship_category": "Associative",
+      "confidence": 1.0,
+      "chunk": 3
+    },
+    {
+      "subject": "Other",
+      "predicate": "is",
+      "object": "Guidelines",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.8500000000000001,
+      "chunk": 3
+    },
+    {
+      "subject": "Other",
+      "predicate": "is",
+      "object": "System",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.8500000000000001,
+      "chunk": 3
+    },
+    {
+      "subject": "Other",
+      "predicate": "is",
+      "object": "Payment Methods",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.75,
+      "chunk": 3
+    },
+    {
+      "subject": "Other",
+      "predicate": "is",
+      "object": "Policies",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.75,
+      "chunk": 3
+    },
+    {
+      "subject": "Fattura Odenmesi",
+      "predicate": "is",
+      "object": "a document",
+      "subject_type": "Concept",
+      "object_type": "Document",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.65,
+      "chunk": 3
+    },
+    {
+      "subject": "Mezanut",
+      "predicate": "regulates document",
+      "object": "Fattura Odenmesi",
+      "inferred": true
+    },
+    {
+      "subject": "Financial Institutions",
+      "predicate": "regulated by",
+      "object": "Mezanut",
+      "inferred": true
+    },
+    {
+      "subject": "Turkish Laws",
+      "predicate": "regulates document",
+      "object": "Fattura Odenmesi",
+      "inferred": true
+    },
+    {
+      "subject": "Law",
+      "predicate": "includes",
+      "object": "Turkish Laws",
+      "inferred": true
+    },
+    {
+      "subject": "Turkish Laws",
+      "predicate": "regulated by",
+      "object": "Financial Institutions",
+      "inferred": true
+    },
+    {
+      "subject": "Turkish Laws",
+      "predicate": "regulates",
+      "object": "Payment Methods",
+      "inferred": true
+    },
+    {
+      "subject": "ök/epk",
+      "predicate": "related to via",
+      "object": "Websites",
+      "inferred": true
+    },
+    {
+      "subject": "ök/epk",
+      "predicate": "related to via",
+      "object": "Turkish Laws",
+      "inferred": true
+    },
+    {
+      "subject": "ök/epk",
+      "predicate": "related to via",
+      "object": "Other",
+      "inferred": true
+    },
+    {
+      "subject": "ök/epk",
+      "predicate": "related to via",
+      "object": "Law",
+      "inferred": true
+    },
+    {
+      "subject": "ök/epk",
+      "predicate": "related to via",
+      "object": "Regulation",
+      "inferred": true
+    },
+    {
+      "subject": "Mezanut",
+      "predicate": "includes via Turkish",
+      "object": "Financial Institutions",
+      "inferred": true
+    },
+    {
+      "subject": "Mezanut",
+      "predicate": "includes via Other",
+      "object": "System",
+      "inferred": true
+    },
+    {
+      "subject": "Mezanut",
+      "predicate": "includes via Other",
+      "object": "Policies",
+      "inferred": true
+    },
+    {
+      "subject": "Mezanut",
+      "predicate": "includes via Other",
+      "object": "Guidelines",
+      "inferred": true
+    },
+    {
+      "subject": "Mezanut",
+      "predicate": "includes via Other",
+      "object": "Payment Methods",
+      "inferred": true
+    },
+    {
+      "subject": "Mezanut",
+      "predicate": "includes via Law",
+      "object": "Financial Institutions",
+      "inferred": true
+    },
+    {
+      "subject": "Mezanut",
+      "predicate": "includes via Law",
+      "object": "Payment Methods",
+      "inferred": true
+    },
+    {
+      "subject": "Turkish Laws",
+      "predicate": "is via Law",
+      "object": "Other",
+      "inferred": true
+    },
+    {
+      "subject": "Turkish Laws",
+      "predicate": "is via Law",
+      "object": "Payment Methods",
+      "inferred": true
+    },
+    {
+      "subject": "Other",
+      "predicate": "is regulated",
+      "object": "Financial Institutions",
+      "inferred": true
+    },
+    {
+      "subject": "Law",
+      "predicate": "regulates via Other",
+      "object": "System",
+      "inferred": true
+    },
+    {
+      "subject": "Law",
+      "predicate": "regulates via Other",
+      "object": "Policies",
+      "inferred": true
+    },
+    {
+      "subject": "Law",
+      "predicate": "regulates via Other",
+      "object": "Guidelines",
+      "inferred": true
+    }
+  ]
+}

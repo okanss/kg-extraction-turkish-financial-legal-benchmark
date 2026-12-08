@@ -1,0 +1,1061 @@
+{"id": "962b441ec34d48f9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Subject is a fragment, not the exact entity."}
+{"id": "b9fe9aa5269198c0", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the reference URL for this law."}
+{"id": "7ab378f191ccaa30", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "2faf742f535da53b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object is a generic fragment."}
+{"id": "96569a605fe7feb1", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Document is not listed under this law in reference."}
+{"id": "5cefb684f3418393", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object is a fragment."}
+{"id": "e5c93b986c003f5e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "0ffecff431356d2b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G054", "reason": "Matches the URL fact for this document."}
+{"id": "1627425c60390503", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G006", "reason": "Matches the document type fact."}
+{"id": "bd52881d8c5f1283", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Not a valid reference fact."}
+{"id": "7435a5bd6f223e33", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No relation between these two documents in reference"}
+{"id": "d7add276d431788e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities"}
+{"id": "c47547b1937b2875", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities"}
+{"id": "52f9eef1aa77d634", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic/invented entity and relation"}
+{"id": "64eafc2f2a3f6065", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity and relation"}
+{"id": "d1924f31777259d9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No relation between these two documents in reference"}
+{"id": "26a9fc1282f6bf28", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL mismatch"}
+{"id": "89f4e44a8a0dc254", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL mismatch"}
+{"id": "6bbb11f1743c6342", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities"}
+{"id": "2271500a613fe3a9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities"}
+{"id": "b05c2e87c31cac43", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "The reference does not list 91 sayılı Gider Vergileri Genel Tebliği under 7262 sayılı Kanun."}
+{"id": "58b1c8dc8e61887c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "The reference does not contain a relation between EPK/ÖK Law and Law on Consumer Protection."}
+{"id": "1a3ab56376bbc610", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "The reference does not state that TCMB Talimatları is a guideline."}
+{"id": "389d2fe095923723", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "The URL provided is for 5464 sayılı Kanun, not 7262 sayılı Kanun."}
+{"id": "8e193fbd4a95a76b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "The reference does not list karekod under 6415 sayılı Kanun."}
+{"id": "f0c6e076cf774cf4", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities and relation not in reference."}
+{"id": "43123403bdfa3be7", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "The reference does not contain a relation between two laws."}
+{"id": "01777657395fae31", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "The reference does not contain a relation between two documents."}
+{"id": "906c45cdb882e960", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "The URL belongs to Sektörel İyi Uygulamalar Rehberi, not MASAK Genel Tebliği No.7."}
+{"id": "bb39288bab6bf7a7", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'kanun' is not accepted as the same entity."}
+{"id": "9069875a485e3798", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No matching reference fact for TCMB and this URL."}
+{"id": "4fff9ea6c24cf792", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No relation between these two items in the reference."}
+{"id": "acdc212bd2f8eeaa", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No relation between these two items in the reference."}
+{"id": "e3add852b18166e4", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relations between two laws are not in the reference."}
+{"id": "ac2ef6f751fee5bc", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entity is a fragment and URL belongs to another document."}
+{"id": "1473630dd27a4f26", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Document is listed under 7262, not 6415."}
+{"id": "04c859a21d71bd8e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped-level relations are not in the reference."}
+{"id": "f0926fcb700345cd", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relations between two documents are not in the reference."}
+{"id": "18391959524fec9b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relations between two laws are not in the reference."}
+{"id": "d53281ee78e969ac", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relations between two documents are not in the reference."}
+{"id": "735f0a893c78ec4a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entity 'mevzuatno=39927' is not a valid entity from the reference."}
+{"id": "f3bf0c334c4ed2ac", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entity and relation do not match any reference fact."}
+{"id": "9c399533d9cfce97", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G073", "reason": "Matches the document type of 6502 sayılı Kanun."}
+{"id": "2ca726c1881c23d8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation and object do not match any reference fact."}
+{"id": "7e478ee258126e86", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities are not in the reference."}
+{"id": "f9fcc51d4c6becc0", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "b41dc4d548422f6f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the entity."}
+{"id": "f329de55034f98d7", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped-level relation is not in the reference."}
+{"id": "806d4cc5ff37ae97", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the entity."}
+{"id": "106f69f7ddc8400c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic object 'regulation' is not a valid entity."}
+{"id": "adf50428d7d286ce", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "6faf1a071a41bdfe", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Transitive relation from section to URL is not in the reference."}
+{"id": "104eda7a3b238d90", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Law paired with URL of a different law."}
+{"id": "31c42eeb7600d7dd", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities and legal-force claim."}
+{"id": "0d3d88f78666a64e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Law paired with URL of a different document."}
+{"id": "dd82d540c759278f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between URL and MevzuatNo is not in the reference."}
+{"id": "09c4bee7585f6095", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Transitive relation from section to URL is not in the reference."}
+{"id": "4c79f3a241f16fd2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Transitive relation from section to document is not in the reference."}
+{"id": "cc6696acc4a65cb4", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Document paired with URL of a different document."}
+{"id": "cefb011008347fdd", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal-force claim and entities not in the reference."}
+{"id": "1101a98b57518555", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL to generic entity is not a valid fact."}
+{"id": "e724ebcad1a1bb71", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "20a4d1bc6f6b87c3", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Fragmented entity 'yönetmelik'."}
+{"id": "3d1b40dcfc73aa04", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Kimlik paylaşımı is listed under 5490, not 6493."}
+{"id": "38745318739a308b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped level relation between document and title."}
+{"id": "21d450cb3b2fb4e2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong URL for Veri Paylaşım Servisleri Tebliği."}
+{"id": "96f3cc8d6b60ae64", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in the reference."}
+{"id": "6af0b39fc152e81b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong URL for Kredi Kartları Taksit Sınırları."}
+{"id": "88be14678f2d6ab1", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Fragmented entity and generic object."}
+{"id": "b29ffce00a6ba4d9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Fragmented entity 'ile ilke'."}
+{"id": "d270b3d569812dad", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "542122f4adb6f601", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal force claim is not a listing fact."}
+{"id": "b3f1f7059dea4224", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "0e517cbf9e001499", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "68fa4dfd9a4aa2c2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in the reference."}
+{"id": "7deb0c649c2cad10", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "817590314398eab2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "8f73bc2590e3a529", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "c6fbdd6af4cfa617", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'mevzuat' is not a valid reference entity."}
+{"id": "0320613fe53c4334", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in the reference."}
+{"id": "ab73cb8900813563", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the reference URL for Hizmetler Yönetmeliği."}
+{"id": "546d38b6a2f18b68", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "52ce6afbe57c81c5", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the reference URL for 5549 sayılı Kanun."}
+{"id": "971e2e9d9632c908", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the reference URL for MASAK 5 No.lu Tebliğ."}
+{"id": "8222d4e72654e642", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G073", "reason": "Matches the document type of 6502 sayılı Kanun."}
+{"id": "13ba70f21deed179", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Transitive relation and URL do not match any reference fact."}
+{"id": "c6259a2fe9be8551", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in the reference."}
+{"id": "4b27636ba806e8cb", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "8009537b9a6d44e0", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "42fa73ef1ed6ad3f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G042", "reason": "Matches the document type of 7262 sayılı Kanun."}
+{"id": "e9e6c273dab0bac2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "98380108f6c353ba", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "41ff972d3aa72385", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "d6214c8c2ab0e47e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G018", "reason": "Matches document type fact for 91 sayılı Gider Vergileri Genel Tebliği."}
+{"id": "588aa1aa344f98bf", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "b8a3198b14b949c9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "5d3bb8f46689538e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "1fe981e4aed46d5d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "360606fe0082b268", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "4fab398d7d182797", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "47e360cdacc47f70", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL to Mevzuat type is not in reference."}
+{"id": "267a7dfb157153ca", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "ef3ce2ddde1c0e24", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities and relation not in reference."}
+{"id": "e7b4b4a01043b480", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'kanun' cannot be matched."}
+{"id": "0e969f3f5686d610", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation and object not in reference."}
+{"id": "3cbc68b9fe9aeec2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation and subject not in reference."}
+{"id": "41b34f562fac6f26", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'yönetmelik' cannot be matched."}
+{"id": "1d85b17fbbe3ddea", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL to Mevzuat type is not in reference."}
+{"id": "79ef9b3e4029a74f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong law for this document."}
+{"id": "2ddd53194f6c905a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "d59e28fe63899e6f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities and legal-force claim, not in reference."}
+{"id": "60a3be544c82de55", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match reference facts."}
+{"id": "9df38ee4adf5f502", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'tebliğ' is not a valid object."}
+{"id": "d10abd2ca50348aa", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities are fragments of the title, not matching reference."}
+{"id": "cc6d56ef962c2027", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'yönetmelik' is not a valid object."}
+{"id": "a7f2c58beff87a23", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to 6698 sayılı Kanun, not 5464."}
+{"id": "c345e56ccd011542", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in reference."}
+{"id": "0cc189a0d1392c14", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'mevzuat' is not a valid object."}
+{"id": "ec190195f415f470", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to MASAK Genel Tebliği No.7, not Veri Paylaşım."}
+{"id": "446a98e8d1474ebf", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'Mevzuat' and fragment 'epk'."}
+{"id": "206befa2af92a6a2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities 'yönetmelik' and 'kanun'."}
+{"id": "3017423106216788", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G024", "reason": "Matches Tedbirler Yönetmeliği has_type Yönetmelik."}
+{"id": "78ad6bba116644af", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No such relation in reference."}
+{"id": "82e47117afdfe843", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "6e4ca7c33710818e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "8b6f545da4af3e13", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "cdf964a268e7a466", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong URL for MASAK Genel Tebliği No.7."}
+{"id": "0cd857db43d8acd3", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "93a01cf6d7938013", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "20bd7b426d63f1ee", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Not in reference."}
+{"id": "9b9d68c762fe5bed", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong law associated with the document."}
+{"id": "a02c325cc69e99ac", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong law associated with the document."}
+{"id": "0bd1ec6e8accf3aa", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "6e248ced7bc4cddb", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation 'related to via' does not match 'has_type'."}
+{"id": "42cfbfec824f071b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "d19d51384abafbb0", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "3fa948cd07a97c76", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'kanun' does not match a specific law."}
+{"id": "c8244b972ecc60d6", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "2448b93f4d1ec1a6", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G062", "reason": "Matches the URL of 6563 sayılı Kanun."}
+{"id": "073b5d8d75cc2125", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "15db74da290ae70b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong law (5549 instead of 5464)"}
+{"id": "ceaff4a5c91182c8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No such relation in reference"}
+{"id": "5fd222d6b9cecd1d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities"}
+{"id": "bc3ffd63fee63448", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities"}
+{"id": "744edc66b665ce99", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Not in reference"}
+{"id": "44e4ca0fbf90b597", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Not in reference"}
+{"id": "74cdbe9331585070", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Not a valid relation"}
+{"id": "d405651bdebf10ac", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal force claim not in reference"}
+{"id": "9cabc59ef53356df", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong URL for 6493"}
+{"id": "699628c85514f316", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities"}
+{"id": "a3cdc72c3036d9d1", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'yönetmelik'"}
+{"id": "c885d6e40962c198", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal force claim"}
+{"id": "f3ff9dd96fca6c9c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'Regulation'"}
+{"id": "f6092e7833e2ff52", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'mevzuat'"}
+{"id": "8d2acf7e75e34d58", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'mevzuat'"}
+{"id": "02a28ffacb2a620d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'Regulations/Law'"}
+{"id": "e753e78964377926", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'regulation'"}
+{"id": "09d443c6578d150b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'Websites'"}
+{"id": "cff9816e8c65cc7a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference"}
+{"id": "b5d303d169227df6", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'kanun'"}
+{"id": "5e4744f086bbe50e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "45ff51685c36355b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'yönetmelik' and legal-force claim."}
+{"id": "cb72ab9fdcb21f9c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'Law'."}
+{"id": "e9d40a9649bf61bc", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'kanun'."}
+{"id": "8c62e9863b03a348", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Missing object."}
+{"id": "08c4f4413716af29", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped-level relation between section and URL."}
+{"id": "ddee00971d8039a9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'mevzuat'."}
+{"id": "f0584a7cbbf14769", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped-level relation between article and URL."}
+{"id": "b4d6d451beda43c4", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities not in reference."}
+{"id": "c7b80865ca6a99a7", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Incorrect law association."}
+{"id": "1edf5fe7cb4650e3", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G017", "reason": "Inverse phrasing of listing fact between 6493 and 91 sayılı tebliğ."}
+{"id": "283bb5118094d11a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Banka ve Kredi Kartları Yönetmeliği is under 5464, not 6493."}
+{"id": "78923e6b6997437c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "3167afbdde7bcde1", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "4dda640af9d11bc0", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation not in reference."}
+{"id": "89a854675929a5dd", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "f2a65914b213e789", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic object entity."}
+{"id": "610eb10cad879998", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in reference."}
+{"id": "fb2f7544f2c976e9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "9aa9a2996de5b327", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Hizmetler Yönetmeliği is listed under 6493, not 6502."}
+{"id": "4f7a23d972fffbd1", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Transitive or skipped-level relation not in reference."}
+{"id": "cd083bf5bea67392", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "b23c5f21a2948562", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Transitive relation not in reference."}
+{"id": "18ad59cf69314371", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic object entity."}
+{"id": "e841b29dcdb03fa7", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL mismatch."}
+{"id": "6169c9c78c5ae0cf", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Transitive relation not in reference."}
+{"id": "5d732f1f0337c9f3", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL mismatch."}
+{"id": "73980c3e7c07de96", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "9af62d0098097b3e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL mismatch."}
+{"id": "746916e7b0adb4f9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entity mismatch."}
+{"id": "ab6cab89624ffcd8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference facts."}
+{"id": "f6f1b9498ebd50b9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Subject 'tebliğ' is a generic fragment."}
+{"id": "5ecf3980d0959ff7", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "44ae1072c68b1a2c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object 'kanun' is a generic entity."}
+{"id": "64f827e090554afe", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference facts."}
+{"id": "a745714ddbfca537", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Subject 'tali̇matlari' is a generic fragment."}
+{"id": "e27ff1be822b3f91", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal force claim is not a listing fact."}
+{"id": "47fe7f6a69a08a74", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Predicate is type but object is a URL."}
+{"id": "664115db9b3edde5", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Transitive or skipped-level relations are not in reference."}
+{"id": "1acf4c78532ead06", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to a different law."}
+{"id": "79afc2d60abf424f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "fde2c9800cb85bb5", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "9119abc06ba2ae76", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL mismatch for MASAK 5 No.lu Tebliğ."}
+{"id": "d12facc9da1d1f7a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation not in reference."}
+{"id": "22335edc0e67303b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity and relation not in reference."}
+{"id": "42832dc820765702", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities not in reference."}
+{"id": "9b160d1cc7a7b4e4", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation and generic entity not in reference."}
+{"id": "47f7a79228e946bd", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation and entity not in reference."}
+{"id": "39f409243e1998a8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "58b767ad7d3bba0f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'mevzuat' not in reference."}
+{"id": "86263e847ab47855", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities are too fragmented and generic compared to reference."}
+{"id": "6afeb757d196cdb1", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped level relation not in reference."}
+{"id": "8dca412c8fa576a9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G012", "reason": "Matches document type fact for Kripto kullanılmaması yönetmeliği."}
+{"id": "7eea3135ca265bb7", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object is a generic entity."}
+{"id": "d894ab81c1a885ae", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G043", "reason": "Matches URL fact for 7262 sayılı Kanun."}
+{"id": "89dab3558e1c8a9d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Not in reference."}
+{"id": "7250ff918d0b8466", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "a5eb3e9d3b52c644", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Subject is a generic entity."}
+{"id": "51f995c6a8c1e2c7", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Not in reference."}
+{"id": "ebf9c67c653ec7e9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "123c36f7270a8d0b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference facts."}
+{"id": "dbe58edda764e567", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference facts."}
+{"id": "16f8f2e98e742d78", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference facts."}
+{"id": "123fe8de35962e7c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference facts."}
+{"id": "711003eeabccdd52", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference facts."}
+{"id": "0ac3d4bc3e69fbc1", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference facts."}
+{"id": "0f37a4446fceda8c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference facts."}
+{"id": "c2500ab58d4a25dc", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference facts."}
+{"id": "7226669281d7a24f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "bd890fdb0e6b4307", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "1ce4a1b8992661b2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object 'tödeb' is a fragment of 'III- TÖDEB İLKE KARARLARI'."}
+{"id": "bff31b38faac85b2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Government is a generic entity."}
+{"id": "fbacc00172f2c562", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the reference URL for this document."}
+{"id": "d361e09032c2fed8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No relation between these two documents in the reference."}
+{"id": "61e2b2a2c8230408", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No relation between two laws in the reference."}
+{"id": "615eb3bbc5ab1952", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "85dbfc5fc8c6a326", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Document is listed under 7262 sayılı Kanun, not 5490."}
+{"id": "ee74ef8c9fe13d25", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Subject is not a valid entity from the reference."}
+{"id": "c414f28bf98964dc", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G054", "reason": "Matches the URL fact for Kredi Kartları Taksit Sınırları."}
+{"id": "b1164e48f3c226e1", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No relation between two laws in the reference."}
+{"id": "b5b7de68cb64c9c9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G054", "reason": "Matches G054 with OCR damage in subject and predicate."}
+{"id": "4f3ea3dd7e495bc6", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'tebliğ'."}
+{"id": "63bc18b4feeac0cb", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'Regulations/Law'."}
+{"id": "16b7b201d29def16", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'kanun'."}
+{"id": "c238cb6bc0da8435", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'mevzuat'."}
+{"id": "c6b2957a517ceeb6", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Incorrect law for kimlik paylaşımı sistemi."}
+{"id": "62811969120d9dee", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "05da9e770fd466bf", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "2dd613fdf6df0e0a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'tebliğ'."}
+{"id": "6dc489562092233f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'Higher Council'."}
+{"id": "b62411fa3a137a5c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "b3afe53cf40795c6", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities, no match."}
+{"id": "65e4e8318d1ab072", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "9ce1d1eeacfc10a6", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in reference."}
+{"id": "c3caf170f5fd3313", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "f69f26b64eddf033", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal force claim is not a listing fact."}
+{"id": "408cae2112cdfe00", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in reference."}
+{"id": "937f891d8c05392d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the document."}
+{"id": "fb8621b44fae52e3", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity Turkish Laws."}
+{"id": "a07695dcc3f3747a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities, no match."}
+{"id": "fc599f07086b6886", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No such relation in reference."}
+{"id": "9e9798498772ef34", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the reference for 7262 sayılı Kanun."}
+{"id": "830fccff7937ea7e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities and relation not in reference."}
+{"id": "131acaea71438a28", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'mevzuat' not in reference."}
+{"id": "e2f675ccf0c4d02b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the reference for this regulation."}
+{"id": "3c65ec7103b5439f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Merged entities and relation not in reference."}
+{"id": "e8e28f5fc21a103b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between these two documents is not in reference."}
+{"id": "5633872540a41df0", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "5516b178b9a8805b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "bb10068977806313", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in reference."}
+{"id": "82fa6b2069c64f13", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No such relation in reference"}
+{"id": "6a59588a89aa5584", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities"}
+{"id": "d46244222e80241e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No such relation in reference"}
+{"id": "09510674838c5aaa", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference"}
+{"id": "33b3621d9abee15f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong URL for this law"}
+{"id": "c1aecd08e9c5ab93", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities"}
+{"id": "e20e18fae466a090", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic or merged entities"}
+{"id": "fff2fb86e0e96f41", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference"}
+{"id": "90fcc311ce09f2d9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference"}
+{"id": "19f8694b42c7d4ce", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities"}
+{"id": "7a0a270a57ce70fa", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'canun'"}
+{"id": "53de46941922531d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'tebliğ'"}
+{"id": "8170f85754ca408d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match reference"}
+{"id": "81c60f382a632650", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong law for this document"}
+{"id": "1f643f9258f5999a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match reference"}
+{"id": "28416cefd5bc573b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference"}
+{"id": "6b475ea354437068", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference"}
+{"id": "fb72e3fc11362bf1", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference"}
+{"id": "45830e4d8da29150", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference"}
+{"id": "62d77073be22bc0c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference"}
+{"id": "579297d539f459f4", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "6c48d6cdd207f32c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "1c7ee5c7f69fcf04", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "61718a0ff31ef726", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in the reference."}
+{"id": "ed18f8cbccecb992", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the document's URL in reference."}
+{"id": "ba34bf4a9bdce3e1", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'kanun' is not a valid entity."}
+{"id": "ba400a2e04682229", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "fdbadb647fea880c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'yönetmelik' is not a valid entity."}
+{"id": "0c0b5c915f55ff80", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "b41466856c67d6b8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'kanun' is not a valid entity."}
+{"id": "1e010a218a8e28d1", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "9e2137e4a52e88e9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "c91ee236696a29be", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Publisher relation is not in the reference."}
+{"id": "ecb1d34c3e055d7e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to a different document."}
+{"id": "9a755a8054a0f928", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "543585493330dcc5", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Document is listed under a different law in reference."}
+{"id": "3acbfb9276145d46", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Document is listed under a different law in reference."}
+{"id": "c98e7b3136766f1b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two URLs is not in the reference."}
+{"id": "aafe32260ac570ad", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "2aed317e5e2e3a3e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Document is listed under a different law in reference."}
+{"id": "d4bdaa1e7b54aa98", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic subject and legal-force predicate"}
+{"id": "2858b6a6834b470b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities"}
+{"id": "9a610eed64483d8e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities"}
+{"id": "8c459f3df2f3e056", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic subject"}
+{"id": "be1142595235674a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation not in reference"}
+{"id": "2f5c8ba7a0c42dc6", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Invalid entities"}
+{"id": "eaa25008c65ec1ee", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws not in reference"}
+{"id": "1d889f0757b03cdc", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong URL for the item"}
+{"id": "1c2a3f43ebf2ec97", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference"}
+{"id": "950b0285f92ed69d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic object"}
+{"id": "c97170453693bd33", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Subject 'system' is generic and not in reference."}
+{"id": "a8295d21ce42b496", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object 'yönetmelik' is a generic fragment."}
+{"id": "d5a74d9888007f58", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between 7262 and 91 is not in reference."}
+{"id": "3f80fac712974f37", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal-force claim 'regulates' is not a listing fact."}
+{"id": "6e0e330cb71147f4", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities 'kanun' and 'mevzuat' are generic fragments."}
+{"id": "f0cf7ad63be4bb6b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Subject 'ilke kararları' is a generic fragment."}
+{"id": "805994918eba8139", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities are generic and not in reference."}
+{"id": "b1871937a5c440ef", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match TR Karekod Yönetmeliği."}
+{"id": "de61450a3ca5bdb1", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped-level relation (title to document) is not in reference."}
+{"id": "3777c50c27c6a032", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation are not in reference."}
+{"id": "44675a395d6a7395", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal force/issuance claims are not listing facts."}
+{"id": "412a7f360b5ff9c3", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "1b41e6381b011676", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "cc4fa167fd6b1299", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "5e88b90f0d4988c5", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the reference URL for 6415 sayılı Kanun."}
+{"id": "86ea1d31aaf4bc87", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and URL do not match any reference fact."}
+{"id": "bf189261197ae9bc", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G035", "reason": "Matches G035 (I- KANUN İLE YÖNETMELİK VE TEBLİĞLER contains 6415 sayılı Kanun)."}
+{"id": "8c015a67288fc846", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal force claims are not listing facts."}
+{"id": "563453dbd9308514", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "30d855ce5a8aaa37", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'kanun' does not match a specific reference entity."}
+{"id": "888a086ecc9113d5", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object is generic 'mevzuat'."}
+{"id": "c5f9c6ae7b172a35", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Subject is generic 'url'."}
+{"id": "53fca4abc939dcae", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to 5549, not 5490."}
+{"id": "6a11a6a80abd176a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object is generic 'mevzuat'."}
+{"id": "b7b53bc9dbd5cfb8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "087a5769adbe4236", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic object 'Mevzuat'."}
+{"id": "2ccad1a07f9e8004", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in reference."}
+{"id": "b5274e8077eb8c63", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match reference exactly."}
+{"id": "79d97cb0a466c82e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in reference."}
+{"id": "1153e5a793c45e1b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G068", "reason": "Matches document type for 6698 sayılı Kanun."}
+{"id": "1cee6907e94a2804", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities not matching reference facts."}
+{"id": "bb04739cbea37453", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation not in reference."}
+{"id": "bcc4dd198cd77c02", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic and fragment entities."}
+{"id": "51658ca26a5f5449", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match reference facts."}
+{"id": "270d06fe1accb58d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "c3c476f18862a903", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the reference URL for this item."}
+{"id": "43d4cf560d428ad2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic object entity."}
+{"id": "e6cee10c303e2ae6", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between these entities not in reference."}
+{"id": "b69366528c816d0e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "e0593e0b33113f6f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "e5092a1fd437afa0", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "7d942636fc86ba21", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "6dffd67b6be92aa2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "f737b3e4f3fe21a5", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "eb0838fb73a7dd99", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G001", "reason": "Matches G001 with acceptable spelling variations."}
+{"id": "646e7f888529a1fb", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "ef6cee189e9fa6fd", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "00dc4d6a8bab50c3", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the reference fact for this entity."}
+{"id": "f4a213ab89cc4430", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "0d43d6be15966e2c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "901ffd9b35e3fb5d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "83f55c06de40a6e4", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Splits the single reference entity 'ÖK/EPK -İLGİLİ MEVZUAT KAYNAKLARI'."}
+{"id": "942ce5923b5bc807", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "8a248cd7d31770a3", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic subject '.pdf' does not match any reference entity."}
+{"id": "608ae114508391e3", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic object 'Mevzuat' and incorrect relation."}
+{"id": "c7247b7f05d92bda", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in the reference."}
+{"id": "927d22735049991b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Veri Paylaşım Servisleri Tebliği is listed under 6493, not 5549."}
+{"id": "c129e14ec4b342fc", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities and relation not in reference."}
+{"id": "986da6d8ccb22eac", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "5952bc82286fc500", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'Mevzuat Website' is not in the reference."}
+{"id": "c968067fa9f85ae7", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object is just a file extension, not a valid entity."}
+{"id": "fe0dc4774f9a0fe7", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Subject is a generic entity."}
+{"id": "8457f1d9472a44b7", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "MASAK Genel Tebliği No.7 is listed under 5549, not 6493."}
+{"id": "08504e5965a5cdbf", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "386db1715d053f4e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object is a generic entity."}
+{"id": "52404fb32dabc570", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "6dc22cc6f5072db1", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object is a generic entity."}
+{"id": "cecd84c76dba0145", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "0e624e576149fc04", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Subject is a fragment, not a valid entity."}
+{"id": "1348617858ed963a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Banka ve Kredi Kartları Yönetmeliği is listed under 5464, not 6563."}
+{"id": "3aa213e44b804268", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities not matching reference facts."}
+{"id": "e86a1ae0a72688b3", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to a different document, not 6415 sayılı Kanun."}
+{"id": "c6fa6446e83a8247", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'mevzuat' is not a valid document type."}
+{"id": "d3c1a7d322849cd2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to 6415 sayılı Kanun, not 5490."}
+{"id": "3e6058b844751f7e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entity name is split across subject and object."}
+{"id": "8fe2cb2f5db1f5e6", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to MASAK Genel Tebliği No.7, not 7262."}
+{"id": "cf6730c8c03150c6", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entity not found in reference facts."}
+{"id": "dcbe12ab6c0e6871", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to MASAK 5 No.lu Tebliğ, not 91 sayılı."}
+{"id": "fb288320f0a54288", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped level relation between section and URL."}
+{"id": "cc807b7430684891", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'Documents' is not valid."}
+{"id": "bc87d03d63df40bf", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object is a law, not a URL."}
+{"id": "8a3f63715d099b04", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "d8acf8c64aeeae2b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Subject 'kanun' is too generic."}
+{"id": "0460323a1fd66291", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Subject 'kanun' is too generic."}
+{"id": "5e9bc24bc9acff57", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "94fb26f4aed22ec3", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal-force claim is not a listing fact."}
+{"id": "95e939d9dbd2edff", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Subject is a URL, not an entity."}
+{"id": "765e56d0c1bcdd25", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Subject is a fragment, not an entity."}
+{"id": "79d225816350f265", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL is not in the reference."}
+{"id": "5897e663254b39bf", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "2400ec31580d543a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "211a7452be35fad9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "81c78a25e220c707", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in the reference."}
+{"id": "48e1edfee1459b98", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Subject is a fragment, object is a URL of another item."}
+{"id": "99d76e8c60f934de", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Document paired with the URL of a different law."}
+{"id": "79c93802e14f29a9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic object entity."}
+{"id": "62aeeba105497d1a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic subject entity."}
+{"id": "629935ccdf706848", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "3777603eec1f3b34", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "95841a22ce0657f5", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "11cd598268a9af73", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G015", "reason": "Matches document type fact for Veri Paylaşım Servisleri Tebliği."}
+{"id": "e948612594842077", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Not in reference facts."}
+{"id": "fd002b97fc76e776", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'kanun' does not match a specific law."}
+{"id": "98efd42234ecc6ac", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the reference fact for this document."}
+{"id": "255e2be63feaa9b6", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Not in reference facts."}
+{"id": "d4cfe839fa03319a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Not in reference facts."}
+{"id": "b506f7fab7562997", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G021", "reason": "Matches document type fact for 5549 sayılı Kanun."}
+{"id": "3af4d54843032ef0", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G036", "reason": "Matches document type fact for 6415 sayılı Kanun."}
+{"id": "a2d85f8090bab965", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Not in reference facts."}
+{"id": "9f7483afac880267", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Not in reference facts."}
+{"id": "028f0336a4fa9b45", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity and URL not in reference"}
+{"id": "623854a28e6ea81c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'mevzuat'"}
+{"id": "badf25ae18ad7d56", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference"}
+{"id": "52daff762c6281dd", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entity 'kitle imha silahları' is not a valid reference entity"}
+{"id": "f2ee46e6a0382dd9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'document'"}
+{"id": "9b44153b63249eda", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal force claim is not a listing fact"}
+{"id": "444a03d790e31a94", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong URL for this document"}
+{"id": "0341d6744f29ac27", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference"}
+{"id": "66e5610eb2485ae9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'Government'"}
+{"id": "879e9540649ab3d6", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entity 'kadro' not in reference"}
+{"id": "1bf068f13a247934", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in the reference."}
+{"id": "f92f66d1dd5d22f2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "The URL provided does not match the reference URL for this document."}
+{"id": "9ca321cdbf560037", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "The URL provided does not match the reference URL for this document."}
+{"id": "3221499e5447a389", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "The subject 'kanun' is a generic entity."}
+{"id": "43f86ade1817d1db", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G030", "reason": "Matches the document type (has_type) for MASAK Genel Tebliği No.7."}
+{"id": "2006fca0722d5f65", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic or invented entities."}
+{"id": "7022c1c05420ff1c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "The URL provided does not match the reference URL for this document."}
+{"id": "e220ea24737a6220", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic or invented entities."}
+{"id": "e985c480b2861de9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal-force claims and unlisted documents are not in the reference."}
+{"id": "a56d08aca0c59669", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "The URL provided does not match the reference URL for this document."}
+{"id": "116b44b4b82b9ef0", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference facts."}
+{"id": "c930ca419dc9fd2e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic/fragmented entities not in reference."}
+{"id": "11898496a2a6a8ce", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "a1e29cba5c769f33", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Mevzuat is a generic entity."}
+{"id": "e1be24b48c5792ca", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference facts."}
+{"id": "ce1f0f52241f5a15", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference facts."}
+{"id": "5a392e19750af74c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Fragmented entities."}
+{"id": "478d5e25ce70ea5e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Mevzuat is a generic entity."}
+{"id": "9136505a59c9cc30", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Mevzuat is a generic entity."}
+{"id": "c2036071d9702477", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in reference."}
+{"id": "b4945519d822b052", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference"}
+{"id": "317699e60e3cafdd", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL mismatch"}
+{"id": "4854a7669276c8fa", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL mismatch"}
+{"id": "70ac4c75397baa9c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped level relation"}
+{"id": "4d5f413a5c404f0f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G003", "reason": "Matches document type fact"}
+{"id": "9c9d5426ad039c4b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity and legal force claim"}
+{"id": "7642af228754ac27", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws not in reference"}
+{"id": "7f12546b08c13a2b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws not in reference"}
+{"id": "5d8a1853a0e35e2b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped level relation"}
+{"id": "f378a5aec4482bfa", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws not in reference"}
+{"id": "acf3c4943afbb7bd", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to 6563, not kitle imha silahları."}
+{"id": "b17310a0268cd2c8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object is a generic entity 'kanun'."}
+{"id": "3933e1dd9cf72d1b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object is a generic entity 'kanun'."}
+{"id": "200a9d9c66ebd0c2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic and merged entities."}
+{"id": "080f8346ab054501", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object is a generic entity 'kanun'."}
+{"id": "bb714622fa3c2e67", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped level relation (title to document)."}
+{"id": "4075abaedb1f80c8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "3d3451e20e90e31f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "5abd708555f1f43f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped level relation."}
+{"id": "e1bf157ad5b05f6c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in reference."}
+{"id": "6af1858503ba852b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong law associated with MASAK Genel Tebliği No.7 (reference says 5549, not 5490)."}
+{"id": "0adde20d147d75f5", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong law for ödeme hizmeti (reference says 6563, not 7262)."}
+{"id": "caffb0449abc2538", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "3cbd17e98c4716c0", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities 'Law' and 'Guidelines' do not match specific reference entities."}
+{"id": "7af2f03dcefc938c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities 'fast' and 'tr karekod' are fragments, not matching reference facts."}
+{"id": "9d840f6fd780aae8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL and article number relation is not in the reference."}
+{"id": "a06a85c7a16cb4cd", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic object 'Regulations/Law' does not match 'Kanun'."}
+{"id": "b011b99c840273ef", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in the reference."}
+{"id": "d1cb2de199102c13", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'Central Bank' and URL relation not in reference."}
+{"id": "070b5502668cc977", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "TCMB is a fragment/generic, reference uses 'II- TCMB TALİMATLARI'."}
+{"id": "b57da7d7769d50d4", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in the reference."}
+{"id": "3565a3dc609fd1a1", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "8d5d16d7d5a9c30e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal-force claim 'regulates' does not match 'refers_to_article'."}
+{"id": "4a1d89289eab281c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "20e301c3d42ee761", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities do not match any reference fact."}
+{"id": "1d86711d16ee58ad", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to a different document."}
+{"id": "c19c05d52199607e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G045", "reason": "Matches document type for Kitle imha silahları yönetmeliği."}
+{"id": "bd1c248511fa8ec1", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object entity is a merged/invented name."}
+{"id": "d998bc0a1b5c0b01", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to a different document."}
+{"id": "8e28e106a53b43c4", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to a different document."}
+{"id": "a5fd0bbd1e9bc63c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the reference URL for 6502 sayılı Kanun."}
+{"id": "6d1d674eac985e96", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "2c0041fc9feca1e7", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic/invented entity 'Measures/Turkish Legislation'."}
+{"id": "9937885b7a354a49", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entity 'i- kanun i̇lгi̇li̇ mevzuat kaynaklari' is a merged/corrupted entity."}
+{"id": "36836a5322eb780c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "806d0ccfde596b1c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal-force claim 'regulates' is not a listing fact."}
+{"id": "869bc6a2fc8dff28", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'Documents'."}
+{"id": "6131457c464c7334", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between Hizmetler Yönetmeliği and madde 45 is not in the reference."}
+{"id": "0853c0297df74300", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between 6563 Sayılı Kanun and Kripto kullanılmaması yönetmeliği is not in the reference."}
+{"id": "a7c3d6bcbdc74c87", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity '.pdf'."}
+{"id": "ca2b8756a4eb19ec", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object is not a specific entity in the reference."}
+{"id": "dc9a997ab7af1625", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities, not in reference."}
+{"id": "d3de815a8ecb5bbf", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic subject entity."}
+{"id": "e8d89ab4a1e358c9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic object entity."}
+{"id": "53df316674f0ff52", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic subject entity."}
+{"id": "85aaa108ac0d528a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic object entity."}
+{"id": "88bf242e88d4d4d2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "3190df152727284f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "71f797d6181f8bdd", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped level relation (Section to document)."}
+{"id": "b0149fd085a83e08", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic object entity."}
+{"id": "d9e0925383fd6529", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "f308bb66f541a55d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "d242fb3a8ad2629d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'kanun' and relation do not match."}
+{"id": "315eafe9f7cec273", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "66fb72a1fe3cc918", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "d18c1d461efc0c6a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "4d9b519dca0a0c29", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G062", "reason": "Matches the URL of 6563 sayılı Kanun."}
+{"id": "ccfa16c6387073de", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "e50716e5600ff7cc", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the reference for this document."}
+{"id": "5c8ba84645f0cfd5", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in the reference."}
+{"id": "7589c1e241e39a7a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Subject is a fragment, not the full section name."}
+{"id": "642dd9dfc326e3c5", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No direct relation between these two documents in reference."}
+{"id": "95e54f009c9bf0fb", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity and not in reference."}
+{"id": "81295727655c1090", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity mevzuat."}
+{"id": "6c8a022c4c6299e4", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Merged entity and generic object."}
+{"id": "5e7b4bf1aaed853c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity mevzuat."}
+{"id": "34abc89cfdd7d69a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "ea810593c8ca0471", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "057a258f065e535c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong URL for Tedbirler Yönetmeliği."}
+{"id": "140c3560da65a2fb", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Subject is generic."}
+{"id": "c3d1b35bbed568f4", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object 'kanun' is generic."}
+{"id": "272f05dd16832d2a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped-level relation not in reference."}
+{"id": "05ee08b6403bf030", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Subject 'kanun' is generic."}
+{"id": "64243a3e0239c5f5", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "4037d3d6cf2b160c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities are generic."}
+{"id": "bc159b251b17a6cf", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities are generic."}
+{"id": "f56c2f45cc999566", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object 'masak' is not a valid document type."}
+{"id": "d26b7bbc54b1412f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL mismatch (5490 instead of 6493)."}
+{"id": "806ae565e7875d51", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G076", "reason": "Matches listing fact under TCMB Talimatları."}
+{"id": "9e9c5d942cd26f27", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities are generic."}
+{"id": "ed7a4d8d7991aca7", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity Mevzuat."}
+{"id": "9b04f447e6fc683e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Fragmented entity and wrong URL."}
+{"id": "5cced43e80c45996", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong URL for Tedbirler Yönetmeliği."}
+{"id": "df2cdaeb5029ca0c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation 'is part' does not match has_type."}
+{"id": "67ac1d8a5ee717f8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic object and wrong relation."}
+{"id": "17809a229b5b72bf", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic object mevzuat."}
+{"id": "fc9769c96d33588d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Merged/invented entities."}
+{"id": "b2a7d666491f9063", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to the Kanun, not the Yönetmelik."}
+{"id": "50abf0e5a2356a77", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong URL for Kitle imha silahları yönetmeliği."}
+{"id": "fcbdaadc84cc2637", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "e14a5d4ec4c545fc", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No such relation in reference."}
+{"id": "9bfe7e892eeadcaa", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "2f6dbff6baea26df", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "08b4ce9828a28f0f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity mevzuat."}
+{"id": "e66b9960bbd73b4c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Fragment entity."}
+{"id": "6ed47ed6af4e500c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No such relation in reference."}
+{"id": "3cc75410189d9aab", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong law."}
+{"id": "c20df96691911df8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong URL."}
+{"id": "875d85db48d6de19", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No such relation in reference."}
+{"id": "4351612aa655b593", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong URL."}
+{"id": "8925e74397593455", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G036", "reason": "States the document type of 6415 sayılı Kanun."}
+{"id": "daa995bc2e83ff18", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "37d452678fc56d0d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Item is listed under 5464, not 6563."}
+{"id": "7d4b967e4169be65", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "5a51155ac19a163b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities and relation."}
+{"id": "de9acdeafbde1891", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "c23141c1b0a34e6e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to a different document."}
+{"id": "72de2fbbbc761470", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and URL mismatch."}
+{"id": "16a88dc9e0eb5a73", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "ca5d775ac51b3fb6", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G056", "reason": "States the document type of 5490 sayılı Kanun."}
+{"id": "fde11111f2f4570c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No such relation in reference facts."}
+{"id": "b8c52252cc587316", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No such relation in reference facts."}
+{"id": "352fe9ad7fd48591", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Turkey is a generic entity."}
+{"id": "8c6d091fc52fb863", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Mevzuat is a generic entity."}
+{"id": "bf45ddbf20c47afc", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "46156b01a81baebc", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Kanun is a generic entity."}
+{"id": "122929fcc69fb572", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Tax Regulations is a generic entity."}
+{"id": "547a7b841a86e500", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "9b9a0f256102f84b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic or invented entities."}
+{"id": "683885ada148f2e1", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong URL for 5490 sayılı Kanun."}
+{"id": "f5a8cec826f70e31", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G048", "reason": "Matches document type for 5464 sayılı Kanun."}
+{"id": "48703c66a2ac7b34", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "35a563057652f6c2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "43a80627f06f3504", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "1062f82b321ef2c2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "a68f28d8bb280ac7", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G003", "reason": "Matches document type for 6493 sayılı Kanun."}
+{"id": "b04fde0552b4a71e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "9a1d5b0066532694", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "6015905d85f73cd1", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "bc82e8829f05fc68", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G072", "reason": "Matches listing of 6502 sayılı Kanun under section I."}
+{"id": "e99e66cd49ca5764", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "061fcb28ded5914a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the document."}
+{"id": "698fdcc87873aaf7", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "93b0f1d0cd5c191a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "1b801a78333531a5", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entity 'ödeme' is generic and not in reference."}
+{"id": "58067a4076d1279b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal force claim and wrong law."}
+{"id": "9f7912aac18809bb", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities and relation."}
+{"id": "c94a3ab108ca30a1", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the law."}
+{"id": "de636cf7513c269a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the document."}
+{"id": "5facb3201507d5e8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two URLs is not in reference."}
+{"id": "4dc4a29c24affc8a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "8053f5f64a5a7bff", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to Sektörel İyi Uygulamalar Rehberi, not Kredi Kartları Yönetmeliği."}
+{"id": "f52f0e150464bfd1", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Tax Code is not a valid entity in the reference."}
+{"id": "e678d3de523208cb", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "c27a36dd8a2273ed", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the reference URL for Sektörel İyi Uygulamalar Rehberi."}
+{"id": "1c24b60bd591ad64", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relations between two laws are not in the reference."}
+{"id": "62be10bf37ee3054", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relations between two laws are not in the reference."}
+{"id": "f0d6c592ff610e37", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relations between two documents are not in the reference."}
+{"id": "e473558283277f3a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entity 'banka ve kredi kartları' does not match 'Kredi Kartları Taksit Sınırları ve Yasakları'."}
+{"id": "a8084dc8e9b4b066", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relations between two documents are not in the reference."}
+{"id": "2032058ce8e176fc", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities, does not match any specific reference fact."}
+{"id": "e836145b9605c580", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G054", "reason": "Matches item and URL exactly despite OCR damage."}
+{"id": "5ad917739eb6bae0", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G065", "reason": "Matches item referring to article 25."}
+{"id": "ddfa9f9a8446c7cd", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Transitive relation between title and URL is not in reference."}
+{"id": "98cf852c26a9a49f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities, does not match any specific reference fact."}
+{"id": "f223d0a85e25321e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'Turkey', does not match reference."}
+{"id": "736cc9e93d0896eb", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities, does not match reference."}
+{"id": "a974e75b5c324b9b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities, does not match reference."}
+{"id": "5157d3a4edc16987", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'Mevzuat', does not match reference."}
+{"id": "4a0037ddb7d30d1f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'kanun', does not match reference."}
+{"id": "f776eed8b5046db0", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in the reference."}
+{"id": "f4532013d1cff410", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'Mevzuat' and skipped level relation."}
+{"id": "f5c13b2fabadf648", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities and relation not in reference."}
+{"id": "eac8adf2d0633452", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "5c47b1bdb2109810", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation not in reference."}
+{"id": "1502cfe0c62df9b8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between law and article not in reference."}
+{"id": "419c464c90187ea2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in the reference."}
+{"id": "e4bd6bedc5fe7312", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in the reference."}
+{"id": "20b8768d3d8913b4", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation not in reference."}
+{"id": "c2b440f6b719196b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Publisher relation is not in the reference."}
+{"id": "d73ad3a6122b57e2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No matching fact for these entities."}
+{"id": "00f40062337d27fe", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No matching fact for these entities."}
+{"id": "da54926ad9be85e2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G039", "reason": "Matches document type fact for Terörün finansmanının önlenmesi yönetmeliği."}
+{"id": "97c277b073edf5d3", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities, no matching fact."}
+{"id": "60a390b9f6117a44", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No matching fact for these entities."}
+{"id": "438c51ab5c9e419f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object is a generic entity."}
+{"id": "78e456c8048b97e5", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the reference for 5490 sayılı Kanun."}
+{"id": "0b5224b005cc7c87", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities, no matching fact."}
+{"id": "bba811e946e20dae", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities, no matching fact."}
+{"id": "a03e60cf114881ee", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped level relation (section to document)."}
+{"id": "d72943555b8d80e6", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No such relation in reference facts."}
+{"id": "af60a3fa491f535c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped level relation not in reference."}
+{"id": "5b8283f76b713b48", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No such relation in reference facts."}
+{"id": "d91f2a6fea5af774", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference facts."}
+{"id": "ccb8c191b1cb771a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the reference fact."}
+{"id": "f37331cbad748d74", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation not in reference facts."}
+{"id": "702c2d96c1caa5bc", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No such relation in reference facts."}
+{"id": "9a3a489d9eb6272c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G065", "reason": "Matches article reference for Yönetmelik - Ödeme hizmeti."}
+{"id": "d87003f71d8d5fb9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities and relation not in reference."}
+{"id": "e236e2eb88a8aefc", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities not in reference."}
+{"id": "842b26baba3bf3db", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No matching fact for this relation and object."}
+{"id": "b1169e99ae7dfb4d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities and relation not in reference."}
+{"id": "1d27ad8d4d073995", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "e095c05c693c777d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity and relation not in reference."}
+{"id": "d7e50ecbdce97b9c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G022", "reason": "Matches has_url for 5549 sayılı Kanun."}
+{"id": "52135a509e20c37d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity and relation not in reference."}
+{"id": "8f64415e8dbc3825", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "18523357faf7c85c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities and relation not in reference."}
+{"id": "e930ff0bba67136b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "b8a57fd44e2cfa13", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the reference fact."}
+{"id": "06095f2083b463bb", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation not in reference."}
+{"id": "474615ab4f23a08b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation not in reference."}
+{"id": "fee6421142d03b3b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation not in reference."}
+{"id": "f2a1526589d94644", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation not in reference."}
+{"id": "8ac126c64b04baf7", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation not in reference."}
+{"id": "416d62cd551292c9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation not in reference."}
+{"id": "d2f605aac8e2cc95", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation not in reference."}
+{"id": "9e9487ddaccdf80b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation not in reference."}
+{"id": "87cfe75a4ffc257c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation not in reference."}
+{"id": "13fb88072eb9456f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G071", "reason": "Matches Sektörel İyi Uygulamalar Rehberi has_url."}
+{"id": "7bba72d76747ba4e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match reference facts."}
+{"id": "f92ac194e3c77b09", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'yönetmelik' and relation not in reference."}
+{"id": "ed2a4240eacbf847", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'Turkey' is not in reference."}
+{"id": "3960fe2fd984b804", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "ebcb5e92cbf8ddf2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'Mevzuat' is not in reference."}
+{"id": "eba7607743a4a843", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "9ac8beff5dcdf0f2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the reference for this document."}
+{"id": "7b7728c139d36232", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Document is listed under a different law in reference."}
+{"id": "8ecc43fa6149229f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped-level relation is not in reference."}
+{"id": "5489e3be04cd75dc", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'yönetmelik' is not in reference."}
+{"id": "ab5a80f57d5de1db", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity and legal-force claim."}
+{"id": "0c00705eda8ab7d2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G078", "reason": "Matches G078 with acceptable entity variations."}
+{"id": "a4d696ef330307a8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic and merged entities."}
+{"id": "f35fff00a1923ebf", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "ecdfc1fa602dabe6", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'mevzuat'."}
+{"id": "652cb7dab273dc22", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between these entities not in reference."}
+{"id": "727eec96c5de0816", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between these entities not in reference."}
+{"id": "7915d36d264203dd", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Fragment entity 'tali̇matlari'."}
+{"id": "a662dadb374468d2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "7ea9a19d1bd51316", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws not in reference."}
+{"id": "89ea3bb2dacad46d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "c1d3ee06249da585", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object entity is not in the reference."}
+{"id": "5205b22e241d4192", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between document and title is skipped-level."}
+{"id": "7e42c264a850a17c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'mevzuat' is not a valid document type."}
+{"id": "40c06ad4722f9df5", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "f14e2ccb4bbfeca1", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the reference for Kitle imha silahları."}
+{"id": "9a2c498a5996de2d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match the reference."}
+{"id": "d73aa2ba01a19214", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "TR Karekod Yönetmeliği is listed under 6493, not 7262."}
+{"id": "fa4d2ccb25a6f3ef", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match MASAK 5 No.lu Tebliğ."}
+{"id": "64af672b46a58154", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "d31eb829f77f3982", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No matching reference fact for this relation and entities."}
+{"id": "eae2cf6b2ee2c8cb", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G030", "reason": "Matches document type for MASAK Genel Tebliği No.7."}
+{"id": "e7605bd91f5687aa", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No matching reference fact for this relation and entities."}
+{"id": "bc68075500bb9a8e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relations between two laws are not in the reference."}
+{"id": "d76ec783b48f0d9e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the reference for this law."}
+{"id": "8eb4563c88ec6d64", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities are not in the reference."}
+{"id": "06aa3df285b3708e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relations between two laws are not in the reference."}
+{"id": "792aa8e6ff01f384", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relations between two laws are not in the reference."}
+{"id": "76e70718c8884d48", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the reference for this document."}
+{"id": "bd8e8c4702fa2881", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relations between two URLs are not in the reference."}
+{"id": "001e4e1d820e4ab2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G042", "reason": "Matches G042 exactly (has_type Kanun)."}
+{"id": "a594166f4adaa8d4", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Fragmented entities."}
+{"id": "f90668b4c8c511b9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity."}
+{"id": "461ad94f0c3d7ab4", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Fragmented entity."}
+{"id": "0a74417df8245cfe", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong URL for this document."}
+{"id": "bc9dd67227b274be", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity."}
+{"id": "ec739fbc1104b2eb", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity."}
+{"id": "c940283db6204a0c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped level relation."}
+{"id": "897d84942e62423b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "f0d161bdf157e443", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity."}
+{"id": "c0b001a5309809e8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "11c5828ca52f0ab4", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "0fb257aa9875164d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "f085844b0320fd75", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities and relation not in reference."}
+{"id": "42c053fefef0742b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to 6563, not 5464."}
+{"id": "8909f955240e33cb", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "f119e0f30beeb28d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "72816809fec61118", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Transitive relation from title to URL is not in reference."}
+{"id": "6a6e853b7bcde62f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "7fb3eadefa29e935", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to a different document."}
+{"id": "a2fd5bbad7065144", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity and legal-force relation."}
+{"id": "f770ffed0f1ae984", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities not in reference."}
+{"id": "348ce59ba8fdf643", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic object and relation not in reference."}
+{"id": "a405598c74b757a6", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic object entity."}
+{"id": "bace5f726c386d4d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation not in reference."}
+{"id": "1f426d23fc39eb6e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "2230a6782bd3a0e6", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities and legal-force relation."}
+{"id": "4fa2676bc18cb12b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Fact not in reference."}
+{"id": "0945441458f4f565", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the entity."}
+{"id": "6a2c4500979101dc", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G027", "reason": "Matches document type fact for MASAK 5 No.lu Tebliğ."}
+{"id": "269375ed4f19cdbd", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "eb819a7ec1ae8afa", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation not in the reference."}
+{"id": "ff5a5d02c44c5115", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity and legal force claim."}
+{"id": "3494da58ef91b0ef", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in the reference."}
+{"id": "40ac1c59835b393b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'yönetmelik'."}
+{"id": "3fa0300aa1194b54", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "e196fc60d1d8f8e9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "e3515e3e9d10aa69", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the reference for this item."}
+{"id": "892a4d941505537e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped level relation (section to URL)."}
+{"id": "2e3189b8e85502fd", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in the reference."}
+{"id": "f4fe4c8fd5898851", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity and legal force claim"}
+{"id": "8c1ca3f8882459df", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the entity"}
+{"id": "8ba7f3464462587e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Predicate is type but object is URL"}
+{"id": "17c9d986e59fe6f6", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the entity"}
+{"id": "5921522d1fdad2d4", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped level relation"}
+{"id": "d706e5c9e91154b2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entity is listed under a different law"}
+{"id": "5307c7842117e7a1", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the entity"}
+{"id": "94aebfe33b17cdcf", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities"}
+{"id": "5b6a7a58477e2fef", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Invalid relation and entities"}
+{"id": "c527d170084f6de2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Not in reference facts"}
+{"id": "8a41516308d3b10f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G041", "reason": "Matches G041 exactly."}
+{"id": "d0f61a2435169342", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No such relation in reference."}
+{"id": "4fb000e9c2e3e5e5", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No URL to URL relations in reference."}
+{"id": "f634480fcefd1034", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object is masak, not Tebliğ."}
+{"id": "569254c1a154895a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities and relation."}
+{"id": "2abaf7d6e73ce791", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong URL for this document."}
+{"id": "81cf778de0d68a94", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No such relation in reference."}
+{"id": "a277e5e2fd55b863", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Document is not listed under this law."}
+{"id": "e079d9745ee72e9c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong URL for this document."}
+{"id": "36dd750623dfc46a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong URL for this document."}
+{"id": "82f0e948556aadd8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Transitive relation not in reference."}
+{"id": "60a1b611a1255969", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity and relation."}
+{"id": "3d7347ac2e58b0b8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents not in reference."}
+{"id": "4b52a3ab4019f91f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong URL for this document."}
+{"id": "b98d4ed34f06eff6", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G030", "reason": "Matches document type."}
+{"id": "3367d9c8d6e08f15", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity."}
+{"id": "e1cd3be5541d2a0f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws not in reference."}
+{"id": "a61ea09aee9b2937", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "cab516b4431d7e42", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entity mismatch."}
+{"id": "5c656231d61b816c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'kanun'."}
+{"id": "bc3d50c01dcc0a7c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "b505022c801886cc", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "3be453122adf73f7", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "ba7bd14553fc9d16", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the law."}
+{"id": "007cb8435d919600", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Mevzuat is a generic entity."}
+{"id": "b6098f3ba5900cf4", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "56aaca243a953306", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity."}
+{"id": "7fe55cfc19bdb5ac", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in reference."}
+{"id": "3bebc03526a34d69", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Merged entities."}
+{"id": "8a7b6f16f733681b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Document not in reference."}
+{"id": "182331f1af0694d9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped-level relation: section to document listed under a law."}
+{"id": "d835065b05c9dfef", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to 7262 sayılı Kanun, not the regulation."}
+{"id": "4eea95362df36425", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to 5549 sayılı Kanun, not 5464."}
+{"id": "4236a7262e210fb4", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in the reference."}
+{"id": "c82a08cf067a031a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match reference facts."}
+{"id": "c37eaa44e4d6e250", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in the reference."}
+{"id": "4090acd80b305e8a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'Documents' is not accepted."}
+{"id": "4194c5ec0df06e19", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to Sektörel İyi Uygulamalar Rehberi, not 5464."}
+{"id": "89d2ba1c2eff63c8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'Mevzuat Website' is not accepted."}
+{"id": "7364e6073a795520", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match reference facts."}
+{"id": "1dd8a8e26f247914", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No relation between TCMB Instructions and Law on Consumer Protection in reference."}
+{"id": "530a76c0ecf4110c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relations between two documents are not in the reference."}
+{"id": "be2a0a22c8506136", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong relation and URL for 6698 sayılı kanun."}
+{"id": "612d6c6f16d781a3", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities and invalid relation."}
+{"id": "197c9306bef6400b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal force claims are not listing facts."}
+{"id": "567e8affda1b5545", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relations between two laws are not in the reference."}
+{"id": "4d18fe318348013c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities and invalid relation."}
+{"id": "043b7aad54003118", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation not in reference."}
+{"id": "9120479ab219b6ae", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relations between two documents are not in the reference."}
+{"id": "354f0bff850fc216", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities and invalid relation."}
+{"id": "fadba607114ca253", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'kanun' is not a specific reference entity."}
+{"id": "2283e4f28faba848", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "6513850462a23182", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "a070ec8cc1f7fb78", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal-force claim ('regulates') is not a listing fact."}
+{"id": "a71f77ffa9e23f37", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in reference."}
+{"id": "c5d7a9bb61f45910", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to 6415 sayılı Kanun, not MASAK 5 No.lu Tebliğ."}
+{"id": "6cb199d67d58cf33", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal-force claim ('affects') is not a listing fact."}
+{"id": "d5f4208dc77ab1dd", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "6067a506096c4cda", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL not in reference."}
+{"id": "94dc48b3daa309a7", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Article 5 is not in reference for MASAK 5 No.lu Tebliğ."}
+{"id": "9998a2c22ecc2bbc", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between URL and parameter is not in reference."}
+{"id": "8e9a7a8edf70d9ec", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Transitive relation between document and law's URL is not in reference."}
+{"id": "bbca62237b581973", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Incorrect URL for 6563 Sayılı Kanun."}
+{"id": "d364bb231dfde1db", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation not in reference."}
+{"id": "4de86cd0f6a128d8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "f23d02ac7943e3b4", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'kanun' is not a specific reference entity."}
+{"id": "ecf78f3ff1fef65e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities not in reference."}
+{"id": "2d0302e313675a13", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities not in reference."}
+{"id": "1a7f2d13b756cb60", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Document not in reference."}
+{"id": "08a8bc7fffe704b2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'Turkish Laws' not in reference."}
+{"id": "bb177320a9b6a6d8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No reference fact connects this URL to an article number."}
+{"id": "f7d1aa588c3596eb", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No reference fact connects this URL to generic legislation."}
+{"id": "9435b69994140ed0", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities not in reference."}
+{"id": "59d4ccae7c86519d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities not in reference."}
+{"id": "fe09b20e9ec357c5", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped level relation between section and URL."}
+{"id": "93051d18b910ea35", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped level relation between document and title."}
+{"id": "8d34dc441790fbd4", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL mismatch for Banka ve Kredi Kartları Yönetmeliği."}
+{"id": "0fb0ce76f111dd3b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped level relation between title and document."}
+{"id": "0146b174d812f087", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "No reference fact connects this entity to this URL."}
+{"id": "f44f7bdded58e4fa", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'kanun' is not a specific law."}
+{"id": "f367a79bb173ff75", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the document."}
+{"id": "d1279d0248fc0afd", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "KVKK Rehberi is listed under 6698, not 5464."}
+{"id": "2767204db90a1ec7", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "47995afeedd44080", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity."}
+{"id": "704dac117f987f19", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "c5db5bea404a8e80", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal force claim is not a listing fact."}
+{"id": "2eaa2a4e03c7df7f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "adf0cdbdc5c1c67a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Document is listed under 6415, not 6493."}
+{"id": "d528ef23239a116c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "64e3b375ea55c22b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "1d524c42118041fd", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "fcdfdcec4e2e492d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "55796c3cc2bb32b3", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to 5549, not 7262."}
+{"id": "24719d3957e8816f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal force claim is not a listing fact."}
+{"id": "1c2eac9059fee940", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'tebliğ' is not a specific document."}
+{"id": "97a25d53f114726f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'Regulations/Law' is not a specific document."}
+{"id": "e78ae621f31cb639", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped-level relation (section to document) is not in reference."}
+{"id": "64946062372e5fe2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to 6493, not 6502."}
+{"id": "a915058cf5f2fe51", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'mevzuat' is not a specific document."}
+{"id": "d64cb1be1cf05526", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities 'guideline' and 'notice'."}
+{"id": "b6835fd7967a26a8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Transitive relation from section to URL is not in reference."}
+{"id": "733689d9ca213d1e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object is a generic entity."}
+{"id": "6b4e1a3f3434bdc7", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities and relation."}
+{"id": "38c94e100bc9ad0a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "bfd83b3601ee22a4", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match reference facts."}
+{"id": "513cd9617f88f85c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in reference."}
+{"id": "ea66a07b175b52a1", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G036", "reason": "Matches document type for 6415 sayılı Kanun."}
+{"id": "708eb22b4d50e23d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the document."}
+{"id": "25bdfa221802f39e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "1a7ed274fddfd483", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped level relation."}
+{"id": "047bca32aa2abeff", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "25cc45fe86ffd5ab", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'kanun' does not match a specific reference entity."}
+{"id": "df4529f22c0a7c2e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities do not match any reference fact."}
+{"id": "c99eea04a4bb4568", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the reference URL for this document."}
+{"id": "6b7424bfed4a6baf", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "04fca497a2e8c2dd", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "b406c297e211c688", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "d7efcfcd6612cea2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the reference URL for this document."}
+{"id": "41229b228abeed4f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in the reference."}
+{"id": "c34e700f8af32875", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G021", "reason": "Matches document type fact for 5549 sayılı Kanun."}
+{"id": "d3c1b14535497822", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the subject."}
+{"id": "037860690a7221e4", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "13d7d57ed3828511", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the subject."}
+{"id": "f867dfeccb6a545a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in reference."}
+{"id": "77f417e0c77bfef5", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "c9285f2f29380c67", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object entity not in reference."}
+{"id": "118aaa34247664cb", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between law and section not in reference."}
+{"id": "24b41388a849e420", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic object entity."}
+{"id": "a00a706a7786bb77", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match the subject."}
+{"id": "b028f788fd9dc8fb", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic subject entity."}
+{"id": "1f8b60f9c5358fc0", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal force claim is not a listing fact."}
+{"id": "07edf9bbe7035133", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between these two documents is not in the reference."}
+{"id": "f109c6657867c191", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "3a6edfa74d31c079", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation not in reference."}
+{"id": "d41f0e91956bd004", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object is a fragment/merged entity."}
+{"id": "ab2f17376b0546fd", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Subject is a generic entity."}
+{"id": "7c50ae001bb3e4d9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "7329f670bfdb2bfd", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "fdf78acf37963c35", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped-level relation (title to document)."}
+{"id": "755080ff6bdc416a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal force claim is not a listing fact."}
+{"id": "1d045da51ea9e63f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation and object not in reference."}
+{"id": "0cf2dcc5828df7af", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation not in reference."}
+{"id": "162763ec7dc50abf", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation not in reference."}
+{"id": "f72298e15b7620df", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "855906cc0b3f9690", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'yönetmelik' is not accepted."}
+{"id": "c75f5138efb4cb5d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation not in reference."}
+{"id": "264fbb495fe454e7", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'yönetmelik' is not accepted."}
+{"id": "7c7fded2de372e7e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation and object not in reference."}
+{"id": "7c036441fc5764d8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between these two documents is not in reference."}
+{"id": "ac0ae755b40f74bc", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "75f3c4667785119c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match Banka ve Kredi Kartları Yönetmeliği (G052)."}
+{"id": "937481305e70f86d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'yönetmelik' and 'terörün finansmanının önlenmesi' is not a valid entity match."}
+{"id": "63ddfba426321583", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G061", "reason": "Matches G061 (6563 sayılı Kanun has_type Kanun)."}
+{"id": "c2f9fac05079ae6d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities 'regulation' and 'url'."}
+{"id": "9e33c63cbe46c2b9", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal-force claim 'influences' is not a listing fact."}
+{"id": "d062de3744ce27fc", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'Mevzuat Website'."}
+{"id": "6f1627b82e2de68b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match Hizmetler Yönetmeliği (G007)."}
+{"id": "2b0ddd830a9a65ef", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL does not match Tedbirler Yönetmeliği (G025)."}
+{"id": "4b66796aba91f660", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Transitive/skipped-level relation not in reference."}
+{"id": "6e05b1e709303633", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "684b585205985fba", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to a different entity."}
+{"id": "3d7fc9f63612ff44", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation not in reference."}
+{"id": "d5a11e17a5de3eec", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities are too generic/fragmented."}
+{"id": "a8f10f742a94e74d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G048", "reason": "Matches document type for 5464 sayılı Kanun."}
+{"id": "ab7ee254db81db6d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "9d7d873ca9d69e20", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "8e6d1bbe47d45a09", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G042", "reason": "Matches document type for 7262 sayılı Kanun."}
+{"id": "bc5157a0c85d02aa", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation not in reference."}
+{"id": "1ed431b8e1506c15", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in reference."}
+{"id": "5909a0abd6baaf43", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "2bd92490fdf962a7", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object 'yönetmelik h' is too generic/fragmented."}
+{"id": "b48b76c38fd36d85", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Reference lists 'Kimlik paylaşımı...' under 5490, not 6502."}
+{"id": "ce71204b9149b618", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Subject 'fast tr' is a fragment, not the full entity."}
+{"id": "9d69f64386a8b592", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities are fragments/generic, not matching reference facts."}
+{"id": "68a6606221716c73", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal-force claim, not a listing fact."}
+{"id": "8445e9b646256dac", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to 7262, not 5549."}
+{"id": "7fa0318ce9ec4db1", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G054", "reason": "Matches G054 exactly."}
+{"id": "03e8db8b1fad7b94", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object 'kanun' is generic."}
+{"id": "eb5167be90254f72", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "f8f15e8e162142d7", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Subject 'kanun' is generic."}
+{"id": "979ee2865d089f48", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "2751f94f1134132b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "b7f8ec3e648c6015", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Predicate 'related to' does not match 'has_type'."}
+{"id": "97c160b923ddae2c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'Turkey' is not in reference."}
+{"id": "ff0a7b54bc6ab2dc", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "9f67eb89f2893a94", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "fa17bc439f53f8b5", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entity not in reference."}
+{"id": "9030bdba1a1e292c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in reference."}
+{"id": "ed2d6c1bf71fc19d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "cd8ffadd4ba33057", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference."}
+{"id": "8dda40b4bdf05e8e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G050", "reason": "Matches G050 as it states the listing relation between the law and the regulation."}
+{"id": "9bf406ebd178d025", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Higher Council is not in the reference facts."}
+{"id": "ceb85b93a260698d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Mevzuat is a generic entity not matching a specific reference fact."}
+{"id": "642032789c5c749f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in the reference."}
+{"id": "f0dd5cba59dd0094", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Subject and object do not match any reference fact."}
+{"id": "b7a58bb17bf1cb31", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities not in the reference."}
+{"id": "68b941f260165f68", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities not in the reference."}
+{"id": "73e3fcee96e6d186", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities not in the reference."}
+{"id": "c5e1df44b4d83adb", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in the reference."}
+{"id": "71fe3b1afa3abff8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object entity is not in the reference."}
+{"id": "521d4318e4d87d8d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Transitive relation not in reference."}
+{"id": "3f08b7c9e729c107", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "MASAK is a generic entity, not the specific law."}
+{"id": "d4732605c68ae777", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Regulations/Law is a generic entity."}
+{"id": "8285c0bc5f1d5a10", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal force claim and wrong law."}
+{"id": "dab7ac03d459a5de", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong URL for Sektörel İyi Uygulamalar Rehberi."}
+{"id": "8c8490b5ab7009ac", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Mevzuat is a generic entity."}
+{"id": "fc4e212e4277448d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic/invented entities."}
+{"id": "0017b6e0cfe78548", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Mevzuat is a generic entity."}
+{"id": "0c914d7f2e3761a8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Kanun is a generic entity."}
+{"id": "65bb7dfd78eb3e40", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "MevzuatNo=39927 is not a valid entity."}
+{"id": "d89cd43f8828e566", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities, not matching reference facts."}
+{"id": "9454f2f4176de7e8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities, not matching reference facts."}
+{"id": "0fc03e0e27a9238f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "ba8f5d641c019e5a", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match any reference fact."}
+{"id": "72adbf76b93f4d84", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities, not matching reference facts."}
+{"id": "8ad1b032ba24b7af", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object is garbled and does not match a specific entity."}
+{"id": "7348ccb5aa298a09", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic subject 'law'."}
+{"id": "0e81f5e7943f589c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "b3566f26265536df", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to 7262, not 6415."}
+{"id": "682a88d87817b867", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic object, not matching reference facts."}
+{"id": "87db82840bcb06b2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic object entity 'yönetmelik' does not match a specific reference."}
+{"id": "559c70afbb76fedb", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G076", "reason": "Matches G076 (TCMB TALİMATLARI lists FAST TR Karekod İşyeri Ödemeleri Hk.)."}
+{"id": "5f96df247abccdfc", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal force claim ('regulates') is not a listing fact."}
+{"id": "8011ba847dd5b7b2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal force claim ('regulates') is not a listing fact."}
+{"id": "aa366b67cce01a09", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal force claim ('regulates') is not a listing fact."}
+{"id": "09c50ff402fa8e35", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities and relation not in reference."}
+{"id": "43a5f6e5e2d47463", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation not in reference."}
+{"id": "eed3722028022e1c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Legal force claim ('regulates') is not a listing fact."}
+{"id": "ee791c34ff275a44", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation not in reference."}
+{"id": "e267ad2837616f75", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two documents is not in reference."}
+{"id": "790ad132257f22fd", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "609f785bb31a8267", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "caf6815726b1c386", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities do not match reference."}
+{"id": "ecfd1c93e6d3b954", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped level relation not in reference."}
+{"id": "e91db26c8a9c4518", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped level relation not in reference."}
+{"id": "b3764b40cb91dc7f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G002", "reason": "Matches G002 exactly."}
+{"id": "e8fb2a8096f1bd50", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'mevzuat' does not match."}
+{"id": "d47385840975a4be", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match any reference fact."}
+{"id": "86df2d1fdb4a19d0", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities and relation do not match reference."}
+{"id": "c477ed5ece0f780e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities do not match reference."}
+{"id": "81689939c8d2a631", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "eceb42a6d77aa79b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Meaningless entities."}
+{"id": "74aedbb9b51a4001", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'Mevzuat'."}
+{"id": "f7b4656762285d25", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'Mevzuat'."}
+{"id": "5f58499a828105d6", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'yönetmelik'."}
+{"id": "62863c184b3f108e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "7ea92359f522eb50", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities."}
+{"id": "be5641404395d925", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Skipped level relation (section to document)."}
+{"id": "084ceb7c8edf89da", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Wrong law association."}
+{"id": "dd5db7d0069da643", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Not in reference."}
+{"id": "249c4fbd183543c2", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "86bccfaea324c4b7", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities not matching reference facts."}
+{"id": "84e2f1353bf1f47e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entity and URL pair not in reference."}
+{"id": "d18178144a36fdb6", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "3852cf43890aa77c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "a0efd02f54332026", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities not matching reference facts."}
+{"id": "1e9e2ff0887a10da", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Item is listed under 5490, not 6493."}
+{"id": "1012433599b1bb72", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities not in reference."}
+{"id": "60af30a6fbf07529", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in the reference."}
+{"id": "7b361a5ae68b5441", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Item is listed under TCMB Talimatları, not 6493."}
+{"id": "1a14922bb6662edd", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to a different document."}
+{"id": "db2b2ad1a3ad594b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Format relation is not in reference."}
+{"id": "44b765a39dfb9e97", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entity 'mevzuat' is not in reference."}
+{"id": "9e5066b9174c7bc8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation not in reference."}
+{"id": "cfa3a8c6b7653ba0", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "f2243659761a8d13", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "2620e36a01559c62", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation not in reference."}
+{"id": "fa7c600c78afb1de", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation not in reference."}
+{"id": "22b7dd1a8a478872", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "G009", "reason": "Matches document type fact."}
+{"id": "5762eeea638900c5", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities not in reference."}
+{"id": "cb0b28885a335ec0", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL mismatch for Banka ve Kredi Kartları Yönetmeliği."}
+{"id": "d821b931fd5afc4e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic object 'law'."}
+{"id": "a2aec88a5c06a5d6", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic subject 'kanun'."}
+{"id": "4457f5985386670b", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic object 'Documents'."}
+{"id": "793f80dd4dfae00f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL mismatch for Kripto kullanılmaması yönetmeliği."}
+{"id": "5bade1636048d0ef", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation not in reference."}
+{"id": "d0a4f463075a27af", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic object 'notice'."}
+{"id": "7cb89e89dc846da3", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "MASAK 5 is listed under 5549, not 5490."}
+{"id": "4980ef7ddfbaafb8", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to MASAK Genel Tebliği No.19."}
+{"id": "3a50d4a97c8b2af0", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic object 'Government'."}
+{"id": "b3aa02057ac9fc1f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "URL belongs to a different law's document"}
+{"id": "94410c3ffb501f2d", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Object is a generic fragment"}
+{"id": "4c4a43f71fafae5e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Madde 45 is under 5490, not 6563"}
+{"id": "09a0b580385e0762", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference"}
+{"id": "bbe176ca1587aae3", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Relation between two laws is not in reference"}
+{"id": "c473219701b2ce05", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match reference facts"}
+{"id": "200c667bfe87778e", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match reference facts"}
+{"id": "8d408875afc14b5c", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Generic entities"}
+{"id": "19bac441e4a305d7", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Entities do not match reference facts"}
+{"id": "10659f688ad84f19", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Document belongs to 5490, not 6698"}
+{"id": "5e0ce924f703aa8f", "matcher": "gemini-3.1-pro-preview", "served_model": "gemini-3.1-pro-preview", "gold_id": "NONE", "reason": "Subject is a merged entity name, which violates policy 1."}

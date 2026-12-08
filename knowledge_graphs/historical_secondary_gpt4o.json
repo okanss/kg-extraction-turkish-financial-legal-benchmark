@@ -1,0 +1,706 @@
+{
+  "metadata": {
+    "model": "gpt-4o",
+    "run_type": "historical_secondary",
+    "archive_revision": "ef07816",
+    "note": "Separate 97-triple graph associated with historical score 43.23; not the 90-triple graph",
+    "validation": "Candidate graph; not a human-verified reference KG",
+    "public_sharing_authorized": true
+  },
+  "triples": [
+    {
+      "subject": "hizmetler yönetmeliği",
+      "predicate": "is type of",
+      "object": "yönetmelik",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 1.0,
+      "chunk": 1
+    },
+    {
+      "subject": "tr karekod yönetmeliği",
+      "predicate": "is type of",
+      "object": "yönetmelik",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 1.0,
+      "chunk": 1
+    },
+    {
+      "subject": "kripto kullanılmaması yönetmeliği",
+      "predicate": "is type of",
+      "object": "yönetmelik",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 1.0,
+      "chunk": 1
+    },
+    {
+      "subject": "veri paylaşım servisleri tebliği",
+      "predicate": "is type of",
+      "object": "tebliğ",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 1.0,
+      "chunk": 1
+    },
+    {
+      "subject": "91 sayılı gider vergileri genel tebliği",
+      "predicate": "is type of",
+      "object": "tebliğ",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 1.0,
+      "chunk": 1
+    },
+    {
+      "subject": "7262 Sayılı Kanun",
+      "predicate": "is type of",
+      "object": "kanun",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 1.0,
+      "chunk": 1
+    },
+    {
+      "subject": "tedbirler yönetmeliği",
+      "predicate": "is type of",
+      "object": "yönetmelik",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 1.0,
+      "chunk": 1
+    },
+    {
+      "subject": "MASAK Genel Tebliği No.5",
+      "predicate": "is type of",
+      "object": "tebliğ",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 1.0,
+      "chunk": 1
+    },
+    {
+      "subject": "MASAK Genel Tebliği No.7",
+      "predicate": "is type of",
+      "object": "tebliğ",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 1.0,
+      "chunk": 1
+    },
+    {
+      "subject": "6502 Sayılı Kanun",
+      "predicate": "is type of",
+      "object": "kanun",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 1.0,
+      "chunk": 1
+    },
+    {
+      "subject": "terörün finansmanının önlenmesi yönetmeliği",
+      "predicate": "is type of",
+      "object": "yönetmelik",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 1.0,
+      "chunk": 1
+    },
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "is type of",
+      "object": "kanun",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 1.0,
+      "chunk": 1
+    },
+    {
+      "subject": "kitle imha silahları yönetmeliği",
+      "predicate": "is type of",
+      "object": "yönetmelik",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 1.0,
+      "chunk": 1
+    },
+    {
+      "subject": "5464 Sayılı Kanun",
+      "predicate": "is type of",
+      "object": "kanun",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 1.0,
+      "chunk": 1
+    },
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "related to",
+      "object": "6502 Sayılı Kanun",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.7999999999999999,
+      "chunk": 2
+    },
+    {
+      "subject": "6563 Sayılı Kanun",
+      "predicate": "related to",
+      "object": "7262 Sayılı Kanun",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.7999999999999999,
+      "chunk": 2
+    },
+    {
+      "subject": "banka ve kredi kartları yönetmeliği",
+      "predicate": "related to",
+      "object": "5464 Sayılı Kanun",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.7999999999999999,
+      "chunk": 2
+    },
+    {
+      "subject": "kredi kartları taksit sınırları ve yasakları",
+      "predicate": "related to",
+      "object": "https://www.bddk.org.tr/mevzuat/dokumanget=r/16",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.7999999999999999,
+      "chunk": 2
+    },
+    {
+      "subject": "6415 sayılı kanun",
+      "predicate": "related to",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=5490&mevzuattur=1&mevzuattert=p=5",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.7999999999999999,
+      "chunk": 2
+    },
+    {
+      "subject": "5464 Sayılı Kanun",
+      "predicate": "related to",
+      "object": "Kişisel Verileri Koruma Kanunu (KVKK) Rehberi",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.7999999999999999,
+      "chunk": 2
+    },
+    {
+      "subject": "sektörel i̇yi uygulamalar rehberi",
+      "predicate": "related to",
+      "object": "https://www.bddk.org.tr/mevzuat/dokumanget=r/16",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.7999999999999999,
+      "chunk": 2
+    },
+    {
+      "subject": "5549 sayılı kanun",
+      "predicate": "related to",
+      "object": "6563 Sayılı Kanun",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.7999999999999999,
+      "chunk": 2
+    },
+    {
+      "subject": "5549 sayılı kanun",
+      "predicate": "has url",
+      "object": "6502 Sayılı Kanun",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Descriptive",
+      "confidence": 0.9500000000000001,
+      "chunk": 3
+    },
+    {
+      "subject": "tcmb tali̇matlari",
+      "predicate": "related to",
+      "object": "fast tr karekod i̇şyer ödemeler",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.7000000000000001,
+      "chunk": 3
+    },
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "influences",
+      "object": "tr karekod yönetmeliği",
+      "inferred": true
+    },
+    {
+      "subject": "5549 sayılı kanun",
+      "predicate": "affects",
+      "object": "tedbirler yönetmeliği",
+      "inferred": true
+    },
+    {
+      "subject": "6563 Sayılı Kanun",
+      "predicate": "connects to",
+      "object": "kripto kullanılmaması yönetmeliği",
+      "inferred": true
+    },
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "mentions",
+      "object": "MASAK Genel Tebliği No.7",
+      "inferred": true
+    },
+    {
+      "subject": "5549 sayılı kanun",
+      "predicate": "references",
+      "object": "veri paylaşım servisleri tebliği",
+      "inferred": true
+    },
+    {
+      "subject": "banka ve kredi kartları yönetmeliği",
+      "predicate": "regulated by",
+      "object": "91 sayılı gider vergileri genel tebliği",
+      "inferred": true
+    },
+    {
+      "subject": "banka ve kredi kartları yönetmeliği",
+      "predicate": "related to",
+      "object": "kredi kartları taksit sınırları ve yasakları",
+      "inferred": true
+    },
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "discussed in",
+      "object": "sektörel i̇yi uygulamalar rehberi",
+      "inferred": true
+    },
+    {
+      "subject": "5549 sayılı kanun",
+      "predicate": "mentioned in",
+      "object": "https://www.bddk.org.tr/mevzuat/dokumanget=r/16",
+      "inferred": true
+    },
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "related to",
+      "object": "6415 sayılı kanun",
+      "inferred": true
+    },
+    {
+      "subject": "5549 sayılı kanun",
+      "predicate": "linked with",
+      "object": "6415 sayılı kanun",
+      "inferred": true
+    },
+    {
+      "subject": "6563 Sayılı Kanun",
+      "predicate": "connected to",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=5490&mevzuattur=1&mevzuattert=p=5",
+      "inferred": true
+    },
+    {
+      "subject": "tr karekod yönetmeliği",
+      "predicate": "related to",
+      "object": "veri paylaşım servisleri tebliği",
+      "inferred": true
+    },
+    {
+      "subject": "kripto kullanılmaması yönetmeliği",
+      "predicate": "addressed by",
+      "object": "MASAK Genel Tebliği No.7",
+      "inferred": true
+    },
+    {
+      "subject": "tedbirler yönetmeliği",
+      "predicate": "supported by",
+      "object": "MASAK Genel Tebliği No.5",
+      "inferred": true
+    },
+    {
+      "subject": "tr karekod yönetmeliği",
+      "predicate": "linked to",
+      "object": "https://www.bddk.org.tr/mevzuat/dokumanget=r/16",
+      "inferred": true
+    },
+    {
+      "subject": "tedbirler yönetmeliği",
+      "predicate": "guides",
+      "object": "sektörel i̇yi uygulamalar rehberi",
+      "inferred": true
+    },
+    {
+      "subject": "kripto kullanılmaması yönetmeliği",
+      "predicate": "regulated by",
+      "object": "kredi kartları taksit sınırları ve yasakları",
+      "inferred": true
+    },
+    {
+      "subject": "kitle imha silahları yönetmeliği",
+      "predicate": "regulated by",
+      "object": "6415 sayılı kanun",
+      "inferred": true
+    },
+    {
+      "subject": "kripto kullanılmaması yönetmeliği",
+      "predicate": "linked to",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=5490&mevzuattur=1&mevzuattert=p=5",
+      "inferred": true
+    },
+    {
+      "subject": "tedbirler yönetmeliği",
+      "predicate": "associated with",
+      "object": "6415 sayılı kanun",
+      "inferred": true
+    },
+    {
+      "subject": "veri paylaşım servisleri tebliği",
+      "predicate": "related to",
+      "object": "sektörel i̇yi uygulamalar rehberi",
+      "inferred": true
+    },
+    {
+      "subject": "MASAK Genel Tebliği No.5",
+      "predicate": "referenced in",
+      "object": "https://www.bddk.org.tr/mevzuat/dokumanget=r/16",
+      "inferred": true
+    },
+    {
+      "subject": "91 sayılı gider vergileri genel tebliği",
+      "predicate": "guides",
+      "object": "kredi kartları taksit sınırları ve yasakları",
+      "inferred": true
+    },
+    {
+      "subject": "veri paylaşım servisleri tebliği",
+      "predicate": "governed by",
+      "object": "6415 sayılı kanun",
+      "inferred": true
+    },
+    {
+      "subject": "MASAK Genel Tebliği No.5",
+      "predicate": "linked to",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=5490&mevzuattur=1&mevzuattert=p=5",
+      "inferred": true
+    },
+    {
+      "subject": "91 sayılı gider vergileri genel tebliği",
+      "predicate": "regulated under",
+      "object": "6415 sayılı kanun",
+      "inferred": true
+    },
+    {
+      "subject": "sektörel i̇yi uygulamalar rehberi",
+      "predicate": "references",
+      "object": "6415 sayılı kanun",
+      "inferred": true
+    },
+    {
+      "subject": "kredi kartları taksit sınırları ve yasakları",
+      "predicate": "regulated by",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=5490&mevzuattur=1&mevzuattert=p=5",
+      "inferred": true
+    },
+    {
+      "subject": "https://www.bddk.org.tr/mevzuat/dokumanget=r/16",
+      "predicate": "linked with",
+      "object": "6415 sayılı kanun",
+      "inferred": true
+    },
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "related to",
+      "object": "5549 sayılı kanun",
+      "inferred": true
+    },
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "related to",
+      "object": "6563 Sayılı Kanun",
+      "inferred": true
+    },
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "related to",
+      "object": "5464 Sayılı Kanun",
+      "inferred": true
+    },
+    {
+      "subject": "5549 sayılı kanun",
+      "predicate": "related to",
+      "object": "5464 Sayılı Kanun",
+      "inferred": true
+    },
+    {
+      "subject": "5549 sayılı kanun",
+      "predicate": "related to",
+      "object": "7262 Sayılı Kanun",
+      "inferred": true
+    },
+    {
+      "subject": "kanun",
+      "predicate": "includes",
+      "object": "6493 sayılı kanun",
+      "inferred": true
+    },
+    {
+      "subject": "kanun",
+      "predicate": "includes",
+      "object": "5549 sayılı kanun",
+      "inferred": true
+    },
+    {
+      "subject": "tr karekod yönetmeliği",
+      "predicate": "related to",
+      "object": "tedbirler yönetmeliği",
+      "inferred": true
+    },
+    {
+      "subject": "tr karekod yönetmeliği",
+      "predicate": "associated with",
+      "object": "hizmetler yönetmeliği",
+      "inferred": true
+    },
+    {
+      "subject": "tr karekod yönetmeliği",
+      "predicate": "connected to",
+      "object": "kripto kullanılmaması yönetmeliği",
+      "inferred": true
+    },
+    {
+      "subject": "tr karekod yönetmeliği",
+      "predicate": "linked with",
+      "object": "kitle imha silahları yönetmeliği",
+      "inferred": true
+    },
+    {
+      "subject": "tr karekod yönetmeliği",
+      "predicate": "pertains to",
+      "object": "terörün finansmanının önlenmesi yönetmeliği",
+      "inferred": true
+    },
+    {
+      "subject": "tedbirler yönetmeliği",
+      "predicate": "related to",
+      "object": "hizmetler yönetmeliği",
+      "inferred": true
+    },
+    {
+      "subject": "tedbirler yönetmeliği",
+      "predicate": "addresses",
+      "object": "kripto kullanılmaması yönetmeliği",
+      "inferred": true
+    },
+    {
+      "subject": "tedbirler yönetmeliği",
+      "predicate": "concerns",
+      "object": "kitle imha silahları yönetmeliği",
+      "inferred": true
+    },
+    {
+      "subject": "tedbirler yönetmeliği",
+      "predicate": "aims to prevent",
+      "object": "terörün finansmanının önlenmesi yönetmeliği",
+      "inferred": true
+    },
+    {
+      "subject": "veri paylaşım servisleri tebliği",
+      "predicate": "related to",
+      "object": "91 sayılı gider vergileri genel tebliği",
+      "inferred": true
+    },
+    {
+      "subject": "veri paylaşım servisleri tebliği",
+      "predicate": "related to",
+      "object": "MASAK Genel Tebliği No.7",
+      "inferred": true
+    },
+    {
+      "subject": "veri paylaşım servisleri tebliği",
+      "predicate": "related to",
+      "object": "MASAK Genel Tebliği No.5",
+      "inferred": true
+    },
+    {
+      "subject": "91 sayılı gider vergileri genel tebliği",
+      "predicate": "related to",
+      "object": "MASAK Genel Tebliği No.7",
+      "inferred": true
+    },
+    {
+      "subject": "91 sayılı gider vergileri genel tebliği",
+      "predicate": "related to",
+      "object": "MASAK Genel Tebliği No.5",
+      "inferred": true
+    },
+    {
+      "subject": "MASAK Genel Tebliği No.7",
+      "predicate": "related to",
+      "object": "MASAK Genel Tebliği No.5",
+      "inferred": true
+    },
+    {
+      "subject": "6563 Sayılı Kanun",
+      "predicate": "related to via",
+      "object": "kanun",
+      "inferred": true
+    },
+    {
+      "subject": "banka ve kredi kartları yönetmeliği",
+      "predicate": "related to via",
+      "object": "kanun",
+      "inferred": true
+    },
+    {
+      "subject": "banka ve kredi kartları yönetmeliği",
+      "predicate": "indirectly related to",
+      "object": "Kişisel Verileri Koruma Kanunu (KVKK) Rehberi",
+      "inferred": true
+    },
+    {
+      "subject": "5549 sayılı kanun",
+      "predicate": "indirectly related to",
+      "object": "7262 Sayılı Kanun",
+      "inferred": true
+    },
+    {
+      "subject": "5549 sayılı kanun",
+      "predicate": "has url via",
+      "object": "kanun",
+      "inferred": true
+    },
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "related to",
+      "object": "7262 Sayılı Kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "Kişisel Verileri Koruma Kanunu (KVKK) Rehberi",
+      "predicate": "is type of",
+      "object": "kanun",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "fast tr karekod i̇şyer ödemeler",
+      "predicate": "related to",
+      "object": "tr karekod yönetmeliği",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "5549 sayılı kanun",
+      "predicate": "related to",
+      "object": "kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "5549 sayılı kanun",
+      "predicate": "related to",
+      "object": "6415 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "6415 sayılı kanun",
+      "predicate": "related to",
+      "object": "kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "6563 Sayılı Kanun",
+      "predicate": "related to",
+      "object": "kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "6502 Sayılı Kanun",
+      "predicate": "related to",
+      "object": "6415 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "6502 Sayılı Kanun",
+      "predicate": "related to",
+      "object": "5464 Sayılı Kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "6502 Sayılı Kanun",
+      "predicate": "related to",
+      "object": "6563 Sayılı Kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "6502 Sayılı Kanun",
+      "predicate": "related to",
+      "object": "7262 Sayılı Kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "6415 sayılı kanun",
+      "predicate": "related to",
+      "object": "5464 Sayılı Kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "6415 sayılı kanun",
+      "predicate": "related to",
+      "object": "6563 Sayılı Kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "6415 sayılı kanun",
+      "predicate": "related to",
+      "object": "7262 Sayılı Kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "5464 Sayılı Kanun",
+      "predicate": "related to",
+      "object": "6563 Sayılı Kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "5464 Sayılı Kanun",
+      "predicate": "related to",
+      "object": "7262 Sayılı Kanun",
+      "inferred": true,
+      "confidence": 0.5
+    }
+  ]
+}

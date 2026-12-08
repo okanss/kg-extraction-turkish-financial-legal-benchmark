@@ -1,0 +1,710 @@
+{
+  "metadata": {
+    "model": "gpt-4o",
+    "run": "additional_2026_12_07",
+    "input_sha1": "8cdd29323f425eaa24327b63602101c43cbc324d",
+    "validation": "Candidate graph; not a human-verified reference KG",
+    "public_sharing_authorized": true,
+    "started_at_utc": "2026-12-07T08:05:23.932345+00:00",
+    "decoding": {
+      "temperature": 0.5,
+      "max_tokens": 8000
+    },
+    "response_models": [
+      "gpt-4o-2024-08-06"
+    ]
+  },
+  "triples": [
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "related to",
+      "object": "mevzuat",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.75,
+      "chunk": 1
+    },
+    {
+      "subject": "hizmetler yönetmeliği",
+      "predicate": "related to",
+      "object": "mevzuat",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.75,
+      "chunk": 1
+    },
+    {
+      "subject": "tr karekod yönetmeliği",
+      "predicate": "related to",
+      "object": "mevzuat",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.75,
+      "chunk": 1
+    },
+    {
+      "subject": "kripto kullanılmaması yönetmeliği",
+      "predicate": "related to",
+      "object": "mevzuat",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.75,
+      "chunk": 1
+    },
+    {
+      "subject": "tebliğ veri paylaşım servisleri tebliği",
+      "predicate": "related to",
+      "object": "mevzuat",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.75,
+      "chunk": 1
+    },
+    {
+      "subject": "91 sayılı gider vergileri genel tebliği",
+      "predicate": "related to",
+      "object": "mevzuat",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.75,
+      "chunk": 1
+    },
+    {
+      "subject": "7262 sayılı kanun",
+      "predicate": "related to",
+      "object": "mevzuat",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.75,
+      "chunk": 1
+    },
+    {
+      "subject": "tedbirler yönetmeliği",
+      "predicate": "related to",
+      "object": "mevzuat",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.75,
+      "chunk": 1
+    },
+    {
+      "subject": "masak 5 no.lu tebliği",
+      "predicate": "related to",
+      "object": "mevzuat",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.75,
+      "chunk": 1
+    },
+    {
+      "subject": "masak genel tebliği no.7",
+      "predicate": "related to",
+      "object": "mevzuat",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.75,
+      "chunk": 1
+    },
+    {
+      "subject": "6563 sayılı kanun",
+      "predicate": "related to",
+      "object": "mevzuat",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.75,
+      "chunk": 1
+    },
+    {
+      "subject": "terörün finansmanının önlenmesi yönetmeliği",
+      "predicate": "related to",
+      "object": "mevzuat",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.75,
+      "chunk": 1
+    },
+    {
+      "subject": "6698 sayılı kanun",
+      "predicate": "related to",
+      "object": "mevzuat",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.75,
+      "chunk": 1
+    },
+    {
+      "subject": "kitle imha silahları yönetmeliği",
+      "predicate": "related to",
+      "object": "mevzuat",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.75,
+      "chunk": 1
+    },
+    {
+      "subject": "terörün finansmanının önlenmesi yönetmeliği",
+      "predicate": "links to",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=38353&mevzuattur=7&mevzuattert=p=5",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 2
+    },
+    {
+      "subject": "6698 sayılı kanun",
+      "predicate": "links to",
+      "object": "6502 sayılı kanun",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 2
+    },
+    {
+      "subject": "kitle imha silahları yönetmeliği",
+      "predicate": "links to",
+      "object": "5490 sayılı kanun",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 2
+    },
+    {
+      "subject": "5490 sayılı kanun",
+      "predicate": "links to",
+      "object": "6698 sayılı kanun",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 2
+    },
+    {
+      "subject": "banka ve kred= kartları yönetmel=ğ=",
+      "predicate": "links to",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=39927&mevzuattur=7&mevzuattert=p=5",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 2
+    },
+    {
+      "subject": "kred= kartları taks=t sınırları ve yasakları",
+      "predicate": "links to",
+      "object": "https://www.bddk.org.tr/mevzuat/dokumanget=r/16",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 2
+    },
+    {
+      "subject": "6502 sayılı kanun",
+      "predicate": "mentions",
+      "object": "k=ml=k paylaşımı s=stem=n=n kullanılması madde 45",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.9500000000000001,
+      "chunk": 2
+    },
+    {
+      "subject": "6502 sayılı kanun",
+      "predicate": "links to",
+      "object": "6563 sayılı kanun",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 2
+    },
+    {
+      "subject": "5549 sayılı kanun",
+      "predicate": "links to",
+      "object": "7262 sayılı kanun",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 2
+    },
+    {
+      "subject": "yönetmel=k - ödeme h=zmet=",
+      "predicate": "mentions",
+      "object": "madde 25",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.9500000000000001,
+      "chunk": 2
+    },
+    {
+      "subject": "yönetmel=k - ödeme h=zmet=",
+      "predicate": "links to",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=18420&mevzuattur=7&mevzuattert=p=5",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 2
+    },
+    {
+      "subject": "5464 sayılı kanun",
+      "predicate": "links to",
+      "object": "https://todeb.org.tr/source/mevzuat/kvkk_rehber=_2025.pdf",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 2
+    },
+    {
+      "subject": "sektörel i̇y= uygulamalar rehber=",
+      "predicate": "links to",
+      "object": "https://www.bddk.org.tr/mevzuat/dokumanget=r/16",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 2
+    },
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "links to",
+      "object": "5464 sayılı kanun",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 2
+    },
+    {
+      "subject": "tcmb tali̇matlari",
+      "predicate": "mentions",
+      "object": "fast tr karekod i̇şyer",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.8500000000000001,
+      "chunk": 3
+    },
+    {
+      "subject": "tödeb i̇lke kararlari",
+      "predicate": "mentions",
+      "object": "fatura ödenmesi işlemlerinde kullanılmamasına ilişkin ilke kararı",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 3
+    },
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "references",
+      "object": "6502 sayılı kanun",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.9500000000000001,
+      "chunk": 3
+    },
+    {
+      "subject": "tcmb tali̇matlari",
+      "predicate": "mentions",
+      "object": "ödemeler hk.",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.8500000000000001,
+      "chunk": 3
+    },
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "mentions",
+      "object": "madde 25",
+      "inferred": true
+    },
+    {
+      "subject": "hizmetler yönetmeliği",
+      "predicate": "links to",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=18420&mevzuattur=7&mevzuattert=p=5",
+      "inferred": true
+    },
+    {
+      "subject": "kripto kullanılmaması yönetmeliği",
+      "predicate": "related to",
+      "object": "yönetmel=k - ödeme h=zmet=",
+      "inferred": true
+    },
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "governs",
+      "object": "ödemeler hk.",
+      "inferred": true
+    },
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "influences",
+      "object": "fast tr karekod i̇şyer",
+      "inferred": true
+    },
+    {
+      "subject": "hizmetler yönetmeliği",
+      "predicate": "includes",
+      "object": "tcmb tali̇matlari",
+      "inferred": true
+    },
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "influences",
+      "object": "kred= kartları taks=t sınırları ve yasakları",
+      "inferred": true
+    },
+    {
+      "subject": "masak genel tebliği no.7",
+      "predicate": "guides",
+      "object": "sektörel i̇y= uygulamalar rehber=",
+      "inferred": true
+    },
+    {
+      "subject": "hizmetler yönetmeliği",
+      "predicate": "affects",
+      "object": "kred= kartları taks=t sınırları ve yasakları",
+      "inferred": true
+    },
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "related to",
+      "object": "banka ve kred= kartları yönetmel=ğ=",
+      "inferred": true
+    },
+    {
+      "subject": "hizmetler yönetmeliği",
+      "predicate": "linked to",
+      "object": "banka ve kred= kartları yönetmel=ğ=",
+      "inferred": true
+    },
+    {
+      "subject": "kripto kullanılmaması yönetmeliği",
+      "predicate": "connected with",
+      "object": "banka ve kred= kartları yönetmel=ğ=",
+      "inferred": true
+    },
+    {
+      "subject": "yönetmel=k - ödeme h=zmet=",
+      "predicate": "related to",
+      "object": "ödemeler hk.",
+      "inferred": true
+    },
+    {
+      "subject": "madde 25",
+      "predicate": "applies to",
+      "object": "fast tr karekod i̇şyer",
+      "inferred": true
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=18420&mevzuattur=7&mevzuattert=p=5",
+      "predicate": "references",
+      "object": "tcmb tali̇matlari",
+      "inferred": true
+    },
+    {
+      "subject": "yönetmel=k - ödeme h=zmet=",
+      "predicate": "related to",
+      "object": "kred= kartları taks=t sınırları ve yasakları",
+      "inferred": true
+    },
+    {
+      "subject": "madde 25",
+      "predicate": "mentioned in",
+      "object": "sektörel i̇y= uygulamalar rehber=",
+      "inferred": true
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=18420&mevzuattur=7&mevzuattert=p=5",
+      "predicate": "referenced by",
+      "object": "https://www.bddk.org.tr/mevzuat/dokumanget=r/16",
+      "inferred": true
+    },
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "references via 6502",
+      "object": "k=ml=k paylaşımı s=stem=n=n kullanılması madde 45",
+      "inferred": true
+    },
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "references via 6502",
+      "object": "6563 sayılı kanun",
+      "inferred": true
+    },
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "indirectly links to",
+      "object": "https://todeb.org.tr/source/mevzuat/kvkk_rehber=_2025.pdf",
+      "inferred": true
+    },
+    {
+      "subject": "6698 sayılı kanun",
+      "predicate": "links to via",
+      "object": "k=ml=k paylaşımı s=stem=n=n kullanılması madde 45",
+      "inferred": true
+    },
+    {
+      "subject": "6698 sayılı kanun",
+      "predicate": "indirectly links to",
+      "object": "6563 sayılı kanun",
+      "inferred": true
+    },
+    {
+      "subject": "kitle imha silahları yönetmeliği",
+      "predicate": "indirectly links to",
+      "object": "6698 sayılı kanun",
+      "inferred": true
+    },
+    {
+      "subject": "5490 sayılı kanun",
+      "predicate": "links to via",
+      "object": "mevzuat",
+      "inferred": true
+    },
+    {
+      "subject": "5490 sayılı kanun",
+      "predicate": "indirectly links to",
+      "object": "6502 sayılı kanun",
+      "inferred": true
+    },
+    {
+      "subject": "6502 sayılı kanun",
+      "predicate": "links to via",
+      "object": "mevzuat",
+      "inferred": true
+    },
+    {
+      "subject": "5549 sayılı kanun",
+      "predicate": "links to via",
+      "object": "mevzuat",
+      "inferred": true
+    },
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "related to",
+      "object": "5490 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "related to",
+      "object": "6698 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "related to",
+      "object": "7262 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "related to",
+      "object": "5549 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "6493 sayılı kanun",
+      "predicate": "related to",
+      "object": "6563 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=38353&mevzuattur=7&mevzuattert=p=5",
+      "predicate": "is type of",
+      "object": "mevzuat",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=18420&mevzuattur=7&mevzuattert=p=5",
+      "predicate": "is type of",
+      "object": "mevzuat",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=39927&mevzuattur=7&mevzuattert=p=5",
+      "predicate": "is type of",
+      "object": "mevzuat",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "6502 sayılı kanun",
+      "predicate": "related to",
+      "object": "5490 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "6502 sayılı kanun",
+      "predicate": "related to",
+      "object": "5464 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "6502 sayılı kanun",
+      "predicate": "related to",
+      "object": "7262 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "6502 sayılı kanun",
+      "predicate": "related to",
+      "object": "5549 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "banka ve kred= kartları yönetmel=ğ=",
+      "predicate": "related to",
+      "object": "kred= kartları taks=t sınırları ve yasakları",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "5490 sayılı kanun",
+      "predicate": "related to",
+      "object": "5464 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "5490 sayılı kanun",
+      "predicate": "related to",
+      "object": "7262 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "5490 sayılı kanun",
+      "predicate": "related to",
+      "object": "5549 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "5490 sayılı kanun",
+      "predicate": "related to",
+      "object": "6563 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "fast tr karekod i̇şyer",
+      "predicate": "related to",
+      "object": "tr karekod yönetmeliği",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "https://www.bddk.org.tr/mevzuat/dokumanget=r/16",
+      "predicate": "is type of",
+      "object": "mevzuat",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "https://todeb.org.tr/source/mevzuat/kvkk_rehber=_2025.pdf",
+      "predicate": "is type of",
+      "object": "mevzuat",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "5464 sayılı kanun",
+      "predicate": "related to",
+      "object": "6698 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "5464 sayılı kanun",
+      "predicate": "related to",
+      "object": "7262 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "5464 sayılı kanun",
+      "predicate": "related to",
+      "object": "5549 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "5464 sayılı kanun",
+      "predicate": "related to",
+      "object": "6563 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "6698 sayılı kanun",
+      "predicate": "related to",
+      "object": "7262 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "6698 sayılı kanun",
+      "predicate": "related to",
+      "object": "5549 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "6698 sayılı kanun",
+      "predicate": "related to",
+      "object": "6563 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "7262 sayılı kanun",
+      "predicate": "related to",
+      "object": "6563 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "5549 sayılı kanun",
+      "predicate": "related to",
+      "object": "6563 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    }
+  ]
+}

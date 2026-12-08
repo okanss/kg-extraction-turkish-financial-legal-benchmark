@@ -1,0 +1,917 @@
+{
+  "metadata": {
+    "model": "llama3.1_8b",
+    "run_type": "historical",
+    "archive_revision": "4fdd73a",
+    "validation": "Candidate graph; not a human-verified reference KG",
+    "public_sharing_authorized": true
+  },
+  "triples": [
+    {
+      "subject": "EPK/ÖK Law",
+      "predicate": "is related to",
+      "object": "Mevzuat Website",
+      "subject_type": "Organization",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.7999999999999999,
+      "chunk": 1
+    },
+    {
+      "subject": "EPK/ÖK Law",
+      "predicate": "regulates",
+      "object": "Consumer Protection Law",
+      "subject_type": "Organization",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.85,
+      "chunk": 1
+    },
+    {
+      "subject": "EPK/ÖK Law",
+      "predicate": "regulates",
+      "object": "yönetmelik",
+      "subject_type": "Organization",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.85,
+      "chunk": 1
+    },
+    {
+      "subject": "EPK/ÖK Law",
+      "predicate": "regulates",
+      "object": "teblig veri paylaşım servisler teblig",
+      "subject_type": "Organization",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.85,
+      "chunk": 1
+    },
+    {
+      "subject": "EPK/ÖK Law",
+      "predicate": "regulates",
+      "object": "Tax Regulations",
+      "subject_type": "Organization",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.85,
+      "chunk": 1
+    },
+    {
+      "subject": "EPK/ÖK Law",
+      "predicate": "regulates",
+      "object": "Decision of the Fifth Chamber",
+      "subject_type": "Organization",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.85,
+      "chunk": 1
+    },
+    {
+      "subject": "EPK/ÖK Law",
+      "predicate": "regulates",
+      "object": "Mass Notification System General Notification No.7",
+      "subject_type": "Organization",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.85,
+      "chunk": 1
+    },
+    {
+      "subject": "EPK/ÖK Law",
+      "predicate": "regulates",
+      "object": "Turkish Code of Obligations",
+      "subject_type": "Organization",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.85,
+      "chunk": 1
+    },
+    {
+      "subject": "Consumer Protection Law",
+      "predicate": "is related to",
+      "object": "EPK/ÖK Law",
+      "subject_type": "Concept",
+      "object_type": "Organization",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.75,
+      "chunk": 1
+    },
+    {
+      "subject": "Consumer Protection Law",
+      "predicate": "regulates",
+      "object": "yönetmelik",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Consumer Protection Law",
+      "predicate": "regulates",
+      "object": "teblig veri paylaşım servisler teblig",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Consumer Protection Law",
+      "predicate": "regulates",
+      "object": "Tax Regulations",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Consumer Protection Law",
+      "predicate": "regulates",
+      "object": "Decision of the Fifth Chamber",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Consumer Protection Law",
+      "predicate": "regulates",
+      "object": "Mass Notification System General Notification No.7",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Consumer Protection Law",
+      "predicate": "regulates",
+      "object": "Turkish Code of Obligations",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Turkish Code of Obligations",
+      "predicate": "is related to",
+      "object": "EPK/ÖK Law",
+      "subject_type": "Concept",
+      "object_type": "Organization",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.75,
+      "chunk": 1
+    },
+    {
+      "subject": "Turkish Code of Obligations",
+      "predicate": "regulates",
+      "object": "yönetmelik",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Turkish Code of Obligations",
+      "predicate": "regulates",
+      "object": "teblig veri paylaşım servisler teblig",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Turkish Code of Obligations",
+      "predicate": "regulates",
+      "object": "Tax Regulations",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Turkish Code of Obligations",
+      "predicate": "regulates",
+      "object": "Decision of the Fifth Chamber",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Turkish Code of Obligations",
+      "predicate": "regulates",
+      "object": "Mass Notification System General Notification No.7",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Tax Regulations",
+      "predicate": "is related to",
+      "object": "EPK/ÖK Law",
+      "subject_type": "Concept",
+      "object_type": "Organization",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.75,
+      "chunk": 1
+    },
+    {
+      "subject": "Tax Regulations",
+      "predicate": "regulates",
+      "object": "yönetmelik",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Tax Regulations",
+      "predicate": "regulates",
+      "object": "teblig veri paylaşım servisler teblig",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Tax Regulations",
+      "predicate": "regulates",
+      "object": "Decision of the Fifth Chamber",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Tax Regulations",
+      "predicate": "regulates",
+      "object": "Mass Notification System General Notification No.7",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Tax Regulations",
+      "predicate": "regulates",
+      "object": "Turkish Code of Obligations",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "yönetmelik",
+      "predicate": "is related to",
+      "object": "EPK/ÖK Law",
+      "subject_type": "Concept",
+      "object_type": "Organization",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.75,
+      "chunk": 1
+    },
+    {
+      "subject": "yönetmelik",
+      "predicate": "regulates",
+      "object": "teblig veri paylaşım servisler teblig",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "yönetmelik",
+      "predicate": "regulates",
+      "object": "Decision of the Fifth Chamber",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "yönetmelik",
+      "predicate": "regulates",
+      "object": "Mass Notification System General Notification No.7",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "yönetmelik",
+      "predicate": "regulates",
+      "object": "Turkish Code of Obligations",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Decision of the Fifth Chamber",
+      "predicate": "is related to",
+      "object": "EPK/ÖK Law",
+      "subject_type": "Concept",
+      "object_type": "Organization",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.75,
+      "chunk": 1
+    },
+    {
+      "subject": "Decision of the Fifth Chamber",
+      "predicate": "regulates",
+      "object": "yönetmelik",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Decision of the Fifth Chamber",
+      "predicate": "regulates",
+      "object": "teblig veri paylaşım servisler teblig",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Decision of the Fifth Chamber",
+      "predicate": "regulates",
+      "object": "Mass Notification System General Notification No.7",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Decision of the Fifth Chamber",
+      "predicate": "regulates",
+      "object": "Turkish Code of Obligations",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Mass Notification System General Notification No.7",
+      "predicate": "is related to",
+      "object": "EPK/ÖK Law",
+      "subject_type": "Concept",
+      "object_type": "Organization",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.75,
+      "chunk": 1
+    },
+    {
+      "subject": "Mass Notification System General Notification No.7",
+      "predicate": "regulates",
+      "object": "yönetmelik",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Mass Notification System General Notification No.7",
+      "predicate": "regulates",
+      "object": "teblig veri paylaşım servisler teblig",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Mass Notification System General Notification No.7",
+      "predicate": "regulates",
+      "object": "Decision of the Fifth Chamber",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Mass Notification System General Notification No.7",
+      "predicate": "regulates",
+      "object": "Turkish Code of Obligations",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Regulation for the Prevention of Unfair Commercial Practices",
+      "predicate": "is regulated by",
+      "object": "Mevzuat Website",
+      "subject_type": "Concept",
+      "object_type": "Organization",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.95,
+      "chunk": 2
+    },
+    {
+      "subject": "Regulation for the Prevention of Unfair Commercial Practices",
+      "predicate": "is regulated by",
+      "object": "Turkish Code of Obligations",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.95,
+      "chunk": 2
+    },
+    {
+      "subject": "Mevzuat Website",
+      "predicate": "hosts",
+      "object": "Regulation for the Prevention of Unfair Commercial Practices",
+      "subject_type": "Organization",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.85,
+      "chunk": 2
+    },
+    {
+      "subject": "Mevzuat Website",
+      "predicate": "hosts",
+      "object": "Turkish Code of Obligations",
+      "subject_type": "Organization",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.7999999999999999,
+      "chunk": 2
+    },
+    {
+      "subject": "Regulation for the Prevention of Unfair Commercial Practices",
+      "predicate": "refers to",
+      "object": "Commercial Law",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.95,
+      "chunk": 2
+    },
+    {
+      "subject": "Regulation for the Prevention of Unfair Commercial Practices",
+      "predicate": "refers to",
+      "object": "kanun no:5490",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.95,
+      "chunk": 2
+    },
+    {
+      "subject": "Regulation for the Prevention of Unfair Commercial Practices",
+      "predicate": "refers to",
+      "object": "kanun no:6563",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.95,
+      "chunk": 2
+    },
+    {
+      "subject": "Regulation for the Prevention of Unfair Commercial Practices",
+      "predicate": "refers to",
+      "object": "kanun no:6498",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.95,
+      "chunk": 2
+    },
+    {
+      "subject": "Regulation for the Prevention of Unfair Commercial Practices",
+      "predicate": "is governed by",
+      "object": "TCMB Instructions",
+      "subject_type": "Concept",
+      "object_type": "Organization",
+      "relationship_category": "Hierarchical",
+      "confidence": 1.0,
+      "chunk": 2
+    },
+    {
+      "subject": "Regulation for the Prevention of Unfair Commercial Practices",
+      "predicate": "is governed by",
+      "object": "Decision of Tödeb",
+      "subject_type": "Concept",
+      "object_type": "Organization",
+      "relationship_category": "Hierarchical",
+      "confidence": 1.0,
+      "chunk": 2
+    },
+    {
+      "subject": "Mevzuat Website",
+      "predicate": "hosts",
+      "object": "Credit Card Transaction Regulations",
+      "subject_type": "Organization",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.85,
+      "chunk": 2
+    },
+    {
+      "subject": "Regulation for the Prevention of Unfair Commercial Practices",
+      "predicate": "refers to",
+      "object": "Credit Card Transaction Regulations",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 1.0,
+      "chunk": 2
+    },
+    {
+      "subject": "TCMB Instructions",
+      "predicate": "are related to",
+      "object": "Law on Consumer Protection",
+      "subject_type": "Document",
+      "object_type": "Organization",
+      "relationship_category": "Associative",
+      "confidence": 0.8500000000000001,
+      "chunk": 3
+    },
+    {
+      "subject": "fast tr",
+      "predicate": "is associated with",
+      "object": "TCMB Instructions",
+      "subject_type": "Concept",
+      "object_type": "Document",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.75,
+      "chunk": 3
+    },
+    {
+      "subject": "Payment Instructions",
+      "predicate": "are regulated by",
+      "object": "Law on Consumer Protection",
+      "subject_type": "Process",
+      "object_type": "Organization",
+      "relationship_category": "Associative",
+      "confidence": 0.6,
+      "chunk": 3
+    },
+    {
+      "subject": "Law on Consumer Protection",
+      "predicate": "is related to",
+      "object": "TCMB Instructions",
+      "subject_type": "Event",
+      "object_type": "Document",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.55,
+      "chunk": 3
+    },
+    {
+      "subject": "Decision of Tödeb",
+      "predicate": "are associated with",
+      "object": "Law on Consumer Protection",
+      "subject_type": "Organization",
+      "object_type": "Event",
+      "relationship_category": "Associative",
+      "confidence": 0.45,
+      "chunk": 3
+    },
+    {
+      "subject": "Payment Instructions",
+      "predicate": "is related to",
+      "object": "Decision of Tödeb",
+      "subject_type": "Document",
+      "object_type": "Organization",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.3,
+      "chunk": 3
+    },
+    {
+      "subject": "Mevzuat Website",
+      "predicate": "references",
+      "object": "Law on Consumer Protection",
+      "subject_type": "Document",
+      "object_type": "Organization",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 3
+    },
+    {
+      "subject": "Decision of Tödeb",
+      "predicate": "regulates",
+      "object": "Regulation for the Prevention of Unfair Commercial Practices",
+      "inferred": true
+    },
+    {
+      "subject": "Consumer Protection Law",
+      "predicate": "regulates",
+      "object": "Commercial Law",
+      "inferred": true
+    },
+    {
+      "subject": "TCMB Instructions",
+      "predicate": "related to",
+      "object": "Payment Instructions",
+      "inferred": true
+    },
+    {
+      "subject": "Decision of the Fifth Chamber",
+      "predicate": "regulated by",
+      "object": "EPK/ÖK Law",
+      "inferred": true
+    },
+    {
+      "subject": "kanun no:6563",
+      "predicate": "supersedes",
+      "object": "kanun no:6498",
+      "inferred": true
+    },
+    {
+      "subject": "Decision of Tödeb",
+      "predicate": "regulated by",
+      "object": "Turkish Code of Obligations",
+      "inferred": true
+    },
+    {
+      "subject": "EPK/ÖK Law",
+      "predicate": "is related",
+      "object": "Law on Consumer Protection",
+      "inferred": true
+    },
+    {
+      "subject": "EPK/ÖK Law",
+      "predicate": "is related",
+      "object": "Regulation for the Prevention of Unfair Commercial Practices",
+      "inferred": true
+    },
+    {
+      "subject": "EPK/ÖK Law",
+      "predicate": "is related",
+      "object": "Credit Card Transaction Regulations",
+      "inferred": true
+    },
+    {
+      "subject": "Consumer Protection Law",
+      "predicate": "indirectly is related",
+      "object": "Mevzuat Website",
+      "inferred": true
+    },
+    {
+      "subject": "Turkish Code of Obligations",
+      "predicate": "indirectly is related",
+      "object": "Mevzuat Website",
+      "inferred": true
+    },
+    {
+      "subject": "Turkish Code of Obligations",
+      "predicate": "is related",
+      "object": "Consumer Protection Law",
+      "inferred": true
+    },
+    {
+      "subject": "Tax Regulations",
+      "predicate": "indirectly is related",
+      "object": "Mevzuat Website",
+      "inferred": true
+    },
+    {
+      "subject": "Tax Regulations",
+      "predicate": "is related",
+      "object": "Consumer Protection Law",
+      "inferred": true
+    },
+    {
+      "subject": "yönetmelik",
+      "predicate": "indirectly regulates",
+      "object": "Tax Regulations",
+      "inferred": true
+    },
+    {
+      "subject": "yönetmelik",
+      "predicate": "indirectly is related",
+      "object": "Mevzuat Website",
+      "inferred": true
+    },
+    {
+      "subject": "yönetmelik",
+      "predicate": "is related",
+      "object": "Consumer Protection Law",
+      "inferred": true
+    },
+    {
+      "subject": "yönetmelik",
+      "predicate": "is related",
+      "object": "Tax Regulations",
+      "inferred": true
+    },
+    {
+      "subject": "Decision of the Fifth Chamber",
+      "predicate": "indirectly regulates",
+      "object": "Tax Regulations",
+      "inferred": true
+    },
+    {
+      "subject": "Decision of the Fifth Chamber",
+      "predicate": "indirectly is related",
+      "object": "Mevzuat Website",
+      "inferred": true
+    },
+    {
+      "subject": "Decision of the Fifth Chamber",
+      "predicate": "is related",
+      "object": "Consumer Protection Law",
+      "inferred": true
+    },
+    {
+      "subject": "Decision of the Fifth Chamber",
+      "predicate": "is related",
+      "object": "Tax Regulations",
+      "inferred": true
+    },
+    {
+      "subject": "Mass Notification System General Notification No.7",
+      "predicate": "indirectly regulates",
+      "object": "Tax Regulations",
+      "inferred": true
+    },
+    {
+      "subject": "Mass Notification System General Notification No.7",
+      "predicate": "indirectly is related",
+      "object": "Mevzuat Website",
+      "inferred": true
+    },
+    {
+      "subject": "Mass Notification System General Notification No.7",
+      "predicate": "is related",
+      "object": "Consumer Protection Law",
+      "inferred": true
+    },
+    {
+      "subject": "Mass Notification System General Notification No.7",
+      "predicate": "is related",
+      "object": "Tax Regulations",
+      "inferred": true
+    },
+    {
+      "subject": "Regulation for the Prevention of Unfair Commercial Practices",
+      "predicate": "is regulated",
+      "object": "Law on Consumer Protection",
+      "inferred": true
+    },
+    {
+      "subject": "Regulation for the Prevention of Unfair Commercial Practices",
+      "predicate": "is regulated",
+      "object": "Decision of the Fifth Chamber",
+      "inferred": true
+    },
+    {
+      "subject": "Regulation for the Prevention of Unfair Commercial Practices",
+      "predicate": "is regulated",
+      "object": "Mass Notification System General Notification No.7",
+      "inferred": true
+    },
+    {
+      "subject": "Regulation for the Prevention of Unfair Commercial Practices",
+      "predicate": "is regulated",
+      "object": "EPK/ÖK Law",
+      "inferred": true
+    },
+    {
+      "subject": "Regulation for the Prevention of Unfair Commercial Practices",
+      "predicate": "is regulated",
+      "object": "yönetmelik",
+      "inferred": true
+    },
+    {
+      "subject": "Regulation for the Prevention of Unfair Commercial Practices",
+      "predicate": "is regulated",
+      "object": "teblig veri paylaşım servisler teblig",
+      "inferred": true
+    },
+    {
+      "subject": "Regulation for the Prevention of Unfair Commercial Practices",
+      "predicate": "is regulated",
+      "object": "Tax Regulations",
+      "inferred": true
+    },
+    {
+      "subject": "Regulation for the Prevention of Unfair Commercial Practices",
+      "predicate": "is governed",
+      "object": "Law on Consumer Protection",
+      "inferred": true
+    },
+    {
+      "subject": "Mevzuat Website",
+      "predicate": "hosts via Turkish",
+      "object": "Decision of the Fifth Chamber",
+      "inferred": true
+    },
+    {
+      "subject": "Mevzuat Website",
+      "predicate": "hosts via Turkish",
+      "object": "Mass Notification System General Notification No.7",
+      "inferred": true
+    },
+    {
+      "subject": "Mevzuat Website",
+      "predicate": "hosts via Turkish",
+      "object": "EPK/ÖK Law",
+      "inferred": true
+    },
+    {
+      "subject": "Mevzuat Website",
+      "predicate": "hosts via Turkish",
+      "object": "yönetmelik",
+      "inferred": true
+    },
+    {
+      "subject": "Mevzuat Website",
+      "predicate": "hosts via Turkish",
+      "object": "teblig veri paylaşım servisler teblig",
+      "inferred": true
+    },
+    {
+      "subject": "Mevzuat Website",
+      "predicate": "hosts via Turkish",
+      "object": "Tax Regulations",
+      "inferred": true
+    },
+    {
+      "subject": "Mevzuat Website",
+      "predicate": "hosts via Regulation",
+      "object": "kanun no:6498",
+      "inferred": true
+    },
+    {
+      "subject": "Mevzuat Website",
+      "predicate": "hosts via Regulation",
+      "object": "kanun no:5490",
+      "inferred": true
+    },
+    {
+      "subject": "Mevzuat Website",
+      "predicate": "hosts via Regulation",
+      "object": "kanun no:6563",
+      "inferred": true
+    },
+    {
+      "subject": "Mevzuat Website",
+      "predicate": "hosts via Regulation",
+      "object": "Decision of Tödeb",
+      "inferred": true
+    },
+    {
+      "subject": "Mevzuat Website",
+      "predicate": "hosts via Regulation",
+      "object": "TCMB Instructions",
+      "inferred": true
+    },
+    {
+      "subject": "Mevzuat Website",
+      "predicate": "hosts via Regulation",
+      "object": "Commercial Law",
+      "inferred": true
+    },
+    {
+      "subject": "fast tr",
+      "predicate": "is associated",
+      "object": "Law on Consumer Protection",
+      "inferred": true
+    },
+    {
+      "subject": "Decision of Tödeb",
+      "predicate": "related to",
+      "object": "Decision of the Fifth Chamber",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "Consumer Protection Law",
+      "predicate": "related to",
+      "object": "Law on Consumer Protection",
+      "inferred": true,
+      "confidence": 0.5
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "metadata": {
+    "model": "qwen2.5:7b",
+    "run": "additional_2026_12_07",
+    "input_sha1": "8cdd29323f425eaa24327b63602101c43cbc324d",
+    "validation": "Candidate graph; not a human-verified reference KG",
+    "public_sharing_authorized": true,
+    "started_at_utc": "2026-12-07T08:00:54.289449+00:00",
+    "decoding": {
+      "temperature": 0.8,
+      "max_tokens": 8192
+    },
+    "response_models": [
+      "qwen2.5:7b"
+    ],
+    "ollama_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e"
+  },
+  "triples": [
+    {
+      "subject": "kanun",
+      "predicate": "regulates",
+      "object": "ödeme talimatları ve tedbirler",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 1.0,
+      "chunk": 2
+    },
+    {
+      "subject": "kanun",
+      "predicate": "references",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=39080&mevzuattur=7&mevzuattert=p",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "kanun",
+      "predicate": "references",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=23412&mevzuattur=9&mevzuattert=p",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "kanun",
+      "predicate": "references",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=39081&mevzuattur=9&mevzuattert=p",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "kanun",
+      "predicate": "references",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=12073&mevzuattur=9&mevzuattert=p",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "kanun",
+      "predicate": "references",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=34781&mevzuattur=7&mevzuattert=p",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "kanun",
+      "predicate": "references",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=38566&mevzuattur=9&mevzuattert=p",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "kanun",
+      "predicate": "references",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=18420&mevzuattur=7&mevzuattert=p",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "kanun",
+      "predicate": "regulates",
+      "object": "terörist finansmanı önleme tedbirleri",
+      "subject_type": "Document",
+      "object_type": "Process",
+      "relationship_category": "Associative",
+      "confidence": 1.0,
+      "chunk": 1
+    },
+    {
+      "subject": "kanun",
+      "predicate": "references",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=38353&mevzuattur=7&mevzuattert=p",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "kanun",
+      "predicate": "regulates",
+      "object": "ile ilke",
+      "subject_type": "Document",
+      "object_type": "Process",
+      "relationship_category": "Associative",
+      "confidence": 1.0,
+      "chunk": 1
+    },
+    {
+      "subject": "kanun",
+      "predicate": "references",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=38569&mevzuattur=7&mevzuattert=p",
+      "subject_type": "Document",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "kanun",
+      "predicate": "regulates",
+      "object": "mha slahlar",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 1.0,
+      "chunk": 2
+    },
+    {
+      "subject": "kanun",
+      "predicate": "regulates",
+      "object": "taksaat s=lahları",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 1.0,
+      "chunk": 2
+    },
+    {
+      "subject": "kanun",
+      "predicate": "regulates",
+      "object": "sektörel i̇yileştirmeler uygulamalar rehberi",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 1.0,
+      "chunk": 2
+    },
+    {
+      "subject": "kanun",
+      "predicate": "regulates",
+      "object": "tödeb i̇lke kararlari",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 1.0,
+      "chunk": 2
+    },
+    {
+      "subject": "talimatlar",
+      "predicate": "regulates",
+      "object": "taksaat s=lahları",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 1.0,
+      "chunk": 2
+    },
+    {
+      "subject": "tödeb ilke kararları",
+      "predicate": "regulates",
+      "object": "ile ilke",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 1.0,
+      "chunk": 2
+    },
+    {
+      "subject": "kanun",
+      "predicate": "contains",
+      "object": "talimatlar",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.9500000000000001,
+      "chunk": 3
+    },
+    {
+      "subject": "talimatlar",
+      "predicate": "defined as",
+      "object": "ödeme talimatları ve tedbirler",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Descriptive",
+      "confidence": 0.9,
+      "chunk": 3
+    },
+    {
+      "subject": "ödeme talimatları ve tedbirler",
+      "predicate": "related to",
+      "object": "taksaat s=lahları",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.7000000000000001,
+      "chunk": 3
+    },
+    {
+      "subject": "ödeme talimatları ve tedbirler",
+      "predicate": "related to",
+      "object": "ile ilke",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.65,
+      "chunk": 3
+    },
+    {
+      "subject": "ödeme talimatları ve tedbirler",
+      "predicate": "related to",
+      "object": "tödeb ilke kararları",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.75,
+      "chunk": 3
+    },
+    {
+      "subject": "tödeb i̇lke kararlari",
+      "predicate": "regulates",
+      "object": "ile ilke",
+      "inferred": true
+    },
+    {
+      "subject": "ödeme talimatları ve tedbirler",
+      "predicate": "contains",
+      "object": "talimatlar",
+      "inferred": true
+    },
+    {
+      "subject": "tödeb i̇lke kararlari",
+      "predicate": "related to",
+      "object": "ödeme talimatları ve tedbirler",
+      "inferred": true
+    },
+    {
+      "subject": "kanun",
+      "predicate": "regulates via ödeme",
+      "object": "tödeb ilke kararları",
+      "inferred": true
+    },
+    {
+      "subject": "talimatlar",
+      "predicate": "defined as via",
+      "object": "tödeb ilke kararları",
+      "inferred": true
+    },
+    {
+      "subject": "talimatlar",
+      "predicate": "defined as via",
+      "object": "ile ilke",
+      "inferred": true
+    }
+  ]
+}

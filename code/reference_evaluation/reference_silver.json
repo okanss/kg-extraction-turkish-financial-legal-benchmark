@@ -1,0 +1,1200 @@
+{
+  "schema": "kg-silver-reference-v1",
+  "status": "rule_derived_silver_reference_NOT_expert_gold",
+  "source_sha256": "f1f75a0f16831c7112c16d327fa075b227bef85569b001ad80568c9d004f0516",
+  "scope": "List headings, laws, listed documents, document types, explicit article references and document-URL pairings stated by the layout of the source. No legal-force, transitive or outside-knowledge facts.",
+  "normalisation": "Names: '=' and '(' read as 'i' (OCR), whitespace collapsed. URLs: wrapped lines joined, otherwise verbatim.",
+  "entities": [
+    {
+      "name": "ÖK/EPK -İLGİLİ MEVZUAT KAYNAKLARI",
+      "kind": "title",
+      "line": 1,
+      "raw": "ÖK/EPK -İLGİLİ MEVZUAT KAYNAKLARI"
+    },
+    {
+      "name": "I- KANUN İLE YÖNETMELİK VE TEBLİĞLER",
+      "kind": "section",
+      "line": 2,
+      "raw": "I- KANUN İLE YÖNETMELİK VE TEBLİĞLER"
+    },
+    {
+      "name": "6493 sayılı Kanun",
+      "kind": "law",
+      "line": 3,
+      "raw": "a. 6493 sayılı Kanun"
+    },
+    {
+      "name": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6493&MevzuatTur=1&MevzuatTert=p=5",
+      "kind": "url",
+      "line": 4,
+      "raw": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6493&MevzuatTur=1&MevzuatTert=p=5"
+    },
+    {
+      "name": "Hizmetler Yönetmeliği",
+      "kind": "document",
+      "line": 7,
+      "raw": "H=zmetler Yönetmel=ğ="
+    },
+    {
+      "name": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39080&MevzuatTur=7&MevzuatTert=p=5",
+      "kind": "url",
+      "line": 8,
+      "raw": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39080&MevzuatTur=7&MevzuatTert=p=5"
+    },
+    {
+      "name": "TR Karekod Yönetmeliği",
+      "kind": "document",
+      "line": 10,
+      "raw": "TR Karekod Yönetmel=ğ="
+    },
+    {
+      "name": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34781&MevzuatTur=7&MevzuatTert=p=5",
+      "kind": "url",
+      "line": 11,
+      "raw": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34781&MevzuatTur=7&MevzuatTert=p=5"
+    },
+    {
+      "name": "Kripto kullanılmaması yönetmeliği",
+      "kind": "document",
+      "line": 13,
+      "raw": "Kr=pto kullanılmaması yönetmel=ğ="
+    },
+    {
+      "name": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38569&MevzuatTur=7&MevzuatTert=p=5",
+      "kind": "url",
+      "line": 14,
+      "raw": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38569&MevzuatTur=7&MevzuatTert=p=5"
+    },
+    {
+      "name": "Veri Paylaşım Servisleri Tebliği",
+      "kind": "document",
+      "line": 17,
+      "raw": "Ver= Paylaşım Serv=sler= Tebl=ğ="
+    },
+    {
+      "name": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39081&MevzuatTur=9&MevzuatTert=p=5",
+      "kind": "url",
+      "line": 18,
+      "raw": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39081&MevzuatTur=9&MevzuatTert=p=5"
+    },
+    {
+      "name": "91 sayılı Gider Vergileri Genel Tebliği",
+      "kind": "document",
+      "line": 20,
+      "raw": "91 sayılı G=der Verg=ler= Genel Tebl=ğ="
+    },
+    {
+      "name": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=23412&MevzuatTur=9&MevzuatTert=p=5",
+      "kind": "url",
+      "line": 21,
+      "raw": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=23412&MevzuatTur=9&MevzuatTert=p=5"
+    },
+    {
+      "name": "5549 sayılı Kanun",
+      "kind": "law",
+      "line": 23,
+      "raw": "b. 5549 sayılı Kanun"
+    },
+    {
+      "name": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5549&MevzuatTur=1&MevzuatTert=p=5",
+      "kind": "url",
+      "line": 24,
+      "raw": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5549&MevzuatTur=1&MevzuatTert=p=5"
+    },
+    {
+      "name": "Tedbirler Yönetmeliği",
+      "kind": "document",
+      "line": 26,
+      "raw": "Tedb=rler Yönetmel=ğ="
+    },
+    {
+      "name": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=200713012&MevzuatTur=21&MevzuatTert=p=5",
+      "kind": "url",
+      "line": 27,
+      "raw": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=200713012&MevzuatTur=21&MevzuatTert=p=5"
+    },
+    {
+      "name": "MASAK 5 No.lu Tebliğ",
+      "kind": "document",
+      "line": 29,
+      "raw": "MASAK 5 No.lu Tebl=ğ"
+    },
+    {
+      "name": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=12073&MevzuatTur=9&MevzuatTert=p=5",
+      "kind": "url",
+      "line": 30,
+      "raw": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=12073&MevzuatTur=9&MevzuatTert=p=5"
+    },
+    {
+      "name": "MASAK Genel Tebliği No.7",
+      "kind": "document",
+      "line": 33,
+      "raw": "MASAK Genel Tebl=ğ= No.7"
+    },
+    {
+      "name": "https://masak.hmb.gov.tr/masak-genel-tebl=g=-s=ra-no-7-2/",
+      "kind": "url",
+      "line": 34,
+      "raw": "https://masak.hmb.gov.tr/masak-genel-tebl=g=-s=ra-no-7-2/"
+    },
+    {
+      "name": "MASAK Genel Tebliği No.19",
+      "kind": "document",
+      "line": 35,
+      "raw": "MASAK Genel Tebl=ğ= No.19"
+    },
+    {
+      "name": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38566&MevzuatTur=9&MevzuatTert=p=5",
+      "kind": "url",
+      "line": 36,
+      "raw": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38566&MevzuatTur=9&MevzuatTert=p=5"
+    },
+    {
+      "name": "6415 sayılı Kanun",
+      "kind": "law",
+      "line": 38,
+      "raw": "c. 6415 sayılı Kanun"
+    },
+    {
+      "name": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6415&MevzuatTur=1&MevzuatTert=p=5",
+      "kind": "url",
+      "line": 39,
+      "raw": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6415&MevzuatTur=1&MevzuatTert=p=5"
+    },
+    {
+      "name": "Terörün finansmanının önlenmesi yönetmeliği",
+      "kind": "document",
+      "line": 41,
+      "raw": "Terörün f=nansmanının önlenmes= yönetmel=ğ="
+    },
+    {
+      "name": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=18420&MevzuatTur=7&MevzuatTert=p=5",
+      "kind": "url",
+      "line": 42,
+      "raw": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=18420&MevzuatTur=7&MevzuatTert=p=5"
+    },
+    {
+      "name": "7262 sayılı Kanun",
+      "kind": "law",
+      "line": 44,
+      "raw": "d. 7262 sayılı Kanun"
+    },
+    {
+      "name": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7262&MevzuatTur=1&MevzuatTert=p=5",
+      "kind": "url",
+      "line": 45,
+      "raw": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7262&MevzuatTur=1&MevzuatTert=p=5"
+    },
+    {
+      "name": "Kitle imha silahları yönetmeliği",
+      "kind": "document",
+      "line": 47,
+      "raw": "K=tle =mha s=lahları yönetmel=ğ="
+    },
+    {
+      "name": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38353&MevzuatTur=7&MevzuatTert=p=5",
+      "kind": "url",
+      "line": 48,
+      "raw": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38353&MevzuatTur=7&MevzuatTert=p=5"
+    },
+    {
+      "name": "5464 sayılı Kanun",
+      "kind": "law",
+      "line": 50,
+      "raw": "e. 5464 sayılı Kanun"
+    },
+    {
+      "name": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5464&MevzuatTur=1&MevzuatTert=p=5",
+      "kind": "url",
+      "line": 51,
+      "raw": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5464&MevzuatTur=1&MevzuatTert=p=5"
+    },
+    {
+      "name": "Banka ve Kredi Kartları Yönetmeliği",
+      "kind": "document",
+      "line": 53,
+      "raw": "Banka ve Kred= Kartları Yönetmel=ğ="
+    },
+    {
+      "name": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=11180&MevzuatTur=7&MevzuatTert=p=5",
+      "kind": "url",
+      "line": 54,
+      "raw": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=11180&MevzuatTur=7&MevzuatTert=p=5"
+    },
+    {
+      "name": "Kredi Kartları Taksit Sınırları ve Yasakları",
+      "kind": "document",
+      "line": 56,
+      "raw": "Kred= Kartları Taks=t Sınırları ve Yasakları"
+    },
+    {
+      "name": "https://www.bddk.org.tr/Mevzuat/DokumanGet=r/16",
+      "kind": "url",
+      "line": 57,
+      "raw": "https://www.bddk.org.tr/Mevzuat/DokumanGet=r/16"
+    },
+    {
+      "name": "5490 sayılı Kanun",
+      "kind": "law",
+      "line": 58,
+      "raw": "f. 5490 sayılı Kanun"
+    },
+    {
+      "name": "Kimlik paylaşımı sisteminin kullanılması madde 45",
+      "kind": "document",
+      "line": 59,
+      "raw": "K=ml=k paylaşımı s=stem=n=n kullanılması madde 45"
+    },
+    {
+      "name": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5490&MevzuatTur=1&MevzuatTert=p=5",
+      "kind": "url",
+      "line": 60,
+      "raw": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5490&MevzuatTur=1&MevzuatTert=p=5"
+    },
+    {
+      "name": "6563 sayılı Kanun",
+      "kind": "law",
+      "line": 63,
+      "raw": "g. 6563 sayılı Kanun"
+    },
+    {
+      "name": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6563&MevzuatTur=1&MevzuatTert=p=5",
+      "kind": "url",
+      "line": 64,
+      "raw": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6563&MevzuatTur=1&MevzuatTert=p=5"
+    },
+    {
+      "name": "Yönetmelik - Ödeme hizmeti madde 25",
+      "kind": "document",
+      "line": 66,
+      "raw": "Yönetmel=k - Ödeme h=zmet= madde 25"
+    },
+    {
+      "name": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39927&MevzuatTur=7&MevzuatTert=p=5",
+      "kind": "url",
+      "line": 67,
+      "raw": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39927&MevzuatTur=7&MevzuatTert=p=5"
+    },
+    {
+      "name": "6698 sayılı Kanun",
+      "kind": "law",
+      "line": 69,
+      "raw": "h. 6698 sayılı Kanun"
+    },
+    {
+      "name": "https://mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTert=p=5",
+      "kind": "url",
+      "line": 70,
+      "raw": "https://mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTert=p=5"
+    },
+    {
+      "name": "Sektörel İyi Uygulamalar Rehberi",
+      "kind": "document",
+      "line": 71,
+      "raw": "Sektörel İy= Uygulamalar Rehber="
+    },
+    {
+      "name": "https://todeb.org.tr/source/Mevzuat/kvkk_rehber=_2025.pdf",
+      "kind": "url",
+      "line": 72,
+      "raw": "https://todeb.org.tr/source/Mevzuat/kvkk_rehber=_2025.pdf"
+    },
+    {
+      "name": "6502 sayılı Kanun",
+      "kind": "law",
+      "line": 73,
+      "raw": "<. 6502 sayılı Kanun"
+    },
+    {
+      "name": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTert=p=5",
+      "kind": "url",
+      "line": 74,
+      "raw": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTert=p=5"
+    },
+    {
+      "name": "II- TCMB TALİMATLARI",
+      "kind": "section",
+      "line": 76,
+      "raw": "II- TCMB TALİMATLARI"
+    },
+    {
+      "name": "FAST TR Karekod İşyeri Ödemeleri Hk.",
+      "kind": "document",
+      "line": 77,
+      "raw": "FAST TR Karekod İşyer= Ödemeler= Hk."
+    },
+    {
+      "name": "III- TÖDEB İLKE KARARLARI",
+      "kind": "section",
+      "line": 78,
+      "raw": "III- TÖDEB İLKE KARARLARI"
+    },
+    {
+      "name": "Fatura_Odenmesi_Islemlerinde_Kullanilmamasina_Iliskin_Ilke_Karari.pdf",
+      "kind": "document",
+      "line": 79,
+      "raw": "Fatura_Odenmes=_Islemler=nde_Kullan=lmamas=na_Il=sk=n_Ilke_Karar= .pdf"
+    }
+  ],
+  "facts": [
+    {
+      "id": "G001",
+      "subject": "ÖK/EPK -İLGİLİ MEVZUAT KAYNAKLARI",
+      "predicate": "contains",
+      "object": "I- KANUN İLE YÖNETMELİK VE TEBLİĞLER",
+      "lines": [
+        1,
+        2
+      ],
+      "rule": "R1 title contains each section heading"
+    },
+    {
+      "id": "G002",
+      "subject": "I- KANUN İLE YÖNETMELİK VE TEBLİĞLER",
+      "predicate": "contains",
+      "object": "6493 sayılı Kanun",
+      "lines": [
+        2,
+        3
+      ],
+      "rule": "R2 section lists each law printed under it"
+    },
+    {
+      "id": "G003",
+      "subject": "6493 sayılı Kanun",
+      "predicate": "has_type",
+      "object": "Kanun",
+      "lines": [
+        3
+      ],
+      "rule": "R3 type word in the name"
+    },
+    {
+      "id": "G004",
+      "subject": "6493 sayılı Kanun",
+      "predicate": "has_url",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6493&MevzuatTur=1&MevzuatTert=p=5",
+      "lines": [
+        3,
+        4,
+        5
+      ],
+      "rule": "R7 URL printed directly under the item (law-number URLs belong to the law)"
+    },
+    {
+      "id": "G005",
+      "subject": "6493 sayılı Kanun",
+      "predicate": "lists",
+      "object": "Hizmetler Yönetmeliği",
+      "lines": [
+        3,
+        7
+      ],
+      "rule": "R4 a law (or, outside a law block, a section) lists each document printed under it"
+    },
+    {
+      "id": "G006",
+      "subject": "Hizmetler Yönetmeliği",
+      "predicate": "has_type",
+      "object": "Yönetmelik",
+      "lines": [
+        6,
+        7
+      ],
+      "rule": "R5 type word in the name, else the type sub-heading the document is printed under"
+    },
+    {
+      "id": "G007",
+      "subject": "Hizmetler Yönetmeliği",
+      "predicate": "has_url",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39080&MevzuatTur=7&MevzuatTert=p=5",
+      "lines": [
+        7,
+        8,
+        9
+      ],
+      "rule": "R7 URL printed directly under the item (law-number URLs belong to the law)"
+    },
+    {
+      "id": "G008",
+      "subject": "6493 sayılı Kanun",
+      "predicate": "lists",
+      "object": "TR Karekod Yönetmeliği",
+      "lines": [
+        3,
+        10
+      ],
+      "rule": "R4 a law (or, outside a law block, a section) lists each document printed under it"
+    },
+    {
+      "id": "G009",
+      "subject": "TR Karekod Yönetmeliği",
+      "predicate": "has_type",
+      "object": "Yönetmelik",
+      "lines": [
+        6,
+        10
+      ],
+      "rule": "R5 type word in the name, else the type sub-heading the document is printed under"
+    },
+    {
+      "id": "G010",
+      "subject": "TR Karekod Yönetmeliği",
+      "predicate": "has_url",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34781&MevzuatTur=7&MevzuatTert=p=5",
+      "lines": [
+        10,
+        11,
+        12
+      ],
+      "rule": "R7 URL printed directly under the item (law-number URLs belong to the law)"
+    },
+    {
+      "id": "G011",
+      "subject": "6493 sayılı Kanun",
+      "predicate": "lists",
+      "object": "Kripto kullanılmaması yönetmeliği",
+      "lines": [
+        3,
+        13
+      ],
+      "rule": "R4 a law (or, outside a law block, a section) lists each document printed under it"
+    },
+    {
+      "id": "G012",
+      "subject": "Kripto kullanılmaması yönetmeliği",
+      "predicate": "has_type",
+      "object": "Yönetmelik",
+      "lines": [
+        6,
+        13
+      ],
+      "rule": "R5 type word in the name, else the type sub-heading the document is printed under"
+    },
+    {
+      "id": "G013",
+      "subject": "Kripto kullanılmaması yönetmeliği",
+      "predicate": "has_url",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38569&MevzuatTur=7&MevzuatTert=p=5",
+      "lines": [
+        13,
+        14,
+        15
+      ],
+      "rule": "R7 URL printed directly under the item (law-number URLs belong to the law)"
+    },
+    {
+      "id": "G014",
+      "subject": "6493 sayılı Kanun",
+      "predicate": "lists",
+      "object": "Veri Paylaşım Servisleri Tebliği",
+      "lines": [
+        3,
+        17
+      ],
+      "rule": "R4 a law (or, outside a law block, a section) lists each document printed under it"
+    },
+    {
+      "id": "G015",
+      "subject": "Veri Paylaşım Servisleri Tebliği",
+      "predicate": "has_type",
+      "object": "Tebliğ",
+      "lines": [
+        16,
+        17
+      ],
+      "rule": "R5 type word in the name, else the type sub-heading the document is printed under"
+    },
+    {
+      "id": "G016",
+      "subject": "Veri Paylaşım Servisleri Tebliği",
+      "predicate": "has_url",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39081&MevzuatTur=9&MevzuatTert=p=5",
+      "lines": [
+        17,
+        18,
+        19
+      ],
+      "rule": "R7 URL printed directly under the item (law-number URLs belong to the law)"
+    },
+    {
+      "id": "G017",
+      "subject": "6493 sayılı Kanun",
+      "predicate": "lists",
+      "object": "91 sayılı Gider Vergileri Genel Tebliği",
+      "lines": [
+        3,
+        20
+      ],
+      "rule": "R4 a law (or, outside a law block, a section) lists each document printed under it"
+    },
+    {
+      "id": "G018",
+      "subject": "91 sayılı Gider Vergileri Genel Tebliği",
+      "predicate": "has_type",
+      "object": "Tebliğ",
+      "lines": [
+        16,
+        20
+      ],
+      "rule": "R5 type word in the name, else the type sub-heading the document is printed under"
+    },
+    {
+      "id": "G019",
+      "subject": "91 sayılı Gider Vergileri Genel Tebliği",
+      "predicate": "has_url",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=23412&MevzuatTur=9&MevzuatTert=p=5",
+      "lines": [
+        20,
+        21,
+        22
+      ],
+      "rule": "R7 URL printed directly under the item (law-number URLs belong to the law)"
+    },
+    {
+      "id": "G020",
+      "subject": "I- KANUN İLE YÖNETMELİK VE TEBLİĞLER",
+      "predicate": "contains",
+      "object": "5549 sayılı Kanun",
+      "lines": [
+        2,
+        23
+      ],
+      "rule": "R2 section lists each law printed under it"
+    },
+    {
+      "id": "G021",
+      "subject": "5549 sayılı Kanun",
+      "predicate": "has_type",
+      "object": "Kanun",
+      "lines": [
+        23
+      ],
+      "rule": "R3 type word in the name"
+    },
+    {
+      "id": "G022",
+      "subject": "5549 sayılı Kanun",
+      "predicate": "has_url",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5549&MevzuatTur=1&MevzuatTert=p=5",
+      "lines": [
+        23,
+        24,
+        25
+      ],
+      "rule": "R7 URL printed directly under the item (law-number URLs belong to the law)"
+    },
+    {
+      "id": "G023",
+      "subject": "5549 sayılı Kanun",
+      "predicate": "lists",
+      "object": "Tedbirler Yönetmeliği",
+      "lines": [
+        23,
+        26
+      ],
+      "rule": "R4 a law (or, outside a law block, a section) lists each document printed under it"
+    },
+    {
+      "id": "G024",
+      "subject": "Tedbirler Yönetmeliği",
+      "predicate": "has_type",
+      "object": "Yönetmelik",
+      "lines": [
+        26
+      ],
+      "rule": "R5 type word in the name, else the type sub-heading the document is printed under"
+    },
+    {
+      "id": "G025",
+      "subject": "Tedbirler Yönetmeliği",
+      "predicate": "has_url",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=200713012&MevzuatTur=21&MevzuatTert=p=5",
+      "lines": [
+        26,
+        27,
+        28
+      ],
+      "rule": "R7 URL printed directly under the item (law-number URLs belong to the law)"
+    },
+    {
+      "id": "G026",
+      "subject": "5549 sayılı Kanun",
+      "predicate": "lists",
+      "object": "MASAK 5 No.lu Tebliğ",
+      "lines": [
+        23,
+        29
+      ],
+      "rule": "R4 a law (or, outside a law block, a section) lists each document printed under it"
+    },
+    {
+      "id": "G027",
+      "subject": "MASAK 5 No.lu Tebliğ",
+      "predicate": "has_type",
+      "object": "Tebliğ",
+      "lines": [
+        29
+      ],
+      "rule": "R5 type word in the name, else the type sub-heading the document is printed under"
+    },
+    {
+      "id": "G028",
+      "subject": "MASAK 5 No.lu Tebliğ",
+      "predicate": "has_url",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=12073&MevzuatTur=9&MevzuatTert=p=5",
+      "lines": [
+        29,
+        30,
+        31
+      ],
+      "rule": "R7 URL printed directly under the item (law-number URLs belong to the law)"
+    },
+    {
+      "id": "G029",
+      "subject": "5549 sayılı Kanun",
+      "predicate": "lists",
+      "object": "MASAK Genel Tebliği No.7",
+      "lines": [
+        23,
+        33
+      ],
+      "rule": "R4 a law (or, outside a law block, a section) lists each document printed under it"
+    },
+    {
+      "id": "G030",
+      "subject": "MASAK Genel Tebliği No.7",
+      "predicate": "has_type",
+      "object": "Tebliğ",
+      "lines": [
+        33
+      ],
+      "rule": "R5 type word in the name, else the type sub-heading the document is printed under"
+    },
+    {
+      "id": "G031",
+      "subject": "MASAK Genel Tebliği No.7",
+      "predicate": "has_url",
+      "object": "https://masak.hmb.gov.tr/masak-genel-tebl=g=-s=ra-no-7-2/",
+      "lines": [
+        33,
+        34
+      ],
+      "rule": "R7 URL printed directly under the item (law-number URLs belong to the law)"
+    },
+    {
+      "id": "G032",
+      "subject": "5549 sayılı Kanun",
+      "predicate": "lists",
+      "object": "MASAK Genel Tebliği No.19",
+      "lines": [
+        23,
+        35
+      ],
+      "rule": "R4 a law (or, outside a law block, a section) lists each document printed under it"
+    },
+    {
+      "id": "G033",
+      "subject": "MASAK Genel Tebliği No.19",
+      "predicate": "has_type",
+      "object": "Tebliğ",
+      "lines": [
+        35
+      ],
+      "rule": "R5 type word in the name, else the type sub-heading the document is printed under"
+    },
+    {
+      "id": "G034",
+      "subject": "MASAK Genel Tebliği No.19",
+      "predicate": "has_url",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38566&MevzuatTur=9&MevzuatTert=p=5",
+      "lines": [
+        35,
+        36,
+        37
+      ],
+      "rule": "R7 URL printed directly under the item (law-number URLs belong to the law)"
+    },
+    {
+      "id": "G035",
+      "subject": "I- KANUN İLE YÖNETMELİK VE TEBLİĞLER",
+      "predicate": "contains",
+      "object": "6415 sayılı Kanun",
+      "lines": [
+        2,
+        38
+      ],
+      "rule": "R2 section lists each law printed under it"
+    },
+    {
+      "id": "G036",
+      "subject": "6415 sayılı Kanun",
+      "predicate": "has_type",
+      "object": "Kanun",
+      "lines": [
+        38
+      ],
+      "rule": "R3 type word in the name"
+    },
+    {
+      "id": "G037",
+      "subject": "6415 sayılı Kanun",
+      "predicate": "has_url",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6415&MevzuatTur=1&MevzuatTert=p=5",
+      "lines": [
+        38,
+        39,
+        40
+      ],
+      "rule": "R7 URL printed directly under the item (law-number URLs belong to the law)"
+    },
+    {
+      "id": "G038",
+      "subject": "6415 sayılı Kanun",
+      "predicate": "lists",
+      "object": "Terörün finansmanının önlenmesi yönetmeliği",
+      "lines": [
+        38,
+        41
+      ],
+      "rule": "R4 a law (or, outside a law block, a section) lists each document printed under it"
+    },
+    {
+      "id": "G039",
+      "subject": "Terörün finansmanının önlenmesi yönetmeliği",
+      "predicate": "has_type",
+      "object": "Yönetmelik",
+      "lines": [
+        41
+      ],
+      "rule": "R5 type word in the name, else the type sub-heading the document is printed under"
+    },
+    {
+      "id": "G040",
+      "subject": "Terörün finansmanının önlenmesi yönetmeliği",
+      "predicate": "has_url",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=18420&MevzuatTur=7&MevzuatTert=p=5",
+      "lines": [
+        41,
+        42,
+        43
+      ],
+      "rule": "R7 URL printed directly under the item (law-number URLs belong to the law)"
+    },
+    {
+      "id": "G041",
+      "subject": "I- KANUN İLE YÖNETMELİK VE TEBLİĞLER",
+      "predicate": "contains",
+      "object": "7262 sayılı Kanun",
+      "lines": [
+        2,
+        44
+      ],
+      "rule": "R2 section lists each law printed under it"
+    },
+    {
+      "id": "G042",
+      "subject": "7262 sayılı Kanun",
+      "predicate": "has_type",
+      "object": "Kanun",
+      "lines": [
+        44
+      ],
+      "rule": "R3 type word in the name"
+    },
+    {
+      "id": "G043",
+      "subject": "7262 sayılı Kanun",
+      "predicate": "has_url",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7262&MevzuatTur=1&MevzuatTert=p=5",
+      "lines": [
+        44,
+        45,
+        46
+      ],
+      "rule": "R7 URL printed directly under the item (law-number URLs belong to the law)"
+    },
+    {
+      "id": "G044",
+      "subject": "7262 sayılı Kanun",
+      "predicate": "lists",
+      "object": "Kitle imha silahları yönetmeliği",
+      "lines": [
+        44,
+        47
+      ],
+      "rule": "R4 a law (or, outside a law block, a section) lists each document printed under it"
+    },
+    {
+      "id": "G045",
+      "subject": "Kitle imha silahları yönetmeliği",
+      "predicate": "has_type",
+      "object": "Yönetmelik",
+      "lines": [
+        47
+      ],
+      "rule": "R5 type word in the name, else the type sub-heading the document is printed under"
+    },
+    {
+      "id": "G046",
+      "subject": "Kitle imha silahları yönetmeliği",
+      "predicate": "has_url",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38353&MevzuatTur=7&MevzuatTert=p=5",
+      "lines": [
+        47,
+        48,
+        49
+      ],
+      "rule": "R7 URL printed directly under the item (law-number URLs belong to the law)"
+    },
+    {
+      "id": "G047",
+      "subject": "I- KANUN İLE YÖNETMELİK VE TEBLİĞLER",
+      "predicate": "contains",
+      "object": "5464 sayılı Kanun",
+      "lines": [
+        2,
+        50
+      ],
+      "rule": "R2 section lists each law printed under it"
+    },
+    {
+      "id": "G048",
+      "subject": "5464 sayılı Kanun",
+      "predicate": "has_type",
+      "object": "Kanun",
+      "lines": [
+        50
+      ],
+      "rule": "R3 type word in the name"
+    },
+    {
+      "id": "G049",
+      "subject": "5464 sayılı Kanun",
+      "predicate": "has_url",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5464&MevzuatTur=1&MevzuatTert=p=5",
+      "lines": [
+        50,
+        51,
+        52
+      ],
+      "rule": "R7 URL printed directly under the item (law-number URLs belong to the law)"
+    },
+    {
+      "id": "G050",
+      "subject": "5464 sayılı Kanun",
+      "predicate": "lists",
+      "object": "Banka ve Kredi Kartları Yönetmeliği",
+      "lines": [
+        50,
+        53
+      ],
+      "rule": "R4 a law (or, outside a law block, a section) lists each document printed under it"
+    },
+    {
+      "id": "G051",
+      "subject": "Banka ve Kredi Kartları Yönetmeliği",
+      "predicate": "has_type",
+      "object": "Yönetmelik",
+      "lines": [
+        53
+      ],
+      "rule": "R5 type word in the name, else the type sub-heading the document is printed under"
+    },
+    {
+      "id": "G052",
+      "subject": "Banka ve Kredi Kartları Yönetmeliği",
+      "predicate": "has_url",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=11180&MevzuatTur=7&MevzuatTert=p=5",
+      "lines": [
+        53,
+        54,
+        55
+      ],
+      "rule": "R7 URL printed directly under the item (law-number URLs belong to the law)"
+    },
+    {
+      "id": "G053",
+      "subject": "5464 sayılı Kanun",
+      "predicate": "lists",
+      "object": "Kredi Kartları Taksit Sınırları ve Yasakları",
+      "lines": [
+        50,
+        56
+      ],
+      "rule": "R4 a law (or, outside a law block, a section) lists each document printed under it"
+    },
+    {
+      "id": "G054",
+      "subject": "Kredi Kartları Taksit Sınırları ve Yasakları",
+      "predicate": "has_url",
+      "object": "https://www.bddk.org.tr/Mevzuat/DokumanGet=r/16",
+      "lines": [
+        56,
+        57
+      ],
+      "rule": "R7 URL printed directly under the item (law-number URLs belong to the law)"
+    },
+    {
+      "id": "G055",
+      "subject": "I- KANUN İLE YÖNETMELİK VE TEBLİĞLER",
+      "predicate": "contains",
+      "object": "5490 sayılı Kanun",
+      "lines": [
+        2,
+        58
+      ],
+      "rule": "R2 section lists each law printed under it"
+    },
+    {
+      "id": "G056",
+      "subject": "5490 sayılı Kanun",
+      "predicate": "has_type",
+      "object": "Kanun",
+      "lines": [
+        58
+      ],
+      "rule": "R3 type word in the name"
+    },
+    {
+      "id": "G057",
+      "subject": "5490 sayılı Kanun",
+      "predicate": "lists",
+      "object": "Kimlik paylaşımı sisteminin kullanılması madde 45",
+      "lines": [
+        58,
+        59
+      ],
+      "rule": "R4 a law (or, outside a law block, a section) lists each document printed under it"
+    },
+    {
+      "id": "G058",
+      "subject": "Kimlik paylaşımı sisteminin kullanılması madde 45",
+      "predicate": "refers_to_article",
+      "object": "madde 45",
+      "lines": [
+        59
+      ],
+      "rule": "R6 explicit article reference in the item"
+    },
+    {
+      "id": "G059",
+      "subject": "5490 sayılı Kanun",
+      "predicate": "has_url",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5490&MevzuatTur=1&MevzuatTert=p=5",
+      "lines": [
+        58,
+        60,
+        61
+      ],
+      "rule": "R7 URL printed directly under the item (law-number URLs belong to the law)"
+    },
+    {
+      "id": "G060",
+      "subject": "I- KANUN İLE YÖNETMELİK VE TEBLİĞLER",
+      "predicate": "contains",
+      "object": "6563 sayılı Kanun",
+      "lines": [
+        2,
+        63
+      ],
+      "rule": "R2 section lists each law printed under it"
+    },
+    {
+      "id": "G061",
+      "subject": "6563 sayılı Kanun",
+      "predicate": "has_type",
+      "object": "Kanun",
+      "lines": [
+        63
+      ],
+      "rule": "R3 type word in the name"
+    },
+    {
+      "id": "G062",
+      "subject": "6563 sayılı Kanun",
+      "predicate": "has_url",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6563&MevzuatTur=1&MevzuatTert=p=5",
+      "lines": [
+        63,
+        64,
+        65
+      ],
+      "rule": "R7 URL printed directly under the item (law-number URLs belong to the law)"
+    },
+    {
+      "id": "G063",
+      "subject": "6563 sayılı Kanun",
+      "predicate": "lists",
+      "object": "Yönetmelik - Ödeme hizmeti madde 25",
+      "lines": [
+        63,
+        66
+      ],
+      "rule": "R4 a law (or, outside a law block, a section) lists each document printed under it"
+    },
+    {
+      "id": "G064",
+      "subject": "Yönetmelik - Ödeme hizmeti madde 25",
+      "predicate": "has_type",
+      "object": "Yönetmelik",
+      "lines": [
+        66
+      ],
+      "rule": "R5 type word in the name, else the type sub-heading the document is printed under"
+    },
+    {
+      "id": "G065",
+      "subject": "Yönetmelik - Ödeme hizmeti madde 25",
+      "predicate": "refers_to_article",
+      "object": "madde 25",
+      "lines": [
+        66
+      ],
+      "rule": "R6 explicit article reference in the item"
+    },
+    {
+      "id": "G066",
+      "subject": "Yönetmelik - Ödeme hizmeti madde 25",
+      "predicate": "has_url",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39927&MevzuatTur=7&MevzuatTert=p=5",
+      "lines": [
+        66,
+        67,
+        68
+      ],
+      "rule": "R7 URL printed directly under the item (law-number URLs belong to the law)"
+    },
+    {
+      "id": "G067",
+      "subject": "I- KANUN İLE YÖNETMELİK VE TEBLİĞLER",
+      "predicate": "contains",
+      "object": "6698 sayılı Kanun",
+      "lines": [
+        2,
+        69
+      ],
+      "rule": "R2 section lists each law printed under it"
+    },
+    {
+      "id": "G068",
+      "subject": "6698 sayılı Kanun",
+      "predicate": "has_type",
+      "object": "Kanun",
+      "lines": [
+        69
+      ],
+      "rule": "R3 type word in the name"
+    },
+    {
+      "id": "G069",
+      "subject": "6698 sayılı Kanun",
+      "predicate": "has_url",
+      "object": "https://mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTert=p=5",
+      "lines": [
+        69,
+        70
+      ],
+      "rule": "R7 URL printed directly under the item (law-number URLs belong to the law)"
+    },
+    {
+      "id": "G070",
+      "subject": "6698 sayılı Kanun",
+      "predicate": "lists",
+      "object": "Sektörel İyi Uygulamalar Rehberi",
+      "lines": [
+        69,
+        71
+      ],
+      "rule": "R4 a law (or, outside a law block, a section) lists each document printed under it"
+    },
+    {
+      "id": "G071",
+      "subject": "Sektörel İyi Uygulamalar Rehberi",
+      "predicate": "has_url",
+      "object": "https://todeb.org.tr/source/Mevzuat/kvkk_rehber=_2025.pdf",
+      "lines": [
+        71,
+        72
+      ],
+      "rule": "R7 URL printed directly under the item (law-number URLs belong to the law)"
+    },
+    {
+      "id": "G072",
+      "subject": "I- KANUN İLE YÖNETMELİK VE TEBLİĞLER",
+      "predicate": "contains",
+      "object": "6502 sayılı Kanun",
+      "lines": [
+        2,
+        73
+      ],
+      "rule": "R2 section lists each law printed under it"
+    },
+    {
+      "id": "G073",
+      "subject": "6502 sayılı Kanun",
+      "predicate": "has_type",
+      "object": "Kanun",
+      "lines": [
+        73
+      ],
+      "rule": "R3 type word in the name"
+    },
+    {
+      "id": "G074",
+      "subject": "6502 sayılı Kanun",
+      "predicate": "has_url",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTert=p=5",
+      "lines": [
+        73,
+        74,
+        75
+      ],
+      "rule": "R7 URL printed directly under the item (law-number URLs belong to the law)"
+    },
+    {
+      "id": "G075",
+      "subject": "ÖK/EPK -İLGİLİ MEVZUAT KAYNAKLARI",
+      "predicate": "contains",
+      "object": "II- TCMB TALİMATLARI",
+      "lines": [
+        1,
+        76
+      ],
+      "rule": "R1 title contains each section heading"
+    },
+    {
+      "id": "G076",
+      "subject": "II- TCMB TALİMATLARI",
+      "predicate": "lists",
+      "object": "FAST TR Karekod İşyeri Ödemeleri Hk.",
+      "lines": [
+        76,
+        77
+      ],
+      "rule": "R4 a law (or, outside a law block, a section) lists each document printed under it"
+    },
+    {
+      "id": "G077",
+      "subject": "ÖK/EPK -İLGİLİ MEVZUAT KAYNAKLARI",
+      "predicate": "contains",
+      "object": "III- TÖDEB İLKE KARARLARI",
+      "lines": [
+        1,
+        78
+      ],
+      "rule": "R1 title contains each section heading"
+    },
+    {
+      "id": "G078",
+      "subject": "III- TÖDEB İLKE KARARLARI",
+      "predicate": "lists",
+      "object": "Fatura_Odenmesi_Islemlerinde_Kullanilmamasina_Iliskin_Ilke_Karari.pdf",
+      "lines": [
+        78,
+        79
+      ],
+      "rule": "R4 a law (or, outside a law block, a section) lists each document printed under it"
+    }
+  ]
+}

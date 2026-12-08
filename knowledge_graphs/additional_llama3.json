@@ -1,0 +1,765 @@
+{
+  "metadata": {
+    "model": "hf.co/bartowski/Llama-3.2-3B-Instruct-GGUF:Q4_K_M",
+    "run": "additional_2026_12_07",
+    "input_sha1": "8cdd29323f425eaa24327b63602101c43cbc324d",
+    "validation": "Candidate graph; not a human-verified reference KG",
+    "public_sharing_authorized": true,
+    "started_at_utc": "2026-12-07T08:06:50.518265+00:00",
+    "decoding": {
+      "temperature": 0.8,
+      "max_tokens": 8192
+    },
+    "response_models": [
+      "hf.co/bartowski/Llama-3.2-3B-Instruct-GGUF:Q4_K_M"
+    ],
+    "ollama_digest": "78a06ba3832b76a02dffca04c26b562998cd855b669f6f22df38f8e7a689ebc1"
+  },
+  "triples": [
+    {
+      "subject": "ök/epk",
+      "predicate": "regulated by",
+      "object": "Government",
+      "subject_type": "Organization",
+      "object_type": "Organization",
+      "relationship_category": "Associative",
+      "confidence": 0.85,
+      "chunk": 1
+    },
+    {
+      "subject": "i- kanun i̇lгi̇li̇ mevzuat kaynaklari",
+      "predicate": "related to",
+      "object": "Regulations/Law",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.7000000000000001,
+      "chunk": 1
+    },
+    {
+      "subject": "a.",
+      "predicate": "related to",
+      "object": "Regulations/Law",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.5499999999999999,
+      "chunk": 1
+    },
+    {
+      "subject": "b.",
+      "predicate": "related to",
+      "object": "Regulations/Law",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.65,
+      "chunk": 1
+    },
+    {
+      "subject": "c. 6415 sayılı kanun",
+      "predicate": "related to",
+      "object": "Regulations/Law",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.8,
+      "chunk": 1
+    },
+    {
+      "subject": "c.",
+      "predicate": "related to",
+      "object": "Regulations/Law",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.65,
+      "chunk": 1
+    },
+    {
+      "subject": "e. 5464 sayılı kanun",
+      "predicate": "related to",
+      "object": "Regulations/Law",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.8,
+      "chunk": 1
+    },
+    {
+      "subject": "d.",
+      "predicate": "related to",
+      "object": "Regulations/Law",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.5499999999999999,
+      "chunk": 1
+    },
+    {
+      "subject": "6502 sayılı kanun",
+      "predicate": "related to",
+      "object": "Regulations/Law",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.7000000000000001,
+      "chunk": 1
+    },
+    {
+      "subject": "e.",
+      "predicate": "related to",
+      "object": "Regulations/Law",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.75,
+      "chunk": 1
+    },
+    {
+      "subject": "d. 7262 sayılı kanun",
+      "predicate": "related to",
+      "object": "Regulations/Law",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.7000000000000001,
+      "chunk": 1
+    },
+    {
+      "subject": "https://masak.hmb.gov.tr/masak-genel-tebl=g=-s=ra-no-7-2/",
+      "predicate": "related to",
+      "object": "Regulations/Law",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.75,
+      "chunk": 1
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=6493&mevzuattur=1&mevzuattert=p=",
+      "predicate": "related to",
+      "object": "Regulations/Law",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.65,
+      "chunk": 1
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=38569&mevzuattur=7&mevzuattert=p=",
+      "predicate": "related to",
+      "object": "Regulations/Law",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.49999999999999994,
+      "chunk": 1
+    },
+    {
+      "subject": "https://www.bddk.org.tr/mevzuat/dokumanget=r/16",
+      "predicate": "related to",
+      "object": "Documents",
+      "subject_type": "Organization",
+      "object_type": "Organization",
+      "relationship_category": "Associative",
+      "confidence": 0.7,
+      "chunk": 1
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=39080&mevzuattur=7&mevzuattert=p=",
+      "predicate": "related to",
+      "object": "Documents",
+      "subject_type": "Organization",
+      "object_type": "Organization",
+      "relationship_category": "Associative",
+      "confidence": 0.6,
+      "chunk": 1
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=34781&mevzuattur=7&mevzuattert=p=",
+      "predicate": "related to",
+      "object": "Tax Code",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.5499999999999999,
+      "chunk": 1
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=11180&mevzuattur=7&mevzuattert=p=",
+      "predicate": "related to",
+      "object": "Measures/Turkish Legislation",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.6,
+      "chunk": 1
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=39081&mevzuattur=9&mevzuattert=p=",
+      "predicate": "related to",
+      "object": "Government",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.7,
+      "chunk": 1
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=38566&mevzuattur=9&mevzuattert=p=",
+      "predicate": "related to",
+      "object": "kadro",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.6,
+      "chunk": 1
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=12073&mevzuattur=9&mevzuattert=p=",
+      "predicate": "related to",
+      "object": "Measures/Turkish Legislation",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.49999999999999994,
+      "chunk": 1
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=39102&mevzuattur=7&mevzuattert=p=",
+      "predicate": "related to",
+      "object": "Documents",
+      "subject_type": "Organization",
+      "object_type": "Organization",
+      "relationship_category": "Associative",
+      "confidence": 0.6,
+      "chunk": 1
+    },
+    {
+      "subject": "https://www.bddk.org.tr/mevzuat/dokumanget=r/16",
+      "predicate": "related to",
+      "object": "Measures/Turkish Legislation",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.75,
+      "chunk": 1
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=23412&mevzuattur=9&mevzuattert=p=",
+      "predicate": "related to",
+      "object": "Measures/Turkish Legislation",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.7,
+      "chunk": 1
+    },
+    {
+      "subject": "f=nan",
+      "predicate": "is",
+      "object": "man",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.75,
+      "chunk": 2
+    },
+    {
+      "subject": "nansmanın",
+      "predicate": "önlenmes",
+      "object": "Measures/Turkish Legislation",
+      "subject_type": "Person",
+      "object_type": "Organization",
+      "relationship_category": "Associative",
+      "confidence": 0.6499999999999999,
+      "chunk": 2
+    },
+    {
+      "subject": "k=tle",
+      "predicate": "mha s=lahları",
+      "object": "Measures/Turkish Legislation",
+      "subject_type": "Organization",
+      "object_type": "Organization",
+      "relationship_category": "Associative",
+      "confidence": 0.5499999999999999,
+      "chunk": 2
+    },
+    {
+      "subject": "kred= kartları taks=t",
+      "predicate": "yönetmel=ğ",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=5549&mevzuattur=1&mevzuattert=p=",
+      "subject_type": "Organization",
+      "object_type": "Organization",
+      "relationship_category": "Associative",
+      "confidence": 0.7,
+      "chunk": 2
+    },
+    {
+      "subject": "kred= kartları taks=t",
+      "predicate": "sınırları ve yasakları",
+      "object": "https://www.bddk.org.tr/mevzuat/dokumanget=r/16",
+      "subject_type": "Organization",
+      "object_type": "Organization",
+      "relationship_category": "Associative",
+      "confidence": 0.6,
+      "chunk": 2
+    },
+    {
+      "subject": "Measures/Turkish Legislation",
+      "predicate": "- ödeme h=zmet",
+      "object": "maddede 25",
+      "subject_type": "Organization",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.6,
+      "chunk": 2
+    },
+    {
+      "subject": "6502 sayılı kanun",
+      "predicate": "is",
+      "object": "Regulations/Law",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.95,
+      "chunk": 3
+    },
+    {
+      "subject": "Tax Code",
+      "predicate": "is",
+      "object": "Central Bank",
+      "subject_type": "Organization",
+      "object_type": "Organization",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.95,
+      "chunk": 3
+    },
+    {
+      "subject": "turkey",
+      "predicate": "has",
+      "object": "Central Bank",
+      "subject_type": "Location",
+      "object_type": "Organization",
+      "relationship_category": "Descriptive",
+      "confidence": 0.95,
+      "chunk": 3
+    },
+    {
+      "subject": "Fast Track",
+      "predicate": "is",
+      "object": "system",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.7999999999999999,
+      "chunk": 3
+    },
+    {
+      "subject": "karekod",
+      "predicate": "is",
+      "object": "system",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.85,
+      "chunk": 3
+    },
+    {
+      "subject": "ödeme",
+      "predicate": "is",
+      "object": "system",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.85,
+      "chunk": 3
+    },
+    {
+      "subject": "tödeb",
+      "predicate": "is",
+      "object": "system",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.85,
+      "chunk": 3
+    },
+    {
+      "subject": "ilke kararları",
+      "predicate": "are",
+      "object": "Regulations/Law",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.85,
+      "chunk": 3
+    },
+    {
+      "subject": "islemler",
+      "predicate": "are",
+      "object": "actions",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.7999999999999999,
+      "chunk": 3
+    },
+    {
+      "subject": "nde_kullanilmamasina",
+      "predicate": "is",
+      "object": "condition",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.75,
+      "chunk": 3
+    },
+    {
+      "subject": "sk",
+      "predicate": "is",
+      "object": "shortcode",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.75,
+      "chunk": 3
+    },
+    {
+      "subject": "ilke_karar",
+      "predicate": "is",
+      "object": "Regulations/Law",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.75,
+      "chunk": 3
+    },
+    {
+      "subject": ".pdf",
+      "predicate": "is",
+      "object": "Documents",
+      "subject_type": "Concept",
+      "object_type": "Document",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.75,
+      "chunk": 3
+    },
+    {
+      "subject": "6502 sayılı kanun",
+      "predicate": "related to",
+      "object": "kred= kartları taks=t",
+      "inferred": true
+    },
+    {
+      "subject": "kred= kartları taks=t",
+      "predicate": "related to",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=5549&mevzuattur=1&mevzuattert=p=",
+      "inferred": true
+    },
+    {
+      "subject": "6502 sayılı kanun",
+      "predicate": "related to",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=39102&mevzuattur=7&mevzuattert=p=",
+      "inferred": true
+    },
+    {
+      "subject": "Regulations/Law",
+      "predicate": "covers",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=39102&mevzuattur=7&mevzuattert=p=",
+      "inferred": true
+    },
+    {
+      "subject": "kred= kartları taks=t",
+      "predicate": "regulates",
+      "object": "sınırları ve yasakları",
+      "inferred": true
+    },
+    {
+      "subject": "sınırları ve yasakları",
+      "predicate": "related to",
+      "object": "kred= kartları taks=t",
+      "inferred": true
+    },
+    {
+      "subject": "Regulations/Law",
+      "predicate": "covers",
+      "object": ".pdf",
+      "inferred": true
+    },
+    {
+      "subject": "c. 6415 sayılı kanun",
+      "predicate": "related to",
+      "object": "Fast Track",
+      "inferred": true
+    },
+    {
+      "subject": "c. 6415 sayılı kanun",
+      "predicate": "related to",
+      "object": "karekod",
+      "inferred": true
+    },
+    {
+      "subject": "c. 6415 sayılı kanun",
+      "predicate": "related to",
+      "object": "ödeme",
+      "inferred": true
+    },
+    {
+      "subject": "tödeb",
+      "predicate": "related to",
+      "object": "Fast Track",
+      "inferred": true
+    },
+    {
+      "subject": "Regulations/Law",
+      "predicate": "Defined By",
+      "object": "Central Bank",
+      "inferred": true
+    },
+    {
+      "subject": "Regulations/Law",
+      "predicate": "Related To",
+      "object": "Turkey",
+      "inferred": true
+    },
+    {
+      "subject": "Ilke Karar",
+      "predicate": "Enacted By",
+      "object": "Central Bank",
+      "inferred": true
+    },
+    {
+      "subject": "c. 6415 sayılı kanun",
+      "predicate": "related to",
+      "object": "Government",
+      "inferred": true
+    },
+    {
+      "subject": "ilke_karar",
+      "predicate": "related to",
+      "object": "Regulations/Law",
+      "inferred": true
+    },
+    {
+      "subject": "kred= kartları taks=t",
+      "predicate": "related to",
+      "object": "Fast Track",
+      "inferred": true
+    },
+    {
+      "subject": "kred= kartları taks=t",
+      "predicate": "related to",
+      "object": "ödeme",
+      "inferred": true
+    },
+    {
+      "subject": "maddede 25",
+      "predicate": "includes",
+      "object": "tödeb",
+      "inferred": true
+    },
+    {
+      "subject": "kred kartları",
+      "predicate": "related to",
+      "object": "Turkey",
+      "inferred": true
+    },
+    {
+      "subject": "Tax Code",
+      "predicate": "regulates",
+      "object": "kred kartları",
+      "inferred": true
+    },
+    {
+      "subject": "maddede 25",
+      "predicate": "applicable to",
+      "object": "Turkey",
+      "inferred": true
+    },
+    {
+      "subject": "kred= kartları taks=t",
+      "predicate": "regulates",
+      "object": "Government",
+      "inferred": true
+    },
+    {
+      "subject": "kred= kartları taks=t",
+      "predicate": "relatedTo",
+      "object": "ök/epk",
+      "inferred": true
+    },
+    {
+      "subject": "kred= kartları taks=t",
+      "predicate": "issuedBy",
+      "object": "Documents",
+      "inferred": true
+    },
+    {
+      "subject": "Fast Track",
+      "predicate": "Related to",
+      "object": "Turkey",
+      "inferred": true
+    },
+    {
+      "subject": "ödeme",
+      "predicate": "Regulated by",
+      "object": "Central Bank",
+      "inferred": true
+    },
+    {
+      "subject": "system",
+      "predicate": "Has Code",
+      "object": "Tax Code",
+      "inferred": true
+    },
+    {
+      "subject": "Fast Track",
+      "predicate": "related to",
+      "object": "Government",
+      "inferred": true
+    },
+    {
+      "subject": "system",
+      "predicate": "related to",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=39081&mevzuattur=9&mevzuattert=p=",
+      "inferred": true
+    },
+    {
+      "subject": "Central Bank",
+      "predicate": "Regulates",
+      "object": "ök/epk",
+      "inferred": true
+    },
+    {
+      "subject": "Turkey",
+      "predicate": "Uses",
+      "object": "Government",
+      "inferred": true
+    },
+    {
+      "subject": "Tax Code",
+      "predicate": "Enforced By",
+      "object": "Government",
+      "inferred": true
+    },
+    {
+      "subject": "6502 sayılı kanun",
+      "predicate": "Regulations/Law",
+      "object": "e. 5464 sayılı kanun",
+      "inferred": true
+    },
+    {
+      "subject": "e. 5464 sayılı kanun",
+      "predicate": "Related to",
+      "object": "c. 6415 sayılı kanun",
+      "inferred": true
+    },
+    {
+      "subject": "c. 6415 sayılı kanun",
+      "predicate": "Related to",
+      "object": "d. 7262 sayılı kanun",
+      "inferred": true
+    },
+    {
+      "subject": "6502 sayılı kanun",
+      "predicate": "Related to",
+      "object": "i- kanun i̇lгi̇li̇ mevzuat kaynaklari",
+      "inferred": true
+    },
+    {
+      "subject": "i- kanun i̇lгi̇li̇ mevzuat kaynaklari",
+      "predicate": "Source",
+      "object": "c. 6415 sayılı kanun",
+      "inferred": true
+    },
+    {
+      "subject": "6502 sayılı kanun",
+      "predicate": "Related to",
+      "object": "d. 7262 sayılı kanun",
+      "inferred": true
+    },
+    {
+      "subject": "e. 5464 sayılı kanun",
+      "predicate": "Related to",
+      "object": "d. 7262 sayılı kanun",
+      "inferred": true
+    },
+    {
+      "subject": "c. 6415 sayılı kanun",
+      "predicate": "Related to",
+      "object": "i- kanun i̇lгi̇li̇ mevzuat kaynaklari",
+      "inferred": true
+    },
+    {
+      "subject": "e. 5464 sayılı kanun",
+      "predicate": "Related to",
+      "object": "i- kanun i̇lгi̇li̇ mevzuat kaynaklari",
+      "inferred": true
+    },
+    {
+      "subject": "c. 6415 sayılı kanun",
+      "predicate": "Related to",
+      "object": "e. 5464 sayılı kanun",
+      "inferred": true
+    },
+    {
+      "subject": "https://www.bddk.org.tr/mevzuat/dokumanget=r/16",
+      "predicate": "related to via",
+      "object": "maddede 25",
+      "inferred": true
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=11180&mevzuattur=7&mevzuattert=p=",
+      "predicate": "related to via",
+      "object": "maddede 25",
+      "inferred": true
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=23412&mevzuattur=9&mevzuattert=p=",
+      "predicate": "related to via",
+      "object": "maddede 25",
+      "inferred": true
+    },
+    {
+      "subject": "nansmanın",
+      "predicate": "önlenmes via Measures/Turkish",
+      "object": "maddede 25",
+      "inferred": true
+    },
+    {
+      "subject": "kred= kartları taks=t",
+      "predicate": "sınırları ve yasakları",
+      "object": "Documents",
+      "inferred": true
+    },
+    {
+      "subject": "kred= kartları taks=t",
+      "predicate": "sınırları ve yasakları",
+      "object": "Measures/Turkish Legislation",
+      "inferred": true
+    },
+    {
+      "subject": "d. 7262 sayılı kanun",
+      "predicate": "related to",
+      "object": "6502 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "e. 5464 sayılı kanun",
+      "predicate": "related to",
+      "object": "6502 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "6502 sayılı kanun",
+      "predicate": "related to",
+      "object": "c. 6415 sayılı kanun",
+      "inferred": true,
+      "confidence": 0.5
+    }
+  ]
+}

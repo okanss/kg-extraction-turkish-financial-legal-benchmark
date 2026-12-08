@@ -1,0 +1,826 @@
+{
+  "metadata": {
+    "model": "llama3.2_3b",
+    "run_type": "historical",
+    "archive_revision": "ef07816",
+    "validation": "Candidate graph; not a human-verified reference KG",
+    "public_sharing_authorized": true
+  },
+  "triples": [
+    {
+      "subject": "artificial intelligence",
+      "predicate": "is type of",
+      "object": "technology",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 1.0,
+      "chunk": 1
+    },
+    {
+      "subject": "epk",
+      "predicate": "referenced by",
+      "object": "Mevzuat",
+      "subject_type": "Organization",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "epk",
+      "predicate": "is part of",
+      "object": "Mevzuat",
+      "subject_type": "Organization",
+      "object_type": "Document",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Mevzuat",
+      "predicate": "referenced by",
+      "object": "epk",
+      "subject_type": "Document",
+      "object_type": "Organization",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "Mevzuat",
+      "predicate": "is part of",
+      "object": "epk",
+      "subject_type": "Document",
+      "object_type": "Organization",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.9,
+      "chunk": 1
+    },
+    {
+      "subject": "epk",
+      "predicate": "referenced by",
+      "object": "yönetmelik",
+      "subject_type": "Organization",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.8,
+      "chunk": 1
+    },
+    {
+      "subject": "epk",
+      "predicate": "is part of",
+      "object": "yönetmelik",
+      "subject_type": "Organization",
+      "object_type": "Document",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.8,
+      "chunk": 1
+    },
+    {
+      "subject": "yönetmelik",
+      "predicate": "referenced by",
+      "object": "epk",
+      "subject_type": "Document",
+      "object_type": "Organization",
+      "relationship_category": "Associative",
+      "confidence": 0.8,
+      "chunk": 1
+    },
+    {
+      "subject": "yönetmelik",
+      "predicate": "is part of",
+      "object": "epk",
+      "subject_type": "Document",
+      "object_type": "Organization",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.8,
+      "chunk": 1
+    },
+    {
+      "subject": "masak 5 no.lu tebl with no. 12073",
+      "predicate": "referenced by",
+      "object": "epk",
+      "subject_type": "Document",
+      "object_type": "Organization",
+      "relationship_category": "Associative",
+      "confidence": 0.8,
+      "chunk": 1
+    },
+    {
+      "subject": "masak 5 no.lu tebl with no. 12073",
+      "predicate": "is part of",
+      "object": "epk",
+      "subject_type": "Document",
+      "object_type": "Organization",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.8,
+      "chunk": 1
+    },
+    {
+      "subject": "masak genel tebl with no.7",
+      "predicate": "referenced by",
+      "object": "epk",
+      "subject_type": "Document",
+      "object_type": "Organization",
+      "relationship_category": "Associative",
+      "confidence": 0.8,
+      "chunk": 1
+    },
+    {
+      "subject": "masak genel tebl with no.7",
+      "predicate": "is part of",
+      "object": "epk",
+      "subject_type": "Document",
+      "object_type": "Organization",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.8,
+      "chunk": 1
+    },
+    {
+      "subject": "k=tle =mha s=lahı yönetmel with no. 38353",
+      "predicate": "referenced by",
+      "object": "epk",
+      "subject_type": "Document",
+      "object_type": "Organization",
+      "relationship_category": "Associative",
+      "confidence": 0.8,
+      "chunk": 1
+    },
+    {
+      "subject": "k=tle =mha s=lahı yönetmel with no. 38353",
+      "predicate": "is part of",
+      "object": "epk",
+      "subject_type": "Document",
+      "object_type": "Organization",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.8,
+      "chunk": 1
+    },
+    {
+      "subject": "kanun",
+      "predicate": "is",
+      "object": "Mevzuat",
+      "subject_type": "Concept",
+      "object_type": "Document",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.85,
+      "chunk": 2
+    },
+    {
+      "subject": "yönetmelik",
+      "predicate": "is",
+      "object": "Mevzuat",
+      "subject_type": "Concept",
+      "object_type": "Document",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.85,
+      "chunk": 2
+    },
+    {
+      "subject": "talimatlar",
+      "predicate": "are",
+      "object": "rehberler",
+      "subject_type": "Concept",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.75,
+      "chunk": 2
+    },
+    {
+      "subject": "mevzuatno=5490",
+      "predicate": "refer to",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=39927&mevzuattur=7&mevzuattert=p =5",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.85,
+      "chunk": 2
+    },
+    {
+      "subject": "Mevzuat",
+      "predicate": "refer to",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=6563&mevzuattur=1&mevzuattert=p= 5",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.85,
+      "chunk": 2
+    },
+    {
+      "subject": "mevzuatno=39927",
+      "predicate": "refer to",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=11180&mevzuattur=7&mevzuattert=p =5",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.85,
+      "chunk": 2
+    },
+    {
+      "subject": "mevzuatno=6563",
+      "predicate": "refer to",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=7262&mevzuattur=1&mevzuattert=p= 5",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.85,
+      "chunk": 2
+    },
+    {
+      "subject": "mevzuatno=18420",
+      "predicate": "refer to",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=5490&mevzuattur=1&mevzuattert=p= 5",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.85,
+      "chunk": 2
+    },
+    {
+      "subject": "mevzuatno=6698",
+      "predicate": "refer to",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=5464&mevzuattur=1&mevzuattert=p= 5",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.85,
+      "chunk": 2
+    },
+    {
+      "subject": "mevzuatno=7262",
+      "predicate": "refer to",
+      "object": "https://mevzuat.gov.tr/mevzuat?mevzuatno=6502&mevzuattur=1&mevzuattert=p= 5",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.85,
+      "chunk": 2
+    },
+    {
+      "subject": "mevzuatno=11180",
+      "predicate": "refer to",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=38353&mevzuattur=7&mevzuattert=p =5",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.85,
+      "chunk": 2
+    },
+    {
+      "subject": "mevzuatno=5464",
+      "predicate": "refer to",
+      "object": "https://todeb.org.tr/source/mevzuat/kvkk_rehber=_2025.pdf",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.7999999999999999,
+      "chunk": 2
+    },
+    {
+      "subject": "kred kartları yönetmel=ğ",
+      "predicate": "refer to",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=5490&mevzuattur=1&mevzuattert=p= 5",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 2
+    },
+    {
+      "subject": "sectörel i̇y= uygulamalar rehber= _2025.pdf",
+      "predicate": "refer to",
+      "object": "https://todeb.org.tr/source/mevzuat/kvkk_rehber=_2025.pdf",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.85,
+      "chunk": 2
+    },
+    {
+      "subject": ".pdf",
+      "predicate": "refer to",
+      "object": "https://mevzuat.gov.tr/mevzuat?mevzuatno=6698&mevzuattur=1&mevzuattert=p=5",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.85,
+      "chunk": 2
+    },
+    {
+      "subject": "tcmb",
+      "predicate": "is",
+      "object": "Central Bank",
+      "subject_type": "Organization",
+      "object_type": "Location",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.9,
+      "chunk": 3
+    },
+    {
+      "subject": "kanun",
+      "predicate": "references",
+      "object": "article 5",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9,
+      "chunk": 3
+    },
+    {
+      "subject": "Turkey",
+      "predicate": "has",
+      "object": "Central Bank",
+      "subject_type": "Location",
+      "object_type": "Organization",
+      "relationship_category": "Descriptive",
+      "confidence": 0.8,
+      "chunk": 3
+    },
+    {
+      "subject": "article 5",
+      "predicate": "states",
+      "object": "Compliance Requirement",
+      "subject_type": "Concept",
+      "object_type": "Concept",
+      "relationship_category": "Associative",
+      "confidence": 0.9500000000000001,
+      "chunk": 3
+    },
+    {
+      "subject": "fatura_odenmes=_islemler",
+      "predicate": "is responsible for",
+      "object": "odeme islemi",
+      "subject_type": "Document",
+      "object_type": "Concept",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.7,
+      "chunk": 3
+    },
+    {
+      "subject": "hk.",
+      "predicate": "is",
+      "object": "Higher Council",
+      "subject_type": "Location",
+      "object_type": "Organization",
+      "relationship_category": "Hierarchical",
+      "confidence": 0.8,
+      "chunk": 3
+    },
+    {
+      "subject": "tödeb ilke kararları",
+      "predicate": "are related to",
+      "object": "fatura odeleme islemi",
+      "subject_type": "Concept",
+      "object_type": "Document",
+      "relationship_category": "Associative",
+      "confidence": 0.8,
+      "chunk": 3
+    },
+    {
+      "subject": "canun",
+      "predicate": " references",
+      "object": "kred kartları yönetmelik",
+      "inferred": true
+    },
+    {
+      "subject": "masak genel tebl with no.7",
+      "predicate": "part of",
+      "object": "kred kartları managed by",
+      "inferred": true
+    },
+    {
+      "subject": "masak genel tebl with no.7",
+      "predicate": "related to kvkk",
+      "object": "https://todeb.org.tr/source/mevzuat/kvkk_rehber=_2025.pdf",
+      "inferred": true
+    },
+    {
+      "subject": "epk",
+      "predicate": "includes mevzuatno",
+      "object": "https://todeb.org.tr/source/mevzuat/kvkk_rehber=_2025.pdf",
+      "inferred": true
+    },
+    {
+      "subject": "tcmb",
+      "predicate": "owns epk",
+      "object": "epk",
+      "inferred": true
+    },
+    {
+      "subject": "Central Bank",
+      "predicate": "regulates mevzuat",
+      "object": "yönetmelik",
+      "inferred": true
+    },
+    {
+      "subject": "Turkey",
+      "predicate": "uses epk",
+      "object": "masak genel tebl with no.7",
+      "inferred": true
+    },
+    {
+      "subject": "masak genel tebl",
+      "predicate": "referenced by",
+      "object": "Higher Council",
+      "inferred": true
+    },
+    {
+      "subject": "epk",
+      "predicate": "part of",
+      "object": "Higher Council",
+      "inferred": true
+    },
+    {
+      "subject": "yönetmelik",
+      "predicate": "related to",
+      "object": "HK Law",
+      "inferred": true
+    },
+    {
+      "subject": "kred kartları yönetmel=ğ",
+      "predicate": "related to Mevzuat",
+      "object": "https://todeb.org.tr/source/mevzuat/kvkk_rehber=_2025.pdf",
+      "inferred": true
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=5490&mevzuattur=1&mevzuattert=p= 5",
+      "predicate": "related to Mevzuat",
+      "object": "https://todeb.org.tr/source/mevzuat/kvkk_rehber=_2025.pdf",
+      "inferred": true
+    },
+    {
+      "subject": "kred kartları yönetmel=ğ",
+      "predicate": "related to Sectör",
+      "object": "sectörel i̇y= uygulamalar rehber= _2025.pdf",
+      "inferred": true
+    },
+    {
+      "subject": "kred kartları yönetmel=ğ",
+      "predicate": "related to",
+      "object": "Turkey",
+      "inferred": true
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=5490&mevzuattur=1&mevzuattert=p= 5",
+      "predicate": "related by Mevzuatno=18420",
+      "object": "Central Bank",
+      "inferred": true
+    },
+    {
+      "subject": "kred kartları yönetmel=ğ",
+      "predicate": "related to hk.",
+      "object": "Higher Council",
+      "inferred": true
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=5490&mevzuattur=1&mevzuattert=p= 5",
+      "predicate": "same as hk.",
+      "object": "Higher Council",
+      "inferred": true
+    },
+    {
+      "subject": "mevzuatno=18420",
+      "predicate": "related to hk.",
+      "object": "Higher Council",
+      "inferred": true
+    },
+    {
+      "subject": "sectörel i̇y= uygulamalar rehber= _2025.pdf",
+      "predicate": "related to",
+      "object": "Turkey",
+      "inferred": true
+    },
+    {
+      "subject": "mevzuatno=5464",
+      "predicate": "cited by",
+      "object": "https://todeb.org.tr/source/mevzuat/kvkk_rehber=_2025.pdf",
+      "inferred": true
+    },
+    {
+      "subject": "tcmb",
+      "predicate": "is Central Bank",
+      "object": "",
+      "inferred": true
+    },
+    {
+      "subject": "Turkey",
+      "predicate": "Located In",
+      "object": "HK",
+      "inferred": true
+    },
+    {
+      "subject": "Central Bank",
+      "predicate": "Regulates",
+      "object": "Higher Council",
+      "inferred": true
+    },
+    {
+      "subject": "masak 5 no.lu tebl with no. 12073",
+      "predicate": "referenced by epk",
+      "object": "epk",
+      "inferred": true
+    },
+    {
+      "subject": "article 5",
+      "predicate": "part of Mevzuat",
+      "object": "Mevzuat",
+      "inferred": true
+    },
+    {
+      "subject": "Mevzuat",
+      "predicate": "referenced by article",
+      "object": "article 5",
+      "inferred": true
+    },
+    {
+      "subject": "masak genel tebl with no.7",
+      "predicate": "referenced by epk",
+      "object": "epk and Mevzuat",
+      "inferred": true
+    },
+    {
+      "subject": "Mevzuat",
+      "predicate": "part of masak",
+      "object": "masak genel tebl with no.7",
+      "inferred": true
+    },
+    {
+      "subject": "masak 5 no.lu tebl with no. 12073",
+      "predicate": "referenced by Mevzuat",
+      "object": "Mevzuat and masak genel tebl with no.7",
+      "inferred": true
+    },
+    {
+      "subject": "masak 5 no.lu tebl with no. 12073",
+      "predicate": "referenced by article",
+      "object": "article 5",
+      "inferred": true
+    },
+    {
+      "subject": "masak 5 no.lu tebl with no. 12073",
+      "predicate": "referenced by k=tle",
+      "object": "k=tle =mha s=lahı yönetmel with no. 38353",
+      "inferred": true
+    },
+    {
+      "subject": "Mevzuat",
+      "predicate": "referenced by masak",
+      "object": "masak 5 no.lu tebl with no. 12073 and k=tle =mha s=lahı yönetmel with no. 38353",
+      "inferred": true
+    },
+    {
+      "subject": "Mevzuat",
+      "predicate": "referenced by masak",
+      "object": "masak genel tebl with no.7 and article 5",
+      "inferred": true
+    },
+    {
+      "subject": "epk",
+      "predicate": "is part",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=6563&mevzuattur=1&mevzuattert=p= 5",
+      "inferred": true
+    },
+    {
+      "subject": "Mevzuat",
+      "predicate": "indirectly is part",
+      "object": "yönetmelik",
+      "inferred": true
+    },
+    {
+      "subject": "yönetmelik",
+      "predicate": "is via Mevzuat",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=6563&mevzuattur=1&mevzuattert=p= 5",
+      "inferred": true
+    },
+    {
+      "subject": "masak 5 no.lu tebl with no. 12073",
+      "predicate": "indirectly is part",
+      "object": "yönetmelik",
+      "inferred": true
+    },
+    {
+      "subject": "masak 5 no.lu tebl with no. 12073",
+      "predicate": "indirectly is part",
+      "object": "Mevzuat",
+      "inferred": true
+    },
+    {
+      "subject": "masak genel tebl with no.7",
+      "predicate": "indirectly is part",
+      "object": "yönetmelik",
+      "inferred": true
+    },
+    {
+      "subject": "masak genel tebl with no.7",
+      "predicate": "indirectly is part",
+      "object": "Mevzuat",
+      "inferred": true
+    },
+    {
+      "subject": "k=tle =mha s=lahı yönetmel with no. 38353",
+      "predicate": "indirectly is part",
+      "object": "yönetmelik",
+      "inferred": true
+    },
+    {
+      "subject": "k=tle =mha s=lahı yönetmel with no. 38353",
+      "predicate": "indirectly is part",
+      "object": "Mevzuat",
+      "inferred": true
+    },
+    {
+      "subject": "kanun",
+      "predicate": "references via article",
+      "object": "Compliance Requirement",
+      "inferred": true
+    },
+    {
+      "subject": "kanun",
+      "predicate": "is via Mevzuat",
+      "object": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=6563&mevzuattur=1&mevzuattert=p= 5",
+      "inferred": true
+    },
+    {
+      "subject": "kanun",
+      "predicate": "is via Mevzuat",
+      "object": "epk",
+      "inferred": true
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=6563&mevzuattur=1&mevzuattert=p= 5",
+      "predicate": "is type of",
+      "object": "mevzuatno=6563",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "https://mevzuat.gov.tr/mevzuat?mevzuatno=6698&mevzuattur=1&mevzuattert=p=5",
+      "predicate": "is type of",
+      "object": "Mevzuat",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "https://mevzuat.gov.tr/mevzuat?mevzuatno=6698&mevzuattur=1&mevzuattert=p=5",
+      "predicate": "is type of",
+      "object": "mevzuatno=6698",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "mevzuatno=18420",
+      "predicate": "is type of",
+      "object": "Mevzuat",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=7262&mevzuattur=1&mevzuattert=p= 5",
+      "predicate": "is type of",
+      "object": "mevzuatno=7262",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "mevzuatno=7262",
+      "predicate": "is type of",
+      "object": "Mevzuat",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "mevzuatno=6563",
+      "predicate": "is type of",
+      "object": "Mevzuat",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "masak genel tebl with no.7",
+      "predicate": "related to",
+      "object": "masak 5 no.lu tebl with no. 12073",
+      "inferred": true,
+      "confidence": 0.5
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=7262&mevzuattur=1&mevzuattert=p= 5",
+      "predicate": "is type of",
+      "object": "Mevzuat",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=5464&mevzuattur=1&mevzuattert=p= 5",
+      "predicate": "is type of",
+      "object": "mevzuatno=5464",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=5464&mevzuattur=1&mevzuattert=p= 5",
+      "predicate": "is type of",
+      "object": "Mevzuat",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "https://todeb.org.tr/source/mevzuat/kvkk_rehber=_2025.pdf",
+      "predicate": "is type of",
+      "object": "Mevzuat",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "mevzuatno=5464",
+      "predicate": "is type of",
+      "object": "Mevzuat",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=5490&mevzuattur=1&mevzuattert=p= 5",
+      "predicate": "is type of",
+      "object": "Mevzuat",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=5490&mevzuattur=1&mevzuattert=p= 5",
+      "predicate": "is type of",
+      "object": "mevzuatno=5490",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=11180&mevzuattur=7&mevzuattert=p =5",
+      "predicate": "is type of",
+      "object": "Mevzuat",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=11180&mevzuattur=7&mevzuattert=p =5",
+      "predicate": "is type of",
+      "object": "mevzuatno=11180",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "https://mevzuat.gov.tr/mevzuat?mevzuatno=6502&mevzuattur=1&mevzuattert=p= 5",
+      "predicate": "is type of",
+      "object": "Mevzuat",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=38353&mevzuattur=7&mevzuattert=p =5",
+      "predicate": "is type of",
+      "object": "Mevzuat",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "mevzuatno=11180",
+      "predicate": "is type of",
+      "object": "Mevzuat",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "mevzuatno=39927",
+      "predicate": "is type of",
+      "object": "Mevzuat",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "mevzuatno=6698",
+      "predicate": "is type of",
+      "object": "Mevzuat",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "mevzuatno=5490",
+      "predicate": "is type of",
+      "object": "Mevzuat",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=39927&mevzuattur=7&mevzuattert=p =5",
+      "predicate": "is type of",
+      "object": "Mevzuat",
+      "inferred": true,
+      "confidence": 0.6
+    },
+    {
+      "subject": "https://www.mevzuat.gov.tr/mevzuat?mevzuatno=39927&mevzuattur=7&mevzuattert=p =5",
+      "predicate": "is type of",
+      "object": "mevzuatno=39927",
+      "inferred": true,
+      "confidence": 0.6
+    }
+  ]
+}
