@@ -13,7 +13,7 @@ from PDF text extraction (for example "=" for "i") are part of the input and wer
 ## `knowledge_graphs/`
 
 13 JSON files. additional_*.json are the six additional executions (Appendix A, Table A1; scored in
-Section 5.4). historical_*.json are the archived graphs behind Table I; their input correspondence
+Section 5.4). historical_*.json are the archived graphs behind Table 1; their input correspondence
 could not be verified. All are candidate model outputs, not validated reference graphs.
 
 ## `code/pipeline/`
@@ -35,7 +35,7 @@ named by KG_CREDENTIALS_DIR).
 
 Scripts for Section 5.4: build_reference.py (rule-derived reference from the input layout),
 match_candidates.py (model-based matching; prompt included), score_silver.py (precision, recall,
-F1; Table II), score_extras.py (extracted-only and endpoint-level breakdowns; Table III).
+F1; Table 2), score_extras.py (extracted-only and endpoint-level breakdowns; Table 3).
 Data: reference_silver.json (the 78 rule-derived reference facts; not reviewed by a legal expert),
 triple_index.json (the 1,061 distinct output triples and the graphs they occur in),
 matches/ (the decision of each matcher for every triple, and the consensus table),
@@ -43,7 +43,7 @@ silver_prf_results.json, silver_prf_table.csv and silver_prf_extras.json (the re
 Only the six additional executions are scored; the historical graphs are excluded because their
 input correspondence could not be verified.
 build_reference.py, score_silver.py and score_extras.py run offline on these files and reproduce
-Tables II and III; match_candidates.py calls the two hosted models and needs API keys.
+Tables 2 and 3; match_candidates.py calls the two hosted models and needs API keys.
 
 ## Not included
 
